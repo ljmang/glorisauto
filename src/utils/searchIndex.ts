@@ -7,6 +7,7 @@ import {
 import { sanitizeInlineText } from './contentSanitizers';
 import { toHref } from './navigationData';
 import { stripYoutubeShortcodes } from './youtubeEmbed';
+import { stripDiagramBlocks } from './diagramEmbed';
 import { type Locale } from '@/i18n/config';
 import type {
   CategoryAttributes,
@@ -238,7 +239,7 @@ const searchIndexCache = new Map<string, Promise<SearchItem[]>>();
 function stripMarkdown(value?: string | null): string {
   if (!value) return '';
 
-  return stripYoutubeShortcodes(value)
+  return stripDiagramBlocks(stripYoutubeShortcodes(value))
     .replace(/```[\s\S]*?```/g, ' ')
     .replace(/!\[([^\]]*)\]\([^)]+\)/g, '$1 ')
     .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')

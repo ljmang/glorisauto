@@ -9,6 +9,10 @@ import {
   injectYoutubeEmbeds,
   prepareYoutubeShortcodes,
 } from './youtubeEmbed';
+import {
+  injectDiagramEmbeds,
+  prepareDiagramBlocks,
+} from './diagramEmbed';
 
 function escapeHtmlAttribute(value: string): string {
   return value
@@ -56,7 +60,8 @@ export async function markdownToHtml(
   locale?: string
 ): Promise<string> {
   if (!markdown) return '';
-  const preparedMarkdown = prepareYoutubeShortcodes(markdown);
+  const preparedYoutube = prepareYoutubeShortcodes(markdown);
+  const preparedDiagram = prepareDiagramBlocks(preparedYoutube.markdown);
   const { unified } = await import('unified');
   const { default: remarkParse } = await import('remark-parse');
   const { default: remarkRehype } = await import('remark-rehype');
@@ -70,9 +75,10 @@ export async function markdownToHtml(
     .use(remarkRehype, { allowDangerousHtml: false })
     .use(rehypeSlug)
     .use(rehypeStringify)
-    .process(preparedMarkdown.markdown);
+    .process(preparedDiagram.markdown);
 
-  const html = injectYoutubeEmbeds(String(result), preparedMarkdown.embeds);
+  const withYoutube = injectYoutubeEmbeds(String(result), preparedYoutube.embeds);
+  const html = injectDiagramEmbeds(withYoutube, preparedDiagram.diagrams);
 
   return localizeRenderedLinks(
     wrapRenderedTables(sanitizeRenderedImageAlts(html, fallbackImageAlt)),

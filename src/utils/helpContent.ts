@@ -1,11 +1,12 @@
 /** Shared helpers for making help articles easier to scan and discover. */
 
 import { stripYoutubeShortcodes } from './youtubeEmbed';
+import { stripDiagramBlocks } from './diagramEmbed';
 
 export function stripMarkdown(value?: string | null): string {
   if (!value) return '';
 
-  return stripYoutubeShortcodes(value)
+  return stripDiagramBlocks(stripYoutubeShortcodes(value))
     .replace(/```[\s\S]*?```/g, ' ')
     .replace(/!\[([^\]]*)\]\([^)]+\)/g, '$1 ')
     .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
