@@ -285,5 +285,13 @@
     "all": "Todos",
     "articleCount": "{count} artículos",
     "noArticles": "No se encontraron artículos para esta categoría."
+  },
+  "floatingDock": {
+    "whatsapp": "WhatsApp",
+    "whatsappAria": "Chatear por WhatsApp",
+    "dealer": "Distribuidor",
+    "dealerAria": "Hazte distribuidor",
+    "backToTop": "Subir",
+    "backToTopAria": "Volver arriba"
   }
 }

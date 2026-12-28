@@ -285,5 +285,13 @@
     "all": "الكل",
     "articleCount": "{count} مقالات",
     "noArticles": "لم يتم العثور على مقالات لهذه الفئة."
+  },
+  "floatingDock": {
+    "whatsapp": "واتساب",
+    "whatsappAria": "تواصل عبر واتساب",
+    "dealer": "الوكلاء",
+    "dealerAria": "انضم كوكيل معتمد",
+    "backToTop": "الأعلى",
+    "backToTopAria": "العودة إلى الأعلى"
   }
 }

@@ -285,5 +285,13 @@
     "all": "すべて",
     "articleCount": "{count} 件の記事",
     "noArticles": "このカテゴリーの記事は見つかりませんでした。"
+  },
+  "floatingDock": {
+    "whatsapp": "WhatsApp",
+    "whatsappAria": "WhatsAppでお問い合わせ",
+    "dealer": "代理店募集",
+    "dealerAria": "代理店募集・パートナー申請",
+    "backToTop": "トップへ",
+    "backToTopAria": "ページ上部へ戻る"
   }
 }

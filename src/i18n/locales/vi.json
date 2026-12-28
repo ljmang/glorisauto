@@ -285,5 +285,13 @@
     "all": "Tất cả",
     "articleCount": "{count} bài viết",
     "noArticles": "Không tìm thấy bài viết nào cho danh mục này."
+  },
+  "floatingDock": {
+    "whatsapp": "WhatsApp",
+    "whatsappAria": "Nhắn tin qua WhatsApp",
+    "dealer": "Đại lý",
+    "dealerAria": "Tuyển đại lý phân phối",
+    "backToTop": "Lên đầu",
+    "backToTopAria": "Lên đầu trang"
   }
 }

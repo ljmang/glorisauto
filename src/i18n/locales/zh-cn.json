@@ -285,5 +285,13 @@
     "all": "全部",
     "articleCount": "{count} 篇文章",
     "noArticles": "该分类下暂无文章。"
+  },
+  "floatingDock": {
+    "whatsapp": "WhatsApp",
+    "whatsappAria": "通过 WhatsApp 咨询",
+    "dealer": "招募代理",
+    "dealerAria": "招募代理商",
+    "backToTop": "返回顶部",
+    "backToTopAria": "返回页面顶部"
   }
 }

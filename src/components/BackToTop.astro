@@ -1,76 +1,183 @@
 ---
+import { t, type Messages } from '@/i18n';
+import { type Locale } from '@/i18n/config';
+import type { SiteSeoAttributes } from '@/types/content';
+import { toHref } from '@/utils/navigationData';
+import { getSiteContactInfo } from '@/utils/siteContact';
+
+interface Props {
+  messages: Messages;
+  locale: Locale;
+  siteSeo?: SiteSeoAttributes | null;
+}
+
+const { messages, locale, siteSeo = null } = Astro.props;
+const siteContact = getSiteContactInfo(siteSeo);
+
+const whatsappHref = siteContact.whatsappHref || 'https://wa.me/8619128973352';
+const dealerHref = toHref('/about/dealer', locale);
+
+const whatsappLabel = t(messages, 'floatingDock.whatsapp');
+const whatsappAria = t(messages, 'floatingDock.whatsappAria');
+const dealerLabel = t(messages, 'floatingDock.dealer');
+const dealerAria = t(messages, 'floatingDock.dealerAria');
+const backToTopLabel = t(messages, 'floatingDock.backToTop');
+const backToTopAria = t(messages, 'floatingDock.backToTopAria');
 ---
-<button
-  id="back-to-top"
-  class="fixed bottom-40 z-50 flex h-11 w-11 items-center justify-center rounded-full border border-slate-200 bg-white/80 text-slate-600 shadow-lg backdrop-blur-md transition-all duration-300 ease-in-out opacity-0 translate-y-4 pointer-events-none hover:bg-orange-500 hover:text-white hover:border-transparent hover:-translate-y-1 hover:scale-105 active:scale-95 focus:outline-none focus:ring-2 focus:ring-orange-500 focus:ring-offset-2 ltr:right-5 rtl:left-5"
-  aria-label="Back to top"
-  title="Back to top"
+
+<aside
+  id="floating-action-dock"
+  aria-label="Quick actions"
+  class="fixed bottom-5 z-50 flex flex-col items-end gap-2 ltr:right-3 rtl:left-3 md:bottom-8 md:min-w-[70px] md:items-stretch md:gap-0 md:overflow-hidden md:rounded-2xl md:border md:border-slate-200/90 md:bg-white/95 md:shadow-[0_12px_32px_rgba(15,23,42,0.14),0_2px_6px_rgba(15,23,42,0.06)] md:backdrop-blur-md md:ltr:right-5 md:rtl:left-5"
 >
-  <svg
-    xmlns="http://www.w3.org/2000/svg"
-    viewBox="0 0 24 24"
-    fill="none"
-    stroke="currentColor"
-    stroke-width="2.5"
-    stroke-linecap="round"
-    stroke-linejoin="round"
-    class="h-5 w-5"
+  <!-- 1. WhatsApp -->
+  <a
+    href={whatsappHref}
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label={whatsappAria}
+    title={whatsappAria}
+    class="group flex h-10 w-10 items-center justify-center rounded-xl bg-[#25D366] text-white no-underline shadow-[0_6px_16px_rgba(37,211,102,0.34)] transition-all duration-200 hover:brightness-105 active:scale-95 focus:outline-none focus:ring-2 focus:ring-[#25D366] focus:ring-offset-1 md:h-auto md:w-auto md:flex-col md:gap-1 md:rounded-none md:border-b md:border-slate-100 md:bg-transparent md:px-2.5 md:py-2.5 md:text-slate-800 md:shadow-none md:hover:bg-emerald-50/70 md:hover:brightness-100 md:active:scale-100"
   >
-    <path d="m18 15-6-6-6 6"/>
-  </svg>
-</button>
+    <span class="relative flex h-9 w-9 items-center justify-center rounded-[10px] transition-transform duration-200 group-hover:scale-105 md:bg-[#25D366] md:text-white md:shadow-[0_4px_10px_rgba(37,211,102,0.32)]">
+      <span class="hidden md:block absolute -top-0.5 -right-0.5 h-2.5 w-2.5 rounded-full bg-emerald-500 ring-2 ring-white"></span>
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 24 24"
+        fill="currentColor"
+        class="h-5 w-5"
+        aria-hidden="true"
+      >
+        <path d="M12.031 2C6.504 2 2.008 6.494 2.008 12.02c0 1.765.461 3.488 1.337 5.004L2 22l5.106-1.338a9.97 9.97 0 0 0 4.925 1.298h.004c5.526 0 10.023-4.494 10.023-10.02C22.058 6.494 17.557 2 12.031 2zm5.847 14.236c-.246.693-1.442 1.326-1.99 1.409-.506.077-1.148.109-1.852-.116-.428-.137-.978-.318-1.685-.623-2.966-1.281-4.903-4.273-5.051-4.471-.148-.198-1.204-1.602-1.204-3.056 0-1.454.762-2.169 1.032-2.465.271-.296.59-.37.787-.37.197 0 .394.002.566.01.182.009.426-.069.667.509.246.591.836 2.045.91 2.193.074.148.123.32.025.518-.099.198-.148.32-.295.493-.148.173-.311.386-.443.518-.148.148-.302.308-.13.604.172.296.766 1.264 1.645 2.047 1.13 1.007 2.083 1.319 2.378 1.467.296.148.468.123.64-.074.172-.197.738-.862.935-1.158.197-.296.394-.246.665-.148.271.099 1.723.813 2.018.961.296.148.493.222.566.345.074.124.074.715-.172 1.408z" />
+      </svg>
+    </span>
+    <span class="hidden whitespace-nowrap text-[10.5px] font-bold leading-tight text-slate-800 md:block">
+      {whatsappLabel}
+    </span>
+  </a>
+
+  <!-- 2. Dealer Recruitment -->
+  <a
+    href={dealerHref}
+    aria-label={dealerAria}
+    title={dealerAria}
+    class="group flex h-10 w-10 items-center justify-center rounded-xl bg-orange-500 text-white no-underline shadow-[0_6px_16px_rgba(249,115,22,0.34)] transition-all duration-200 hover:bg-orange-600 active:scale-95 focus:outline-none focus:ring-2 focus:ring-orange-500 focus:ring-offset-1 md:h-auto md:w-auto md:flex-col md:gap-1 md:rounded-none md:bg-gradient-to-b md:from-orange-50/95 md:to-white md:px-2.5 md:py-2.5 md:text-orange-600 md:shadow-none md:hover:from-orange-100/80 md:hover:to-orange-50/50 md:active:scale-100"
+  >
+    <span class="flex h-9 w-9 items-center justify-center rounded-[10px] transition-transform duration-200 group-hover:scale-105 md:bg-orange-500 md:text-white md:shadow-[0_4px_10px_rgba(249,115,22,0.30)]">
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.1"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        class="h-[18px] w-[18px]"
+        aria-hidden="true"
+      >
+        <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+        <circle cx="9" cy="7" r="4" />
+        <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+        <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+      </svg>
+    </span>
+    <span class="hidden whitespace-nowrap text-[10.5px] font-bold leading-tight text-orange-600 md:block">
+      {dealerLabel}
+    </span>
+  </a>
+
+  <!-- 3. Back to Top (revealed after scrolling > 300px) -->
+  <button
+    id="back-to-top"
+    type="button"
+    aria-label={backToTopAria}
+    title={backToTopAria}
+    data-visible="false"
+    class="floating-top-btn group flex items-center justify-center overflow-hidden rounded-xl border border-slate-200 bg-white/95 text-slate-700 shadow-lg backdrop-blur-md transition-all duration-300 ease-out hover:border-orange-500 hover:bg-orange-500 hover:text-white active:scale-95 focus:outline-none focus:ring-2 focus:ring-orange-500 focus:ring-offset-1 md:w-full md:flex-col md:gap-1 md:rounded-none md:border-x-0 md:border-b-0 md:border-slate-100 md:bg-white md:text-slate-700 md:shadow-none md:hover:border-slate-100 md:hover:bg-slate-50 md:hover:text-orange-600 md:active:scale-100"
+  >
+    <span class="flex h-9 w-9 items-center justify-center rounded-[10px] transition-colors duration-200 md:bg-slate-100 md:text-slate-700 md:group-hover:bg-orange-500 md:group-hover:text-white">
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.4"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        class="h-[18px] w-[18px]"
+        aria-hidden="true"
+      >
+        <path d="m18 15-6-6-6 6" />
+      </svg>
+    </span>
+    <span class="hidden whitespace-nowrap text-[10.5px] font-bold leading-tight text-slate-700 transition-colors group-hover:text-orange-600 md:block">
+      {backToTopLabel}
+    </span>
+  </button>
+</aside>
+
+<style>
+  .floating-top-btn[data-visible='false'] {
+    height: 0;
+    width: 0;
+    padding: 0;
+    border-width: 0;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(8px);
+  }
+
+  .floating-top-btn[data-visible='true'] {
+    height: 2.5rem;
+    width: 2.5rem;
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+  }
+
+  @media (min-width: 768px) {
+    .floating-top-btn[data-visible='false'] {
+      max-height: 0;
+      height: auto;
+      width: 100%;
+      padding: 0 0.625rem;
+      border-top-width: 0;
+      opacity: 0;
+      pointer-events: none;
+      transform: none;
+    }
+
+    .floating-top-btn[data-visible='true'] {
+      max-height: 5.5rem;
+      height: auto;
+      width: 100%;
+      padding: 0.625rem;
+      border-top-width: 1px;
+      opacity: 1;
+      pointer-events: auto;
+      transform: none;
+    }
+  }
+</style>
 
 <script is:inline>
   (function () {
     const button = document.getElementById('back-to-top');
     if (!button) return;
 
-    let isChatMaximized = false;
-
-    // Show/hide button based on scroll position and chat widget state
     function toggleButtonVisibility() {
       const scrollY = window.scrollY || document.documentElement.scrollTop;
-      const shouldShow = scrollY > 300 && !isChatMaximized;
-
-      if (shouldShow) {
-        button.classList.remove('opacity-0', 'translate-y-4', 'pointer-events-none');
-        button.classList.add('opacity-100', 'translate-y-0');
-      } else {
-        button.classList.remove('opacity-100', 'translate-y-0');
-        button.classList.add('opacity-0', 'translate-y-4', 'pointer-events-none');
-      }
+      button.setAttribute('data-visible', scrollY > 300 ? 'true' : 'false');
     }
 
-    // Scroll smoothly to top
-    button.addEventListener('click', () => {
+    button.addEventListener('click', function () {
       window.scrollTo({
         top: 0,
         behavior: 'smooth',
       });
     });
 
-    window.addEventListener('scroll', toggleButtonVisibility);
-
-    // Integrate with Tawk_API hooks
-    window.Tawk_API = window.Tawk_API || {};
-    
-    // Cache original hooks if they exist, or define new ones
-    const originalMaximized = Tawk_API.onChatMaximized;
-    Tawk_API.onChatMaximized = function () {
-      if (typeof originalMaximized === 'function') {
-        originalMaximized();
-      }
-      isChatMaximized = true;
-      toggleButtonVisibility();
-    };
-
-    const originalMinimized = Tawk_API.onChatMinimized;
-    Tawk_API.onChatMinimized = function () {
-      if (typeof originalMinimized === 'function') {
-        originalMinimized();
-      }
-      isChatMaximized = false;
-      toggleButtonVisibility();
-    };
+    window.addEventListener('scroll', toggleButtonVisibility, { passive: true });
+    toggleButtonVisibility();
   })();
 </script>
