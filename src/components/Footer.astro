@@ -159,6 +159,14 @@ const footerSections: FooterSection[] = baseFooterSections.map((section) => {
       <!-- Copyright & Links -->
       <div class="flex flex-col md:flex-row items-center gap-4 text-gray-300">
         <span>{t(messages, 'footer.copyright', { year: currentYear })}</span>
+        <a
+          href="https://beian.miit.gov.cn/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-gray-300 no-underline hover:text-orange-500 transition-colors"
+        >
+          粤ICP备2023101946号-4
+        </a>
         <div class="flex gap-4">
           <a
             href={privacyHref}
