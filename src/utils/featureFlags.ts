@@ -67,11 +67,7 @@ function isProductionServerRuntime(): boolean {
 export function isSolutionsEnabled(): boolean {
   const configured = readEnv('PUBLIC_SOLUTIONS_ENABLED');
   if (typeof configured === 'string') {
-    return parseBooleanEnv(configured, false);
-  }
-
-  if (isCloudflareProductionBuild() || isProductionServerRuntime()) {
-    return false;
+    return parseBooleanEnv(configured, true);
   }
 
   return true;
