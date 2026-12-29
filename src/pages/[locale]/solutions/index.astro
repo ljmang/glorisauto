@@ -52,6 +52,7 @@ const pageCopy = resolveCollectionPageCopy(locale, 'solutions', siteSeo);
 <BaseLayout
   title={pageCopy.seoTitle}
   description={pageCopy.seoDescription}
+  image={solutions[0]?.cover}
   pageType="collection"
   breadcrumbs={breadcrumbItems}
   messages={messages}

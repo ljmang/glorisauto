@@ -6,9 +6,11 @@ import type {
   InsightAttributes,
   InsightCategoryAttributes,
   ProductAttributes,
+  SolutionAttributes,
 } from '@/types/content';
 import { fetchApi, api } from './strapiApi';
 import { toHref } from './navigationData';
+import { isSolutionsEnabled } from './featureFlags';
 
 export interface SitemapEntry {
   loc: string;
@@ -36,6 +38,7 @@ type InsightRecord = InsightAttributes & {
   insight_category?: { slug?: string } | null;
 };
 type FileCategoryRecord = { slug?: string; updatedAt?: string; publishedAt?: string };
+type SolutionRecord = SolutionAttributes & { updatedAt?: string; publishedAt?: string };
 
 async function safeFetch<T>(label: string, request: Promise<T>): Promise<T> {
   try {
@@ -84,8 +87,13 @@ function toIsoDate(value?: string | null): string | undefined {
 }
 
 async function collectLocaleEntries(locale: Locale, addEntry: AddEntry): Promise<void> {
+  const solutionsEnabled = isSolutionsEnabled();
+
   for (const path of STATIC_PAGE_PATHS) {
     addEntry(toHref(path, locale));
+  }
+  if (solutionsEnabled) {
+    addEntry(toHref('/solutions', locale));
   }
 
   const [
@@ -96,6 +104,7 @@ async function collectLocaleEntries(locale: Locale, addEntry: AddEntry): Promise
     insightCategoriesRes,
     insightsRes,
     fileCategoriesRes,
+    solutionsRes,
   ] = await Promise.all([
     safeFetch('product categories', fetchApi<{ data?: CategoryRecord[] }>(api.categories, {
       locale,
@@ -128,6 +137,12 @@ async function collectLocaleEntries(locale: Locale, addEntry: AddEntry): Promise
       locale,
       pagination: { pageSize: 200 },
     })),
+    solutionsEnabled
+      ? safeFetch('solutions', fetchApi<{ data?: SolutionRecord[] }>(api.solutions, {
+          locale,
+          pagination: { pageSize: 200 },
+        }))
+      : Promise.resolve({} as { data?: SolutionRecord[] }),
   ]);
 
   for (const category of categoriesRes?.data ?? []) {
@@ -175,6 +190,11 @@ async function collectLocaleEntries(locale: Locale, addEntry: AddEntry): Promise
   for (const category of fileCategoriesRes?.data ?? []) {
     if (!category?.slug) continue;
     addEntry(toHref(`/support/download/${category.slug}`, locale), category.updatedAt ?? category.publishedAt);
+  }
+
+  for (const solution of solutionsRes?.data ?? []) {
+    if (!solution?.slug) continue;
+    addEntry(toHref(`/solutions/${solution.slug}`, locale), solution.updatedAt ?? solution.publishedAt);
   }
 }
 
