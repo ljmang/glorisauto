@@ -5,8 +5,8 @@
   import type { SearchItem } from '@/utils/searchIndex';
   import { toHref } from '@/utils/navigationData';
 
-  let { searchIndex, locale, messages, onSelect }: {
-    searchIndex: SearchItem[];
+  let { searchIndex = [], locale, messages, onSelect }: {
+    searchIndex?: SearchItem[];
     locale: string;
     messages: any;
     onSelect?: (item: SearchItem) => void;
@@ -19,13 +19,32 @@
 
   let fuse: Fuse<SearchItem> | null = $state(null);
   let mounted = $state(false);
+  let loadedItems: SearchItem[] | null = $state(null);
+  let loadingPromise: Promise<SearchItem[]> | null = null;
   const isRtl = $derived(locale === 'ar');
   const searchResultsHref = $derived(toHref(`/search?q=${encodeURIComponent(query)}`, locale));
 
+  async function ensureIndexLoaded(): Promise<SearchItem[]> {
+    if (searchIndex && searchIndex.length > 0) return searchIndex;
+    if (loadedItems) return loadedItems;
+    if (typeof window === 'undefined') return [];
+    if (!loadingPromise) {
+      loadingPromise = fetch(`/search-index/${locale}.json`)
+        .then((res) => (res.ok ? res.json() : []))
+        .then((data) => {
+          loadedItems = Array.isArray(data) ? data : [];
+          return loadedItems;
+        })
+        .catch(() => []);
+    }
+    return loadingPromise;
+  }
+
   // 初始化 Fuse.js（仅在客户端）
-  function initFuse() {
+  async function initFuse() {
     if (typeof window === 'undefined') return;
-    fuse = new Fuse(searchIndex, {
+    const items = await ensureIndexLoaded();
+    fuse = new Fuse(items, {
       keys: ['title', 'content'],
       threshold: 0.3,
       includeScore: true,
@@ -34,9 +53,9 @@
   }
 
   // 搜索函数
-  function performSearch(searchQuery: string) {
+  async function performSearch(searchQuery: string) {
     if (!mounted) return; // 确保只在客户端执行
-    if (!fuse) initFuse();
+    if (!fuse) await initFuse();
     if (!searchQuery.trim()) {
       results = [];
       return;

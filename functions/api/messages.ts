@@ -2,6 +2,7 @@ interface Env {
   RESEND_API_KEY?: string;
   RESEND_FROM?: string;
   RESEND_TO?: string;
+  TURNSTILE_SECRET_KEY?: string;
 }
 
 interface MessagePayload {
@@ -12,6 +13,8 @@ interface MessagePayload {
     country?: string;
     phone?: string;
     message?: string;
+    website?: string;
+    turnstileToken?: string;
   };
 }
 
@@ -61,6 +64,34 @@ export const onRequestPost = async (context: {
   }
 
   const d = body?.data;
+
+  // Honeypot anti-spam trap: silently accept bot submissions without sending email
+  if (typeof d?.website === 'string' && d.website.trim().length > 0) {
+    return jsonResponse({ data: { ok: true, id: null } }, 200);
+  }
+
+  // Optional Cloudflare Turnstile verification when TURNSTILE_SECRET_KEY is configured
+  const turnstileSecret = (env.TURNSTILE_SECRET_KEY || '').trim();
+  if (turnstileSecret) {
+    const token = (d?.turnstileToken || '').trim();
+    if (!token) {
+      return jsonResponse({ error: { message: 'Security verification failed. Please retry.' } }, 400);
+    }
+    const verifyRes = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({
+        secret: turnstileSecret,
+        response: token,
+        remoteip: request.headers.get('cf-connecting-ip') || '',
+      }),
+    });
+    const verifyJson = (await verifyRes.json().catch(() => ({}))) as { success?: boolean };
+    if (!verifyJson.success) {
+      return jsonResponse({ error: { message: 'Security verification failed. Please retry.' } }, 400);
+    }
+  }
+
   const type = (d?.type || 'Website Inquiry').trim().slice(0, 100);
   const name = (d?.name || '').trim().slice(0, 160);
   const email = (d?.email || '').trim().slice(0, 200);

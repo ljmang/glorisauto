@@ -218,7 +218,7 @@ const dealerHref = toHref('/become-dealer', locale);
               class="inline-flex items-center gap-1.5 text-sm font-semibold text-slate-800 transition-colors hover:text-orange-600"
             >
               <span>{t(messages, 'products.becomeDealer')}</span>
-              <span aria-hidden="true">→</span>
+              <span aria-hidden="true" class="inline-block rtl:rotate-180">→</span>
             </a>
           </div>
         </div>
@@ -444,7 +444,7 @@ const dealerHref = toHref('/become-dealer', locale);
                       </div>
                       <span
                         aria-hidden="true"
-                        class="mt-1 shrink-0 text-slate-400 transition-transform duration-200 group-hover:translate-x-1 group-hover:text-orange-500"
+                        class="mt-1 inline-block shrink-0 text-slate-400 transition-transform duration-200 group-hover:translate-x-1 group-hover:text-orange-500 rtl:rotate-180 rtl:group-hover:-translate-x-1"
                       >
                         →
                       </span>

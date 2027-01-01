@@ -7,7 +7,6 @@ import LanguageSwitcher from "@/components/LanguageSwitcher.astro";
 import Navigation from "@/components/Navigation.svelte";
 import MobileNavigation from "@/components/MobileNavigation.svelte";
 import SearchBox from "@/components/SearchBox.svelte";
-import { generateSearchIndex } from "@/utils/searchIndex";
 import { getSiteContactInfo } from "@/utils/siteContact";
 import { PhoneCall, Mail, Search } from "lucide-svelte";
 
@@ -21,7 +20,10 @@ interface Props {
 const { messages, locale, navData = [], siteSeo = null } = Astro.props;
 const currentPath = Astro.url.pathname;
 const isHelpPage = currentPath.split('/').includes('help');
-const searchIndex = await generateSearchIndex(locale);
+const searchMessages = {
+  search: (messages as Record<string, unknown>)?.search ?? {},
+  common: (messages as Record<string, unknown>)?.common ?? {},
+};
 
 const siteContact = getSiteContactInfo(siteSeo);
 const homeHref = toHref('/', locale);
@@ -93,9 +95,8 @@ const dealerCtaLabel = t(messages, 'dealer.headerCta');
       <div class={isHelpPage ? 'hidden' : 'hidden xl:block'}>
         <SearchBox
           client:idle
-          searchIndex={searchIndex}
           locale={locale}
-          messages={messages}
+          messages={searchMessages}
         />
       </div>
       <MobileNavigation

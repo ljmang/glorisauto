@@ -182,6 +182,16 @@ const formApiBase = (() => {
               placeholder={t(messages, 'form.messagePlaceholder')}
             />
           </div>
+          <div class="sr-only" aria-hidden="true">
+            <label for="contact-website">Website</label>
+            <input id="contact-website" name="website" type="text" tabindex="-1" autocomplete="off" />
+          </div>
+          {import.meta.env.PUBLIC_TURNSTILE_SITE_KEY && (
+            <>
+              <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer />
+              <div class="cf-turnstile" data-sitekey={import.meta.env.PUBLIC_TURNSTILE_SITE_KEY} />
+            </>
+          )}
           <button
             type="submit"
             id="contact-submit"
@@ -312,6 +322,8 @@ const formApiBase = (() => {
         inquiryTypeEl?.value?.trim() ||
         '';
       const message = messageEl?.value?.trim();
+      const website = form.querySelector('[name="website"]')?.value?.trim() || '';
+      const turnstileToken = form.querySelector('[name="cf-turnstile-response"]')?.value?.trim() || '';
 
       if (!name || !email || !inquiryTypeLabel || !message) return;
       if (!base) {
@@ -336,6 +348,8 @@ const formApiBase = (() => {
               email,
               phone,
               message: `${formTexts.inquiryType}: ${inquiryTypeLabel}\n\n${message}`,
+              website,
+              turnstileToken,
             },
           }),
         });

@@ -1862,7 +1862,7 @@
           "formats": {
             "large": {
               "ext": ".png",
-              "url": "https://assets.glorisauto.com/uploads/large_Chat_GPT_2026_11_27_21_41_01_ef7b6c683a.png",
+              "url": "https://assets.glorisauto.com/uploads/large_Chat_GPT_2026_11_27_21_41_01_ef7b6c683a.webp",
               "etag": "c7d1a3645a9152f9b677fd50b44742d4",
               "mime": "image/png",
               "name": "large_ChatGPT 图像 2026年11月27日 21_41_01.png",
@@ -1874,7 +1874,7 @@
             },
             "small": {
               "ext": ".png",
-              "url": "https://assets.glorisauto.com/uploads/small_Chat_GPT_2026_11_27_21_41_01_ef7b6c683a.png",
+              "url": "https://assets.glorisauto.com/uploads/small_Chat_GPT_2026_11_27_21_41_01_ef7b6c683a.webp",
               "etag": "db85e2ea7f014a44343e7fda749b585b",
               "mime": "image/png",
               "name": "small_ChatGPT 图像 2026年11月27日 21_41_01.png",
@@ -1886,7 +1886,7 @@
             },
             "medium": {
               "ext": ".png",
-              "url": "https://assets.glorisauto.com/uploads/medium_Chat_GPT_2026_11_27_21_41_01_ef7b6c683a.png",
+              "url": "https://assets.glorisauto.com/uploads/medium_Chat_GPT_2026_11_27_21_41_01_ef7b6c683a.webp",
               "etag": "f1834920bd41f70f9ea3e6317d580587",
               "mime": "image/png",
               "name": "medium_ChatGPT 图像 2026年11月27日 21_41_01.png",
@@ -1898,7 +1898,7 @@
             },
             "thumbnail": {
               "ext": ".png",
-              "url": "https://assets.glorisauto.com/uploads/thumbnail_Chat_GPT_2026_11_27_21_41_01_ef7b6c683a.png",
+              "url": "https://assets.glorisauto.com/uploads/thumbnail_Chat_GPT_2026_11_27_21_41_01_ef7b6c683a.webp",
               "etag": "d1167f525c6b37360a0d3e5e51805096",
               "mime": "image/png",
               "name": "thumbnail_ChatGPT 图像 2026年11月27日 21_41_01.png",
@@ -1912,7 +1912,7 @@
           "ext": ".png",
           "mime": "image/png",
           "size": 493.56,
-          "url": "https://assets.glorisauto.com/uploads/Chat_GPT_2026_11_27_21_41_01_ef7b6c683a.png",
+          "url": "https://assets.glorisauto.com/uploads/Chat_GPT_2026_11_27_21_41_01_ef7b6c683a.webp",
           "previewUrl": null,
           "createdAt": "2026-11-27T13:41:35.871Z",
           "updatedAt": "2026-11-27T13:41:35.871Z",
