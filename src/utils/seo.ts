@@ -215,7 +215,7 @@ function buildPublisher(siteSeo: SiteSeoAttributes | null | undefined, siteUrl: 
 }
 
 function buildOrganizationSchema(siteSeo: SiteSeoAttributes | null | undefined, siteUrl: string): JsonLdNode | null {
-  const name = firstNonEmpty(siteSeo?.companyName, siteSeo?.siteName);
+  const name = firstNonEmpty(siteSeo?.companyName, siteSeo?.siteName, 'Gloris Auto');
   if (!name) return null;
 
   const logoUrl = resolveImageUrl(siteSeo?.companyLogo);
@@ -225,6 +225,8 @@ function buildOrganizationSchema(siteSeo: SiteSeoAttributes | null | undefined, 
     '@context': 'https://schema.org',
     '@type': 'Organization',
     name,
+    legalName: 'Gloris Abrasive Technology (Guangdong) Co., Ltd.',
+    alternateName: ['Gloris', 'Gloris Auto', 'Parrot®', '鹦鹉®', '戈力斯研磨科技（广东）有限公司'],
     url: siteUrl,
     logo: logoUrl
       ? {
@@ -232,10 +234,109 @@ function buildOrganizationSchema(siteSeo: SiteSeoAttributes | null | undefined, 
           url: logoUrl,
         }
       : undefined,
+    knowsAbout: [
+      'Automotive Refinishing Abrasives',
+      'Film Sanding Discs',
+      'Dust-Free Dry Sanding Systems',
+      '2K Ultra-Fast Automotive Clear Coat',
+      '2K Alloy Body Filler',
+      'TPU Paint Protection Film (PPF)',
+      'Magnetron Sputtered Ceramic Automotive Window Film',
+    ],
     email: firstNonEmpty(siteSeo?.contactEmail),
     telephone: firstNonEmpty(siteSeo?.contactPhone),
     address: firstNonEmpty(siteSeo?.address),
     sameAs,
+  });
+}
+
+export function buildProductSchema(options: {
+  name: string;
+  description?: string;
+  url: string;
+  imageUrl?: string;
+  category?: string;
+  sku?: string;
+  brandName?: string;
+}): JsonLdNode | null {
+  const name = options.name?.trim();
+  if (!name) return null;
+
+  return toJsonLdNode({
+    '@context': 'https://schema.org',
+    '@type': 'Product',
+    name,
+    description: firstNonEmpty(options.description),
+    url: options.url,
+    image: firstNonEmpty(options.imageUrl),
+    sku: firstNonEmpty(options.sku),
+    category: firstNonEmpty(options.category),
+    brand: {
+      '@type': 'Brand',
+      name: firstNonEmpty(options.brandName, 'Parrot® (Gloris)'),
+    },
+    manufacturer: {
+      '@type': 'Organization',
+      name: 'Gloris Abrasive Technology (Guangdong) Co., Ltd.',
+    },
+  });
+}
+
+export function buildFaqSchema(
+  items: Array<{ question?: string | null; answer?: string | null }>
+): JsonLdNode | null {
+  const valid = items
+    .map((item) => ({
+      q: (item.question ?? '').replace(/\s+/g, ' ').trim(),
+      a: (item.answer ?? '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(),
+    }))
+    .filter((item) => item.q.length > 0 && item.a.length > 0);
+
+  if (valid.length === 0) return null;
+
+  return toJsonLdNode({
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: valid.map((item) => ({
+      '@type': 'Question',
+      name: item.q,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: item.a,
+      },
+    })),
+  });
+}
+
+export function buildHowToSchema(options: {
+  name: string;
+  description?: string;
+  url?: string;
+  imageUrl?: string;
+  steps: Array<{ name?: string | null; text?: string | null }>;
+}): JsonLdNode | null {
+  const name = options.name?.trim();
+  const validSteps = options.steps
+    .map((step, idx) => ({
+      name: (step.name ?? '').replace(/\s+/g, ' ').trim() || `Step ${idx + 1}`,
+      text: (step.text ?? '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(),
+    }))
+    .filter((step) => step.text.length > 0 || step.name.length > 0);
+
+  if (!name || validSteps.length === 0) return null;
+
+  return toJsonLdNode({
+    '@context': 'https://schema.org',
+    '@type': 'HowTo',
+    name,
+    description: firstNonEmpty(options.description),
+    image: firstNonEmpty(options.imageUrl),
+    step: validSteps.map((step, idx) => ({
+      '@type': 'HowToStep',
+      position: idx + 1,
+      name: step.name,
+      text: step.text || step.name,
+    })),
   });
 }
 

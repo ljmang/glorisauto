@@ -5,6 +5,7 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { type Locale, getLocale, localeDateTag } from '@/i18n/config';
 import { loadMessages, t } from '@/i18n';
+import { buildFaqSchema } from '@/utils/seo';
 import { fetchApi, api } from '@/utils/strapiApi';
 import { toHref } from '@/utils/navigationData';
 import { getHelpArticleStaticPaths } from '@/utils/helpStaticPaths';
@@ -337,6 +338,12 @@ const reviewedDateLabel = reviewedDate
       day: 'numeric',
     })
   : '';
+const helpFaqSchema = buildFaqSchema([
+  {
+    question: article.title,
+    answer: article.description || (typeof article.content === 'string' ? article.content.slice(0, 600) : ''),
+  },
+]);
 ---
 
 <BaseLayout
@@ -345,6 +352,7 @@ const reviewedDateLabel = reviewedDate
   seo={article.seo}
   pageType="article"
   breadcrumbs={breadcrumbItems}
+  jsonLd={helpFaqSchema}
   publishedTime={article.publishedAt}
   modifiedTime={article.updatedAt}
   messages={messages}

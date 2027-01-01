@@ -7,6 +7,7 @@ import InsightCard from '@/components/InsightCard.astro';
 import ArticleSampleCta from '@/components/ArticleSampleCta.astro';
 import { supportedLocales, type Locale, getLocale } from '@/i18n/config';
 import { loadMessages, t } from '@/i18n';
+import { buildHowToSchema } from '@/utils/seo';
 import { fetchApiWithLocaleFallback, api, parseImage, resolveLocalizedImageAltText } from '@/utils/strapiApi';
 import { toHref } from '@/utils/navigationData';
 import { isSolutionsEnabled } from '@/utils/featureFlags';
@@ -136,6 +137,28 @@ const breadcrumbItems = [
   { label: solution.title },
 ];
 
+const extractBlocksPlainText = (blocks: unknown): string => {
+  if (!Array.isArray(blocks)) return '';
+  return blocks
+    .map((block: any) =>
+      Array.isArray(block?.children)
+        ? block.children.map((c: any) => (typeof c?.text === 'string' ? c.text : '')).join('')
+        : ''
+    )
+    .filter(Boolean)
+    .join(' ');
+};
+
+const solutionHowToSchema = buildHowToSchema({
+  name: solution.heroTitle || solution.title,
+  description: solution.summary || solution.heroSubtitle,
+  imageUrl: cover?.src,
+  steps: processSteps.map((step) => ({
+    name: step.title,
+    text: extractBlocksPlainText(step.description),
+  })),
+});
+
 const pageTitle = `${solution.title} - ${t(messages, 'pageTitle.solutions')}`;
 const heroButtonHref = toHref(solution.heroButtonUrl || '/contact', locale);
 const heroButtonLabel = solution.heroButtonLabel || t(messages, 'products.leaveMessage');
@@ -149,6 +172,7 @@ const dealerHref = toHref('/become-dealer', locale);
   seo={solution.seo}
   pageType="collection"
   breadcrumbs={breadcrumbItems}
+  jsonLd={solutionHowToSchema}
   messages={messages}
   locale={locale}
 >

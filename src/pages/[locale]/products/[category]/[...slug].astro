@@ -2,6 +2,7 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { supportedLocales, type Locale, getLocale } from '@/i18n/config';
 import { loadMessages, t } from '@/i18n';
+import { buildProductSchema, buildFaqSchema, type JsonLdNode } from '@/utils/seo';
 import { fetchApi, api, parseImage, parseMediaItems, getMediaUrl } from '@/utils/strapiApi';
 import { toHref } from '@/utils/navigationData';
 import { buildCategoryTree, type CategoryTreeNode } from '@/utils/categoryTree';
@@ -348,6 +349,25 @@ const breadcrumbItems = [
   { label: categoryName, href: `/products/${effectiveCategorySlug}` },
   { label: product?.name ?? productSlug },
 ];
+
+const productUrl = new URL(canonicalHref, 'https://www.glorisauto.com').toString();
+const productSchema = product
+  ? buildProductSchema({
+      name: product.name,
+      description: productDescription,
+      url: productUrl,
+      imageUrl: productSeoImage?.src,
+      category: categoryName,
+      sku: product.slug,
+    })
+  : null;
+const productFaqSchema = buildFaqSchema(
+  faqItems.map((faq) => ({
+    question: faq.title,
+    answer: faq.contentHtml,
+  }))
+);
+const productJsonLd = [productSchema, productFaqSchema].filter((item): item is JsonLdNode => item != null);
 ---
 
 <BaseLayout
@@ -357,6 +377,7 @@ const breadcrumbItems = [
   seo={pageSeo}
   pageType="product"
   breadcrumbs={breadcrumbItems}
+  jsonLd={productJsonLd.length > 0 ? productJsonLd : null}
   messages={messages}
   locale={locale}
 >
