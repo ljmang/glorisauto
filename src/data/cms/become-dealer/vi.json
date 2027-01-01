@@ -1,0 +1,1968 @@
+{
+  "id": 79,
+  "documentId": "a9ijv7uv5l7d2z6123iztr8l",
+  "createdAt": "2026-09-22T08:05:40.326Z",
+  "updatedAt": "2026-09-23T14:24:12.985Z",
+  "publishedAt": "2026-09-23T14:40:59.717Z",
+  "locale": "vi",
+  "title": "Trở Thành Nhà Phân Phối Hoặc Đại Lý Vật Tư Hoàn Thiện Ô Tô Gloris",
+  "joinUsTitle": "Tham gia cùng chúng tôi ngay hôm nay",
+  "yourName": "Họ và tên",
+  "yourEmail": "Email của bạn",
+  "country": "Quốc gia/Khu vực",
+  "yourPhone": "Số điện thoại",
+  "message": "Tin nhắn",
+  "customerServiceTitle": "Chăm sóc khách hàng",
+  "advantagesTitle": "Gloris mang lại điều gì cho đối tác phân phối",
+  "introContent": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Gloris là nhà sản xuất và cung cấp sản phẩm sơn sửa ô tô, chuyên về chuẩn bị, sửa chữa và bảo vệ bề mặt. Danh mục sản phẩm toàn diện của chúng tôi bao gồm:",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Chúng tôi đang tìm kiếm nhà phân phối, nhà bán buôn, nhà nhập khẩu sản phẩm ô tô và đối tác kênh trên toàn thế giới để cùng phát triển thị trường địa phương.",
+          "type": "text"
+        }
+      ]
+    }
+  ],
+  "supportTitle": "Hỗ trợ nhà phân phối",
+  "processTitle": "Cách bắt đầu",
+  "productsTitle": "Sản phẩm Gloris",
+  "productsLinkLabel": "Xem tất cả sản phẩm",
+  "productsLink": "products/",
+  "articlesTitle": "Gloris mang lại điều gì cho đối tác phân phối",
+  "articlesLinkLabel": "Xem tất cả",
+  "articlesLink": "about/insights/",
+  "heroSubtitle": "Kết nối trực tiếp với nhà máy sản xuất vật tư thân vỏ ô tô hàng đầu Trung Quốc, xây dựng lợi thế cạnh tranh bền vững tại thị trường của bạn.",
+  "heroPrimaryLabel": "Đăng ký đại lý",
+  "heroPrimaryLink": "/products",
+  "heroSecondaryLabel": "Tải tài liệu chính sách",
+  "heroSecondaryLink": "#support",
+  "introProductLine": "Giấy nhám | Matit thân xe | Sơn bóng | Súng phun sơn | Sản phẩm đánh bóng | Phim cách nhiệt ô tô | PPF",
+  "faqTitle": "FAQ",
+  "processTagline": "Hợp tác cùng Gloris® để mang đến cho khách hàng giải pháp sơn sửa ô tô toàn diện hơn.",
+  "introMedia": {
+    "id": 403,
+    "documentId": "kabd8akkcxh3hvu2lti2emul",
+    "name": "products.webp",
+    "alternativeText": null,
+    "caption": null,
+    "width": 1200,
+    "height": 541,
+    "formats": {
+      "large": {
+        "ext": ".webp",
+        "url": "https://assets.glorisauto.com/uploads/large_products_54ef3ffa4e.webp",
+        "mime": "image/webp",
+        "name": "large_products.webp",
+        "path": null,
+        "size": 42.82,
+        "width": 1000,
+        "height": 451,
+        "sizeInBytes": 42822
+      },
+      "small": {
+        "ext": ".webp",
+        "url": "https://assets.glorisauto.com/uploads/small_products_54ef3ffa4e.webp",
+        "mime": "image/webp",
+        "name": "small_products.webp",
+        "path": null,
+        "size": 16.79,
+        "width": 500,
+        "height": 225,
+        "sizeInBytes": 16794
+      },
+      "medium": {
+        "ext": ".webp",
+        "url": "https://assets.glorisauto.com/uploads/medium_products_54ef3ffa4e.webp",
+        "mime": "image/webp",
+        "name": "medium_products.webp",
+        "path": null,
+        "size": 28.59,
+        "width": 750,
+        "height": 338,
+        "sizeInBytes": 28592
+      },
+      "thumbnail": {
+        "ext": ".webp",
+        "url": "https://assets.glorisauto.com/uploads/thumbnail_products_54ef3ffa4e.webp",
+        "mime": "image/webp",
+        "name": "thumbnail_products.webp",
+        "path": null,
+        "size": 6.33,
+        "width": 245,
+        "height": 110,
+        "sizeInBytes": 6332
+      }
+    },
+    "ext": ".webp",
+    "mime": "image/webp",
+    "size": 58.48,
+    "url": "https://assets.glorisauto.com/uploads/products_54ef3ffa4e.webp",
+    "previewUrl": null,
+    "createdAt": "2026-09-15T07:04:52.187Z",
+    "updatedAt": "2026-09-15T07:04:52.187Z",
+    "publishedAt": "2026-09-15T07:04:52.188Z",
+    "locale": null
+  },
+  "focus": [
+    {
+      "id": 1346,
+      "title": "Quyền phân phối độc quyền theo khu vực và lợi nhuận ổn định",
+      "content": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "bold": true,
+              "text": "Quyền phân phối theo khu vực rõ ràng, giá cả ổn định và biên lợi nhuận hợp lý để cùng phát triển kinh doanh lâu dài.",
+              "type": "text"
+            }
+          ]
+        }
+      ],
+      "url": null,
+      "cover": null
+    },
+    {
+      "id": 1347,
+      "title": "Hỗ trợ phát triển thị trường toàn diện",
+      "content": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "bold": true,
+              "text": "Cung cấp mẫu, đào tạo, tài liệu tiếp thị, sản phẩm demo và hỗ trợ trưng bày để giúp đại lý thu hút khách hàng.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "bold": true,
+              "text": "",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "bold": true,
+              "text": "",
+              "type": "text"
+            }
+          ]
+        }
+      ],
+      "url": null,
+      "cover": null
+    },
+    {
+      "id": 1348,
+      "title": "Chất lượng đáng tin cậy và dịch vụ hậu mãi",
+      "content": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "bold": true,
+              "text": "Chất lượng sản phẩm đồng nhất, hỗ trợ chuyên nghiệp, đầy đủ chứng từ và hóa đơn, cùng nguồn cung ổn định.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "bold": true,
+              "text": "",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "bold": true,
+              "text": "",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "bold": true,
+              "text": "",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "bold": true,
+              "text": "",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "bold": true,
+              "text": "",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "bold": true,
+              "text": "",
+              "type": "text"
+            }
+          ]
+        }
+      ],
+      "url": null,
+      "cover": null
+    }
+  ],
+  "supportItems": [
+    {
+      "id": 283,
+      "title": "Hỗ trợ mẫu sản phẩm miễn phí",
+      "description": "Dễ dàng thử nghiệm thị trường: Cung cấp mẫu miễn phí để nhà phân phối đánh giá hiệu năng sản phẩm và kiểm chứng nhu cầu tại địa phương.",
+      "icon": null
+    },
+    {
+      "id": 284,
+      "title": "Tài liệu kỹ thuật và hướng dẫn ứng dụng",
+      "description": "Hỗ trợ sản phẩm chuyên nghiệp: Cung cấp đầy đủ tài liệu kỹ thuật và hướng dẫn ứng dụng để đào tạo bán hàng và người dùng cuối.",
+      "icon": null
+    },
+    {
+      "id": 285,
+      "title": "Tài liệu tiếp thị chuyên nghiệp",
+      "description": "Hỗ trợ hình ảnh công nghiệp, catalogue sản phẩm và video quảng bá.",
+      "icon": null
+    },
+    {
+      "id": 286,
+      "title": "Chuỗi cung ứng trực tiếp, ổn định",
+      "description": "Nguồn hàng trực tiếp từ nhà máy: Năng lực sản xuất đáng tin cậy giúp duy trì chất lượng đồng nhất và giao hàng toàn cầu ổn định.",
+      "icon": null
+    },
+    {
+      "id": 287,
+      "title": "Bảo vệ khu vực và giá bán",
+      "description": "Bảo vệ thị trường: Áp dụng cơ chế kiểm soát nghiêm ngặt khu vực và giá bán để bảo vệ biên lợi nhuận của đối tác.",
+      "icon": null
+    },
+    {
+      "id": 288,
+      "title": "Chuyển tiếp khách hàng tiềm năng toàn cầu",
+      "description": "Hỗ trợ tìm kiếm khách hàng tiềm năng: Chuyển trực tiếp các yêu cầu kinh doanh tại địa phương từ hoạt động tiếp thị và SEO toàn cầu đến đối tác.",
+      "icon": null
+    }
+  ],
+  "supportGroups": [
+    {
+      "id": 31,
+      "title": "Hỗ trợ bán buôn toàn cầu của Gloris",
+      "ctaLabel": "Trở thành nhà bán buôn Gloris",
+      "ctaLink": "#dealer-form",
+      "items": []
+    },
+    {
+      "id": 32,
+      "title": "Hỗ trợ nhà phân phối toàn cầu của Gloris",
+      "ctaLabel": "Trở thành nhà phân phối Gloris",
+      "ctaLink": "#dealer-form",
+      "items": []
+    }
+  ],
+  "processSteps": [
+    {
+      "id": 189,
+      "title": "Gửi đơn đăng ký",
+      "description": "Chia sẻ thông tin doanh nghiệp để chúng tôi tìm hiểu nền tảng kinh doanh và phạm vi thị trường của bạn.",
+      "stepLabel": "01",
+      "cover": null
+    },
+    {
+      "id": 190,
+      "title": "Đánh giá thị trường và kênh phân phối",
+      "description": "Cùng trao đổi về thị trường mục tiêu, kênh bán hàng và các nhóm sản phẩm bạn quan tâm.",
+      "stepLabel": "02",
+      "cover": null
+    },
+    {
+      "id": 191,
+      "title": "Thử nghiệm mẫu sản phẩm",
+      "description": "Nhận thông tin và mẫu sản phẩm để thử nghiệm tại địa phương, đánh giá tiềm năng thị trường.",
+      "stepLabel": "03",
+      "cover": null
+    },
+    {
+      "id": 192,
+      "title": "Thảo luận điều khoản hợp tác và kế hoạch thị trường",
+      "description": "Thống nhất mô hình hợp tác, triển khai đơn hàng và hoạt động tiếp thị, cùng phát triển thị trường địa phương.",
+      "stepLabel": "04",
+      "cover": null
+    }
+  ],
+  "partnerProfile": {
+    "id": 16,
+    "title": "Đồng hành cùng Gloris",
+    "description": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "Chúng tôi coi trọng năng lực phát triển thị trường lâu dài, không chỉ những đơn hàng mua một lần.",
+            "type": "text"
+          }
+        ]
+      }
+    ],
+    "targetTitle": "Đối tác mục tiêu",
+    "idealTitle": "Đối tác phù hợp",
+    "ctaLabel": "Trở thành đối tác B2B của Gloris",
+    "ctaLink": "#dealer-form",
+    "targetItems": [],
+    "idealItems": []
+  },
+  "faqItems": [
+    {
+      "id": 91,
+      "question": "Gloris® có cấp quyền phân phối độc quyền theo khu vực không?",
+      "answer": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Có thể trao đổi về quyền phân phối theo khu vực và các điều khoản hợp tác dựa trên tiềm năng thị trường, năng lực của đối tác và kế hoạch cùng phát triển thị trường.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "question": "Tôi có thể thử sản phẩm trước khi trở thành nhà phân phối không?",
+      "answer": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Có. Khách hàng doanh nghiệp đủ điều kiện có thể yêu cầu mẫu để thử nghiệm tại thị trường địa phương và với khách hàng của mình.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "question": "Gloris® có cung cấp hỗ trợ kỹ thuật không?",
+      "answer": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Có. Gloris® cung cấp hỗ trợ kỹ thuật và hướng dẫn ứng dụng sản phẩm cho nhà phân phối cùng khách hàng của họ.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "question": "Tôi có thể mua nhiều dòng sản phẩm không?",
+      "answer": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Có. Gloris® cung cấp nhiều dòng sản phẩm gồm giấy nhám, matit thân xe, sơn bóng, súng phun sơn, sản phẩm đánh bóng, phim cách nhiệt ô tô và phim bảo vệ sơn (PPF).",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "question": "Gloris có hỗ trợ OEM / nhãn hàng riêng không?",
+      "answer": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Có. Giải pháp OEM và nhãn hàng riêng có thể được trao đổi với các đối tác đủ điều kiện theo yêu cầu cụ thể của từng thị trường.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "question": "Những quốc gia nào có thể đăng ký làm nhà phân phối Gloris®?",
+      "answer": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Gloris® chào đón nhà phân phối và đối tác kênh đủ điều kiện trên toàn thế giới, bao gồm nhà nhập khẩu, nhà bán buôn, nhà phân phối sản phẩm ô tô và các doanh nghiệp hậu mãi đã có chỗ đứng trên thị trường.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": 1815,
+      "documentId": "lu7boaq2ypgrzasdyoj6u6rk",
+      "createdAt": "2026-09-22T08:05:01.383Z",
+      "updatedAt": "2026-09-24T04:27:36.579Z",
+      "publishedAt": "2026-09-24T04:27:38.076Z",
+      "locale": "vi",
+      "name": "Giấy nhám nước siêu mịn A430",
+      "slug": "fine-water-sand-sheets-a430",
+      "sort": null,
+      "description": "Giấy nhám nước loại mịn Gloris A430 dành cho chà nhám tinh P2000, chuẩn bị bề mặt sơn và hoàn thiện trong quy trình sơn sửa ô tô.",
+      "productFeatures": "<p>Giấy kraft tẩm latex hạn chế cuộn mép; hạt mài liên kết bằng keo nhựa dẻo giúp chống rụng hạt, chà mượt và bền khi dùng trong nước.</p>\n\n### Giấy nhám tờ dùng cho chà khô và chà ướt\n\nPhù hợp cho cả chà nhám khô lẫn ướt, giúp giảm bụi và hạn chế nghẹt giấy nhám hiệu quả.\n\n### Công nghệ chống nước và chống rách\n\nTăng cường độ bền kết cấu, giúp giấy nhám bền hơn và kéo dài tuổi thọ sử dụng.\n\n### Phủ hạt bằng công nghệ tĩnh điện\n\nGiúp hạt mài phân bố đồng đều, tăng tốc độ cắt và duy trì hiệu suất chà nhám ổn định.\n\n### Đế giấy sợi gia cường\n\nĐế giấy sợi dày, gia cường giúp sản phẩm linh hoạt hơn và có độ bền cao.",
+      "industryPainPoints": "<p>Giấy nhám nước thông thường ngâm nước dễ mềm nhũn, rụng hạt mài và tạo vết cào sâu.</p>",
+      "cover": {
+        "id": 38,
+        "documentId": "jxoq6z9tw0yqv97hdun7z50q",
+        "name": "fine-water-sand-sheets-p2000-packagingwebp",
+        "alternativeText": "fine water sand sheets p2000 for ultra fine sanding and surface finishing",
+        "caption": "P2000 ultra-fine sanding sheets ideal for polishing preparation and high-precision surface finishing.",
+        "width": 1200,
+        "height": 1200,
+        "formats": {
+          "large": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/large_2000_a1c63eb0dd.webp",
+            "mime": "image/webp",
+            "name": "large_fine-water-sand-sheets-p2000-packagingwebp",
+            "path": null,
+            "size": 22.52,
+            "width": 1000,
+            "height": 1000,
+            "sizeInBytes": 22522
+          },
+          "small": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/small_2000_a1c63eb0dd.webp",
+            "mime": "image/webp",
+            "name": "small_fine-water-sand-sheets-p2000-packagingwebp",
+            "path": null,
+            "size": 8.98,
+            "width": 500,
+            "height": 500,
+            "sizeInBytes": 8978
+          },
+          "medium": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/medium_2000_a1c63eb0dd.webp",
+            "mime": "image/webp",
+            "name": "medium_fine-water-sand-sheets-p2000-packagingwebp",
+            "path": null,
+            "size": 15.56,
+            "width": 750,
+            "height": 750,
+            "sizeInBytes": 15560
+          },
+          "thumbnail": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/thumbnail_2000_a1c63eb0dd.webp",
+            "mime": "image/webp",
+            "name": "thumbnail_fine-water-sand-sheets-p2000-packagingwebp",
+            "path": null,
+            "size": 1.89,
+            "width": 156,
+            "height": 156,
+            "sizeInBytes": 1888
+          }
+        },
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 30.23,
+        "url": "https://assets.glorisauto.com/uploads/2000_a1c63eb0dd.webp",
+        "previewUrl": null,
+        "createdAt": "2026-03-11T11:45:17.484Z",
+        "updatedAt": "2026-07-01T16:59:46.905Z",
+        "publishedAt": "2026-03-11T11:45:17.484Z",
+        "locale": null
+      },
+      "images": [
+        {
+          "id": 38,
+          "documentId": "jxoq6z9tw0yqv97hdun7z50q",
+          "name": "fine-water-sand-sheets-p2000-packagingwebp",
+          "alternativeText": "fine water sand sheets p2000 for ultra fine sanding and surface finishing",
+          "caption": "P2000 ultra-fine sanding sheets ideal for polishing preparation and high-precision surface finishing.",
+          "width": 1200,
+          "height": 1200,
+          "formats": {
+            "large": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/large_2000_a1c63eb0dd.webp",
+              "mime": "image/webp",
+              "name": "large_fine-water-sand-sheets-p2000-packagingwebp",
+              "path": null,
+              "size": 22.52,
+              "width": 1000,
+              "height": 1000,
+              "sizeInBytes": 22522
+            },
+            "small": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/small_2000_a1c63eb0dd.webp",
+              "mime": "image/webp",
+              "name": "small_fine-water-sand-sheets-p2000-packagingwebp",
+              "path": null,
+              "size": 8.98,
+              "width": 500,
+              "height": 500,
+              "sizeInBytes": 8978
+            },
+            "medium": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/medium_2000_a1c63eb0dd.webp",
+              "mime": "image/webp",
+              "name": "medium_fine-water-sand-sheets-p2000-packagingwebp",
+              "path": null,
+              "size": 15.56,
+              "width": 750,
+              "height": 750,
+              "sizeInBytes": 15560
+            },
+            "thumbnail": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/thumbnail_2000_a1c63eb0dd.webp",
+              "mime": "image/webp",
+              "name": "thumbnail_fine-water-sand-sheets-p2000-packagingwebp",
+              "path": null,
+              "size": 1.89,
+              "width": 156,
+              "height": 156,
+              "sizeInBytes": 1888
+            }
+          },
+          "ext": ".webp",
+          "mime": "image/webp",
+          "size": 30.23,
+          "url": "https://assets.glorisauto.com/uploads/2000_a1c63eb0dd.webp",
+          "previewUrl": null,
+          "createdAt": "2026-03-11T11:45:17.484Z",
+          "updatedAt": "2026-07-01T16:59:46.905Z",
+          "publishedAt": "2026-03-11T11:45:17.484Z",
+          "locale": null
+        },
+        {
+          "id": 39,
+          "documentId": "ifsa69660qe5ttjokaltvobz",
+          "name": "fine-water-sand-sheets-p1500-packaging.webp",
+          "alternativeText": "fine water sand sheets p1500 packaging for wet and dry automotive sanding",
+          "caption": "P1500 fine water sand sheets designed for smooth wet and dry sanding in automotive finishing.",
+          "width": 1200,
+          "height": 1200,
+          "formats": {
+            "large": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/large_1500_7910c610d3.webp",
+              "mime": "image/webp",
+              "name": "large_fine-water-sand-sheets-p1500-packaging.webp",
+              "path": null,
+              "size": 23.11,
+              "width": 1000,
+              "height": 1000,
+              "sizeInBytes": 23114
+            },
+            "small": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/small_1500_7910c610d3.webp",
+              "mime": "image/webp",
+              "name": "small_fine-water-sand-sheets-p1500-packaging.webp",
+              "path": null,
+              "size": 9.35,
+              "width": 500,
+              "height": 500,
+              "sizeInBytes": 9350
+            },
+            "medium": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/medium_1500_7910c610d3.webp",
+              "mime": "image/webp",
+              "name": "medium_fine-water-sand-sheets-p1500-packaging.webp",
+              "path": null,
+              "size": 16.06,
+              "width": 750,
+              "height": 750,
+              "sizeInBytes": 16058
+            },
+            "thumbnail": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/thumbnail_1500_7910c610d3.webp",
+              "mime": "image/webp",
+              "name": "thumbnail_fine-water-sand-sheets-p1500-packaging.webp",
+              "path": null,
+              "size": 1.93,
+              "width": 156,
+              "height": 156,
+              "sizeInBytes": 1928
+            }
+          },
+          "ext": ".webp",
+          "mime": "image/webp",
+          "size": 32.08,
+          "url": "https://assets.glorisauto.com/uploads/1500_7910c610d3.webp",
+          "previewUrl": null,
+          "createdAt": "2026-03-11T11:45:17.514Z",
+          "updatedAt": "2026-07-01T16:59:34.792Z",
+          "publishedAt": "2026-03-11T11:45:17.514Z",
+          "locale": null
+        },
+        {
+          "id": 145,
+          "documentId": "ovo9r7ytxwg8iudzbahl6mg5",
+          "name": "fine-water-sand-sheets-application.webp",
+          "alternativeText": "fine water sand sheets for wet and dry sanding in automotive paint finishing",
+          "caption": "Suitable for wet and dry sanding, reducing clogging and delivering smooth, consistent surface finishing.",
+          "width": 1000,
+          "height": 1000,
+          "formats": {
+            "small": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/small_photo_14_b1bedac650.webp",
+              "mime": "image/webp",
+              "name": "small_photo_14.webp",
+              "path": null,
+              "size": 18.77,
+              "width": 500,
+              "height": 500,
+              "sizeInBytes": 18768
+            },
+            "medium": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/medium_photo_14_b1bedac650.webp",
+              "mime": "image/webp",
+              "name": "medium_photo_14.webp",
+              "path": null,
+              "size": 29.81,
+              "width": 750,
+              "height": 750,
+              "sizeInBytes": 29806
+            },
+            "thumbnail": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/thumbnail_photo_14_b1bedac650.webp",
+              "mime": "image/webp",
+              "name": "thumbnail_photo_14.webp",
+              "path": null,
+              "size": 3.39,
+              "width": 156,
+              "height": 156,
+              "sizeInBytes": 3386
+            }
+          },
+          "ext": ".webp",
+          "mime": "image/webp",
+          "size": 54.25,
+          "url": "https://assets.glorisauto.com/uploads/photo_14_b1bedac650.webp",
+          "previewUrl": null,
+          "createdAt": "2026-04-15T11:01:24.768Z",
+          "updatedAt": "2026-04-15T17:25:43.644Z",
+          "publishedAt": "2026-04-15T11:01:24.768Z",
+          "locale": null
+        },
+        {
+          "id": 438,
+          "documentId": "gjt2vb4oni4t6bf3pwdn9mc8",
+          "name": "gloris_p2000_fine_water_sand_sheets_a430_sanding_work.jpg",
+          "alternativeText": "Technician uses Gloris P2000 Fine Water Sand Sheets A430 for surface wet sanding, automotive refinish sanding operation",
+          "caption": "Gloris P2000 Fine Water Sand Sheets A430: Fine grit waterproof sand sheets for automotive refinish wet sanding.",
+          "width": 1000,
+          "height": 1000,
+          "formats": {
+            "small": {
+              "ext": ".jpg",
+              "url": "https://assets.glorisauto.com/uploads/small_1_f5f5ca344e.jpg",
+              "mime": "image/jpeg",
+              "name": "small_精磨水砂纸- 1.jpg",
+              "path": null,
+              "size": 31.47,
+              "width": 500,
+              "height": 500,
+              "sizeInBytes": 31471
+            },
+            "medium": {
+              "ext": ".jpg",
+              "url": "https://assets.glorisauto.com/uploads/medium_1_f5f5ca344e.jpg",
+              "mime": "image/jpeg",
+              "name": "medium_精磨水砂纸- 1.jpg",
+              "path": null,
+              "size": 60.33,
+              "width": 750,
+              "height": 750,
+              "sizeInBytes": 60328
+            },
+            "thumbnail": {
+              "ext": ".jpg",
+              "url": "https://assets.glorisauto.com/uploads/thumbnail_1_f5f5ca344e.jpg",
+              "mime": "image/jpeg",
+              "name": "thumbnail_精磨水砂纸- 1.jpg",
+              "path": null,
+              "size": 4.94,
+              "width": 156,
+              "height": 156,
+              "sizeInBytes": 4936
+            }
+          },
+          "ext": ".jpg",
+          "mime": "image/jpeg",
+          "size": 94.99,
+          "url": "https://assets.glorisauto.com/uploads/1_f5f5ca344e.jpg",
+          "previewUrl": null,
+          "createdAt": "2026-09-24T03:42:00.366Z",
+          "updatedAt": "2026-09-24T07:38:24.890Z",
+          "publishedAt": "2026-09-24T03:42:00.371Z",
+          "locale": null
+        }
+      ],
+      "category": {
+        "id": 675,
+        "documentId": "xpxi2v20lqdlw2iyfpkx1fuh",
+        "name": "Nhám siêu mịn",
+        "createdAt": "2026-09-22T07:48:38.594Z",
+        "updatedAt": "2026-09-24T00:16:07.604Z",
+        "publishedAt": "2026-09-24T00:16:07.844Z",
+        "locale": "vi",
+        "description": "Dòng sản phẩm nhám siêu mịn chuyên dụng xử lý bụi sơn và chuẩn bị bề mặt trước khi đánh bóng.",
+        "sort": 4,
+        "slug": "fine-sanding"
+      }
+    },
+    {
+      "id": 1810,
+      "documentId": "zd1cymjk224e0ts89xzeduv5",
+      "createdAt": "2026-09-22T08:04:58.244Z",
+      "updatedAt": "2026-09-24T04:27:31.841Z",
+      "publishedAt": "2026-09-24T04:27:33.458Z",
+      "locale": "vi",
+      "name": "Phim cách nhiệt ô tô Nano Ceramic",
+      "slug": "ceramic-automotive-window-film",
+      "sort": null,
+      "description": "Phim cách nhiệt ô tô Nano Ceramic Gloris giúp cản tia UV và tia hồng ngoại, thân thiện với tín hiệu, có nhiều cấp độ VLT và tùy chọn đổi màu cho kính chắn gió, kính bên và kính sau.",
+      "productFeatures": "<p>Hạt gốm vô cơ, không chứa kim loại; có nhiều mức truyền sáng từ 15% đến 75%, cho tầm nhìn rõ và hạn chế chói khi lái xe ban đêm. Các phiên bản có thời hạn bảo hành khác nhau theo bảng thông số.</p>\n\n### Thông số kỹ thuật\n\n| Mã sản phẩm | Đặc tính | Ứng dụng | Độ dày | Kích thước (m) | VLT | UVR | IRR | TSER | VLR trong | VLR ngoài | Bảo hành |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| M70 | UVR 100% | Kính chắn gió trước | 2 mil | 1,52 × 30 | 75% | 100% | 60% | 33% | 9% | 9% | 5 năm |\n| M15 | UVR 100% | Kính hông và kính sau | 2 mil | 1,52 × 30 | 15% | 100% | 55% | 49% | 43% | 9% | — |\n| M2 | Đổi màu | Kính chắn gió trước | 2 mil | 1,52 × 30 | 60% | 99% | 90% | 52% | 10% | 15% | 8 năm |\n| DH5090 | Siêu trong | Kính hông và kính sau | 2 mil | 1,52 × 30 | 50% | 99% | 90% | 56% | 8% | 9% | 8 năm |\n| DH3590 | Siêu trong | Kính hông và kính sau | 2 mil | 1,52 × 30 | 35% | 99% | 90% | 61% | 8% | 9% | 8 năm |\n| DH1590 | Siêu trong | Kính hông và kính sau | 2 mil | 1,52 × 30 | 15% | 99% | 90% | 66% | 8% | 9% | 8 năm |\n\n### Công nghệ nano gốm tiên tiến\n\nPhim cách nhiệt nano gốm ô tô sử dụng các hạt nano gốm được chế tạo chính xác, giúp cản nhiệt hiệu quả mà vẫn duy trì tầm nhìn trong và rõ.\n\n![Phim cách nhiệt ô tô có độ trong quang học cao và khả năng chống chói](https://assets.glorisauto.com/uploads/ppt_en_10_1x_e9d48d1d27.webp)\n\n### Cản nhiệt vượt trội\n\nSo với phim nhuộm màu truyền thống, phim giúp giảm nhiệt độ trong khoang xe, tăng sự thoải mái khi lái và hoạt động ổn định trong nhiều điều kiện thời tiết.\n\n![Phim cách nhiệt nano gốm ô tô có khả năng cản nhiệt vượt trội](https://assets.glorisauto.com/uploads/ppt_en_08_1x_de1b278da5.webp)\n\n### Độ phản xạ thấp, tầm nhìn rõ\n\nLớp phim gốm có độ truyền sáng cao, hạn chế chói và phản xạ, cho tầm nhìn tự nhiên, rõ nét vào ban ngày, ban đêm và khi thời tiết bất lợi.\n\n### Bảo vệ khỏi tia UV và hồng ngoại\n\nChặn tới 100% tia UV có hại và một phần đáng kể bức xạ hồng ngoại, giúp bảo vệ người ngồi trong xe và hạn chế vật liệu nội thất bạc màu, hư hại do nắng.\n\n![Minh họa khả năng ngăn tia UV của phim cách nhiệt gốm ô tô](https://assets.glorisauto.com/uploads/metallic_automotive_window_film_en_1_a903996517.webp)\n\n### Không gây nhiễu tín hiệu\n\nCấu trúc gốm tiên tiến không gây nhiễu sóng radio, di động, Bluetooth hoặc Wi‑Fi trong xe, giúp các thiết bị điện tử kết nối liền mạch.\n\n### Bền bỉ, chống chịu thời tiết\n\nLớp nano gốm có khả năng chống chịu nhiệt, độ ẩm và tác động môi trường, giúp bảo vệ nội thất xe lâu dài và duy trì hiệu năng ổn định.",
+      "industryPainPoints": "<p>Phim tráng kim loại thường gây nhiễu tín hiệu điện thoại, GPS và dễ bị oxy hóa mép kính sau 1-2 năm.</p>",
+      "cover": {
+        "id": 117,
+        "documentId": "nju1tv8o0g5yfv7fpbubvv30",
+        "name": "metallic-automotive-window-film-packaging.webp",
+        "alternativeText": "metallic automotive window film packaging for car tinting heat rejection and privacy protection",
+        "caption": "Professional metallic automotive window film designed for heat rejection, glare reduction, and privacy enhancement in vehicle applications.",
+        "width": 800,
+        "height": 800,
+        "formats": {
+          "small": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/small_automotive_window_film_5_8eadb2a6d6-4ade7cf29d1b.webp",
+            "mime": "image/webp",
+            "name": "small_metallic-automotive-window-film-packaging.webp",
+            "path": null,
+            "size": 13.77,
+            "width": 500,
+            "height": 500,
+            "sizeInBytes": 13774
+          },
+          "medium": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/medium_automotive_window_film_5_8eadb2a6d6-c114aee19321.webp",
+            "mime": "image/webp",
+            "name": "medium_metallic-automotive-window-film-packaging.webp",
+            "path": null,
+            "size": 23.2,
+            "width": 750,
+            "height": 750,
+            "sizeInBytes": 23198
+          },
+          "thumbnail": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/thumbnail_automotive_window_film_5_8eadb2a6d6-03a13fab3ffb.webp",
+            "mime": "image/webp",
+            "name": "thumbnail_metallic-automotive-window-film-packaging.webp",
+            "path": null,
+            "size": 2.87,
+            "width": 156,
+            "height": 156,
+            "sizeInBytes": 2872
+          }
+        },
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 25.47,
+        "url": "https://assets.glorisauto.com/uploads/automotive_window_film_5_8eadb2a6d6-377b016177c1.webp",
+        "previewUrl": null,
+        "createdAt": "2026-04-14T17:31:16.654Z",
+        "updatedAt": "2026-10-26T02:42:26.114Z",
+        "publishedAt": "2026-04-14T17:31:16.654Z",
+        "locale": null
+      },
+      "images": [
+        {
+          "id": 160,
+          "documentId": "v2eugin9e5o6kntdi6gtbfws",
+          "name": "ceramic-automotive-window-film-packaging.webp",
+          "alternativeText": "ceramic automotive window film packaging for heat rejection and car tinting applications",
+          "caption": "Professional ceramic automotive window film designed for heat rejection, UV protection, and vehicle window tinting applications.",
+          "width": 800,
+          "height": 800,
+          "formats": {
+            "small": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/small_automotive_window_film_cover_1_dda1105d92-4ade7cf29d1b.webp",
+              "mime": "image/webp",
+              "name": "small_ceramic-automotive-window-film-packaging.webp",
+              "path": null,
+              "size": 13.77,
+              "width": 500,
+              "height": 500,
+              "sizeInBytes": 13774
+            },
+            "medium": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/medium_automotive_window_film_cover_1_dda1105d92-c114aee19321.webp",
+              "mime": "image/webp",
+              "name": "medium_ceramic-automotive-window-film-packaging.webp",
+              "path": null,
+              "size": 23.2,
+              "width": 750,
+              "height": 750,
+              "sizeInBytes": 23198
+            },
+            "thumbnail": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/thumbnail_automotive_window_film_cover_1_dda1105d92-03a13fab3ffb.webp",
+              "mime": "image/webp",
+              "name": "thumbnail_ceramic-automotive-window-film-packaging.webp",
+              "path": null,
+              "size": 2.87,
+              "width": 156,
+              "height": 156,
+              "sizeInBytes": 2872
+            }
+          },
+          "ext": ".webp",
+          "mime": "image/webp",
+          "size": 25.47,
+          "url": "https://assets.glorisauto.com/uploads/automotive_window_film_cover_1_dda1105d92-377b016177c1.webp",
+          "previewUrl": null,
+          "createdAt": "2026-04-15T16:55:15.371Z",
+          "updatedAt": "2026-10-26T02:42:26.230Z",
+          "publishedAt": "2026-04-15T16:55:15.371Z",
+          "locale": null
+        },
+        {
+          "id": 146,
+          "documentId": "pkq0tva9yqt5cuuwgc6zwmy5",
+          "name": "window-film-real-packaging.jpg.webp",
+          "alternativeText": "hybrid metal ceramic automotive window film roll real factory packaging for car tinting applications",
+          "caption": "Real factory packaging of hybrid metal ceramic automotive window film ensuring stable performance and consistent quality for professional installation.",
+          "width": 1000,
+          "height": 1000,
+          "formats": {
+            "small": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/small_photo_9_8043d997d2.webp",
+              "mime": "image/webp",
+              "name": "small_window-film-real-packaging.jpg.webp",
+              "path": null,
+              "size": 21.57,
+              "width": 500,
+              "height": 500,
+              "sizeInBytes": 21572
+            },
+            "medium": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/medium_photo_9_8043d997d2.webp",
+              "mime": "image/webp",
+              "name": "medium_window-film-real-packaging.jpg.webp",
+              "path": null,
+              "size": 32.5,
+              "width": 750,
+              "height": 750,
+              "sizeInBytes": 32498
+            },
+            "thumbnail": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/thumbnail_photo_9_8043d997d2.webp",
+              "mime": "image/webp",
+              "name": "thumbnail_window-film-real-packaging.jpg.webp",
+              "path": null,
+              "size": 3.04,
+              "width": 156,
+              "height": 156,
+              "sizeInBytes": 3042
+            }
+          },
+          "ext": ".webp",
+          "mime": "image/webp",
+          "size": 65.54,
+          "url": "https://assets.glorisauto.com/uploads/photo_9_8043d997d2.webp",
+          "previewUrl": null,
+          "createdAt": "2026-04-15T11:01:24.850Z",
+          "updatedAt": "2026-07-28T12:14:58.254Z",
+          "publishedAt": "2026-04-15T11:01:24.851Z",
+          "locale": null
+        },
+        {
+          "id": 126,
+          "documentId": "hqcrdaaf6hw52hgub5swimnw",
+          "name": "window-film-real-packaging2.webp",
+          "alternativeText": "ceramic automotive window film roll packaging real factory supply for car tinting use",
+          "caption": "Real factory packaging of ceramic automotive window film, ensuring stable quality for professional window tinting applications.",
+          "width": 1000,
+          "height": 1000,
+          "formats": {
+            "small": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/small_photo_20_027b96ba3b.webp",
+              "mime": "image/webp",
+              "name": "small_photo_20.webp",
+              "path": null,
+              "size": 23.06,
+              "width": 500,
+              "height": 500,
+              "sizeInBytes": 23058
+            },
+            "medium": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/medium_photo_20_027b96ba3b.webp",
+              "mime": "image/webp",
+              "name": "medium_photo_20.webp",
+              "path": null,
+              "size": 33.41,
+              "width": 750,
+              "height": 750,
+              "sizeInBytes": 33406
+            },
+            "thumbnail": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/thumbnail_photo_20_027b96ba3b.webp",
+              "mime": "image/webp",
+              "name": "thumbnail_photo_20.webp",
+              "path": null,
+              "size": 4.07,
+              "width": 156,
+              "height": 156,
+              "sizeInBytes": 4066
+            }
+          },
+          "ext": ".webp",
+          "mime": "image/webp",
+          "size": 57.93,
+          "url": "https://assets.glorisauto.com/uploads/photo_20_027b96ba3b.webp",
+          "previewUrl": null,
+          "createdAt": "2026-04-15T11:01:08.929Z",
+          "updatedAt": "2026-04-23T16:10:35.048Z",
+          "publishedAt": "2026-04-15T11:01:08.930Z",
+          "locale": null
+        },
+        {
+          "id": 132,
+          "documentId": "pym434i900o4eqzhnibvmqow",
+          "name": "ceramic-automotive-window-film-application.webp",
+          "alternativeText": "ceramic automotive window film installed on car windows for heat rejection UV protection and privacy",
+          "caption": "Installed ceramic window film provides excellent heat rejection, UV protection, and enhanced driving comfort with improved privacy.",
+          "width": 1000,
+          "height": 1000,
+          "formats": {
+            "small": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/small_photo_10_15d89358dd.webp",
+              "mime": "image/webp",
+              "name": "small_photo_10.webp",
+              "path": null,
+              "size": 40.3,
+              "width": 500,
+              "height": 500,
+              "sizeInBytes": 40300
+            },
+            "medium": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/medium_photo_10_15d89358dd.webp",
+              "mime": "image/webp",
+              "name": "medium_photo_10.webp",
+              "path": null,
+              "size": 65.88,
+              "width": 750,
+              "height": 750,
+              "sizeInBytes": 65876
+            },
+            "thumbnail": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/thumbnail_photo_10_15d89358dd.webp",
+              "mime": "image/webp",
+              "name": "thumbnail_photo_10.webp",
+              "path": null,
+              "size": 6.97,
+              "width": 156,
+              "height": 156,
+              "sizeInBytes": 6968
+            }
+          },
+          "ext": ".webp",
+          "mime": "image/webp",
+          "size": 107.14,
+          "url": "https://assets.glorisauto.com/uploads/photo_10_15d89358dd.webp",
+          "previewUrl": null,
+          "createdAt": "2026-04-15T11:01:10.037Z",
+          "updatedAt": "2026-04-15T16:43:10.486Z",
+          "publishedAt": "2026-04-15T11:01:10.038Z",
+          "locale": null
+        },
+        {
+          "id": 437,
+          "documentId": "mvb4vnl6jstyu19umh08yr7u",
+          "name": "gloris_hybrid_metal_ceramic_window_film_luxury_suv_showcase.jpg",
+          "alternativeText": "Luxury SUV installed with Gloris Hybrid Metal-Ceramic Automotive Window Film, finished vehicle showcase of automotive window tint",
+          "caption": "Gloris Hybrid Metal-Ceramic Automotive Window Film: High-performance automotive window tint for luxury vehicles.",
+          "width": 1000,
+          "height": 1000,
+          "formats": {
+            "small": {
+              "ext": ".jpg",
+              "url": "https://assets.glorisauto.com/uploads/small_1_5f91641b2d.jpg",
+              "mime": "image/jpeg",
+              "name": "small_窗膜- 1.jpg",
+              "path": null,
+              "size": 55.26,
+              "width": 500,
+              "height": 500,
+              "sizeInBytes": 55256
+            },
+            "medium": {
+              "ext": ".jpg",
+              "url": "https://assets.glorisauto.com/uploads/medium_1_5f91641b2d.jpg",
+              "mime": "image/jpeg",
+              "name": "medium_窗膜- 1.jpg",
+              "path": null,
+              "size": 102.98,
+              "width": 750,
+              "height": 750,
+              "sizeInBytes": 102983
+            },
+            "thumbnail": {
+              "ext": ".jpg",
+              "url": "https://assets.glorisauto.com/uploads/thumbnail_1_5f91641b2d.jpg",
+              "mime": "image/jpeg",
+              "name": "thumbnail_窗膜- 1.jpg",
+              "path": null,
+              "size": 7.64,
+              "width": 156,
+              "height": 156,
+              "sizeInBytes": 7635
+            }
+          },
+          "ext": ".jpg",
+          "mime": "image/jpeg",
+          "size": 157.03,
+          "url": "https://assets.glorisauto.com/uploads/1_5f91641b2d.jpg",
+          "previewUrl": null,
+          "createdAt": "2026-09-24T03:42:00.351Z",
+          "updatedAt": "2026-09-24T07:28:41.421Z",
+          "publishedAt": "2026-09-24T03:42:00.352Z",
+          "locale": null
+        },
+        {
+          "id": 417,
+          "documentId": "mzh6bbwy53zoy2pqc2stl011",
+          "name": "gloris_hybrid_metal_ceramic_window_film_effect_showcase.jpg",
+          "alternativeText": "Gloris Hybrid Metal-Ceramic Automotive Window Film applied on luxury SUV side windows, finished automotive window tint showcase",
+          "caption": "Gloris Hybrid Metal-Ceramic Automotive Window Film: High-performance automotive window tint for enhanced privacy and heat rejection.",
+          "width": 1000,
+          "height": 1000,
+          "formats": {
+            "small": {
+              "ext": ".jpg",
+              "url": "https://assets.glorisauto.com/uploads/small_2_1643ae6e35.jpg",
+              "mime": "image/jpeg",
+              "name": "small_窗膜- 2.jpg",
+              "path": null,
+              "size": 38.07,
+              "width": 500,
+              "height": 500,
+              "sizeInBytes": 38071
+            },
+            "medium": {
+              "ext": ".jpg",
+              "url": "https://assets.glorisauto.com/uploads/medium_2_1643ae6e35.jpg",
+              "mime": "image/jpeg",
+              "name": "medium_窗膜- 2.jpg",
+              "path": null,
+              "size": 67.55,
+              "width": 750,
+              "height": 750,
+              "sizeInBytes": 67545
+            },
+            "thumbnail": {
+              "ext": ".jpg",
+              "url": "https://assets.glorisauto.com/uploads/thumbnail_2_1643ae6e35.jpg",
+              "mime": "image/jpeg",
+              "name": "thumbnail_窗膜- 2.jpg",
+              "path": null,
+              "size": 6.49,
+              "width": 156,
+              "height": 156,
+              "sizeInBytes": 6492
+            }
+          },
+          "ext": ".jpg",
+          "mime": "image/jpeg",
+          "size": 99.86,
+          "url": "https://assets.glorisauto.com/uploads/2_1643ae6e35.jpg",
+          "previewUrl": null,
+          "createdAt": "2026-09-24T03:41:44.489Z",
+          "updatedAt": "2026-09-24T07:30:09.064Z",
+          "publishedAt": "2026-09-24T03:41:44.490Z",
+          "locale": null
+        },
+        {
+          "id": 424,
+          "documentId": "bj55bodqfxvnvjzp8achotco",
+          "name": "gloris_ultra_hd_metallic_windshield_window_film_installation_work.jpg",
+          "alternativeText": "Technician installs Gloris Ultra HD Metallic Windshield Window Film on car windshield, automotive front window film construction",
+          "caption": "Gloris Ultra HD Metallic Windshield Window Film: Ultra HD metallic automotive windshield film installation for front windscreen.",
+          "width": 1000,
+          "height": 1000,
+          "formats": {
+            "small": {
+              "ext": ".jpg",
+              "url": "https://assets.glorisauto.com/uploads/small_3_4cb01bc0b6.jpg",
+              "mime": "image/jpeg",
+              "name": "small_窗膜- 3.jpg",
+              "path": null,
+              "size": 42.08,
+              "width": 500,
+              "height": 500,
+              "sizeInBytes": 42075
+            },
+            "medium": {
+              "ext": ".jpg",
+              "url": "https://assets.glorisauto.com/uploads/medium_3_4cb01bc0b6.jpg",
+              "mime": "image/jpeg",
+              "name": "medium_窗膜- 3.jpg",
+              "path": null,
+              "size": 76.79,
+              "width": 750,
+              "height": 750,
+              "sizeInBytes": 76786
+            },
+            "thumbnail": {
+              "ext": ".jpg",
+              "url": "https://assets.glorisauto.com/uploads/thumbnail_3_4cb01bc0b6.jpg",
+              "mime": "image/jpeg",
+              "name": "thumbnail_窗膜- 3.jpg",
+              "path": null,
+              "size": 6.77,
+              "width": 156,
+              "height": 156,
+              "sizeInBytes": 6768
+            }
+          },
+          "ext": ".jpg",
+          "mime": "image/jpeg",
+          "size": 116.34,
+          "url": "https://assets.glorisauto.com/uploads/3_4cb01bc0b6.jpg",
+          "previewUrl": null,
+          "createdAt": "2026-09-24T03:41:50.692Z",
+          "updatedAt": "2026-09-24T07:32:03.670Z",
+          "publishedAt": "2026-09-24T03:41:50.693Z",
+          "locale": null
+        },
+        {
+          "id": 422,
+          "documentId": "kx6w1pczn0h7fnt2p2m36kqe",
+          "name": "gloris_shatterproof_auto_window_film_installation_work.jpg",
+          "alternativeText": "Technician installs Gloris Shatterproof Auto Window Film on car glass, construction process of automotive safety window film",
+          "caption": "Gloris Shatterproof Auto Window Film: Safety shatter-resistant auto window film installation for car glass protection.",
+          "width": 1000,
+          "height": 1000,
+          "formats": {
+            "small": {
+              "ext": ".jpg",
+              "url": "https://assets.glorisauto.com/uploads/small_4_545b4104f2.jpg",
+              "mime": "image/jpeg",
+              "name": "small_窗膜- 4.jpg",
+              "path": null,
+              "size": 40.58,
+              "width": 500,
+              "height": 500,
+              "sizeInBytes": 40581
+            },
+            "medium": {
+              "ext": ".jpg",
+              "url": "https://assets.glorisauto.com/uploads/medium_4_545b4104f2.jpg",
+              "mime": "image/jpeg",
+              "name": "medium_窗膜- 4.jpg",
+              "path": null,
+              "size": 71.65,
+              "width": 750,
+              "height": 750,
+              "sizeInBytes": 71651
+            },
+            "thumbnail": {
+              "ext": ".jpg",
+              "url": "https://assets.glorisauto.com/uploads/thumbnail_4_545b4104f2.jpg",
+              "mime": "image/jpeg",
+              "name": "thumbnail_窗膜- 4.jpg",
+              "path": null,
+              "size": 6.83,
+              "width": 156,
+              "height": 156,
+              "sizeInBytes": 6830
+            }
+          },
+          "ext": ".jpg",
+          "mime": "image/jpeg",
+          "size": 105.65,
+          "url": "https://assets.glorisauto.com/uploads/4_545b4104f2.jpg",
+          "previewUrl": null,
+          "createdAt": "2026-09-24T03:41:49.285Z",
+          "updatedAt": "2026-09-24T07:31:08.550Z",
+          "publishedAt": "2026-09-24T03:41:49.288Z",
+          "locale": null
+        },
+        {
+          "id": 425,
+          "documentId": "u6hs9duxrbdmsqqrvnj8umsw",
+          "name": "gloris_ultra_hd_metallic_rear_window_film_installation_work.jpg",
+          "alternativeText": "Technician installs Gloris Ultra HD Metallic Window Film on car rear windshield, automotive rear window film construction",
+          "caption": "Gloris Ultra HD Metallic Window Film: Installation on car rear windshield for heat rejection and clear vision.",
+          "width": 1000,
+          "height": 1000,
+          "formats": {
+            "small": {
+              "ext": ".jpg",
+              "url": "https://assets.glorisauto.com/uploads/small_5_5efef7d5dd.jpg",
+              "mime": "image/jpeg",
+              "name": "small_窗膜- 5.jpg",
+              "path": null,
+              "size": 43.84,
+              "width": 500,
+              "height": 500,
+              "sizeInBytes": 43841
+            },
+            "medium": {
+              "ext": ".jpg",
+              "url": "https://assets.glorisauto.com/uploads/medium_5_5efef7d5dd.jpg",
+              "mime": "image/jpeg",
+              "name": "medium_窗膜- 5.jpg",
+              "path": null,
+              "size": 79.56,
+              "width": 750,
+              "height": 750,
+              "sizeInBytes": 79562
+            },
+            "thumbnail": {
+              "ext": ".jpg",
+              "url": "https://assets.glorisauto.com/uploads/thumbnail_5_5efef7d5dd.jpg",
+              "mime": "image/jpeg",
+              "name": "thumbnail_窗膜- 5.jpg",
+              "path": null,
+              "size": 6.44,
+              "width": 156,
+              "height": 156,
+              "sizeInBytes": 6438
+            }
+          },
+          "ext": ".jpg",
+          "mime": "image/jpeg",
+          "size": 117.15,
+          "url": "https://assets.glorisauto.com/uploads/5_5efef7d5dd.jpg",
+          "previewUrl": null,
+          "createdAt": "2026-09-24T03:41:54.145Z",
+          "updatedAt": "2026-09-24T07:33:06.126Z",
+          "publishedAt": "2026-09-24T03:41:54.146Z",
+          "locale": null
+        }
+      ],
+      "category": {
+        "id": 680,
+        "documentId": "cricyr4sw353nzldylfd8wm8",
+        "name": "Phim cách nhiệt ô tô",
+        "createdAt": "2026-09-22T07:48:35.973Z",
+        "updatedAt": "2026-09-24T00:17:33.719Z",
+        "publishedAt": "2026-09-24T00:17:34.116Z",
+        "locale": "vi",
+        "description": "Phim cách nhiệt Gloris gồm dòng kim loại phún xạ magnetron, lai gốm-kim loại và nano gốm cho kính chắn gió, kính hông và kính sau, đáp ứng đa dạng nhu cầu cản nhiệt và truyền sáng.",
+        "sort": 4,
+        "slug": "automotive-window-film"
+      }
+    },
+    {
+      "id": 1811,
+      "documentId": "gtkm8fvbpbhezim2b3qswefz",
+      "createdAt": "2026-09-22T08:04:51.078Z",
+      "updatedAt": "2026-09-24T04:27:32.491Z",
+      "publishedAt": "2026-09-24T04:27:34.136Z",
+      "locale": "vi",
+      "name": "Đĩa chà nhám màng phim 17 lỗ",
+      "slug": "17holes-film-master-sanding-disc",
+      "sort": 1,
+      "description": "Đĩa chà nhám màng phim 17 lỗ P80–P2000 với hạt mài gốm lai, đế phim PET và lớp phủ chống nghẹt, phù hợp cho bả matit, sơn lót và sơn sửa ô tô.",
+      "productFeatures": "<p>Lớp nền màng phim PET chịu lực cao, phủ hạt mài đồng đều bằng công nghệ tĩnh điện, liên kết nhựa tổng hợp chịu nhiệt, hệ thống 17 lỗ chuẩn hút bụi triệt để, tuổi thọ gấp 2-3 lần giấy nhám giấy thông thường.</p>\n\n### Cấu tạo nhiều lớp\n\n![Cấu tạo nhiều lớp của đĩa chà nhám màng phim 17 lỗ](https://assets.glorisauto.com/uploads/17_holes_film_master_sanding_disc_en_1_87ef985655.webp)\n\n**· Hạt mài gốm lai** — Cắt nhanh, ổn định  \n**· Liên kết nhựa hai lớp** — Giữ hạt mài chắc chắn  \n**· Đế phim polyester** — Linh hoạt, chống rách  \n**· Mặt lưng móc & vòng** — Gắn và tháo nhanh\n\n### Hạt mài hỗn hợp gốm và zirconia\n\nCho khả năng cắt mạnh hơn, loại bỏ vật liệu nhanh hơn đến 2 lần so với hạt mài thông thường, đồng thời kéo dài tuổi thọ sử dụng.\n\n![Hạt mài gốm và zirconia trên đĩa chà nhám màng phim](https://assets.glorisauto.com/uploads/17_holes_film_master_sanding_disc_en_2_0543996345.webp)\n\n### Đế phim polyester\n\nĐế phim polyester có độ bền cao, phẳng và ổn định hơn đế giấy truyền thống. Khả năng chống rách tốt giúp sản phẩm phù hợp cho cả chà nhám khô lẫn chà nhám ướt.\n\n### Lớp phủ chống nghẹt\n\nGiúp hạn chế bụi tích tụ và kéo dài thời gian chà nhám hiệu quả, đặc biệt khi chà bả matit và sơn lót.\n\n![Lớp phủ chống nghẹt giúp hạn chế bụi tích tụ](https://assets.glorisauto.com/uploads/17_holes_film_master_sanding_disc_en_3_e2e7f022aa.webp)\n\n### Phân bố hạt mài bằng công nghệ tĩnh điện\n\nCông nghệ phủ tĩnh điện giúp hạt mài phân bố đồng đều và có hướng sắc bén hơn, cải thiện độ ổn định khi cắt cũng như chất lượng hoàn thiện bề mặt.\n\n![Hạt mài được phân bố đồng đều bằng công nghệ tĩnh điện](https://assets.glorisauto.com/uploads/17_holes_film_master_sanding_disc_en_4_02878a79ff.webp)\n\n### Thiết kế móc & vòng\n\nMặt lưng bám chắc giúp đĩa vận hành ổn định, đồng thời cho phép lắp đặt và thay thế nhanh — phù hợp với quy trình chà nhám liên tục.\n\n### Ứng dụng đa dạng\n\nNgoài sơn sửa ô tô, sản phẩm còn phù hợp cho gia công kim loại, chế biến gỗ, gia công đá và hoàn thiện bề mặt linh kiện điện tử (3C).\n\n![Ứng dụng đĩa nhám trong sửa chữa ô tô, gia công kim loại, gỗ, đá và linh kiện điện tử](https://assets.glorisauto.com/uploads/17_holes_film_master_sanding_disc_en_5_ee66a4bcb3.webp)\n\n### Hỗ trợ nhà phân phối từ Gloris\n\nGloris hỗ trợ nhà phân phối quốc tế bằng mẫu sản phẩm, tài liệu kỹ thuật, hình ảnh, video ứng dụng, catalogue, tư vấn bao bì và nguồn cung bán buôn ổn định. Với các đối tác đủ điều kiện, hai bên có thể trao đổi thêm về cơ hội hợp tác thị trường dựa trên sản lượng đặt hàng và nhu cầu tại từng khu vực.\n\n[Trở thành nhà phân phối](https://www.glorisauto.com/vi/about/dealer/)",
+      "industryPainPoints": "<p>Trong quá trình xả nhám matit và sơn lót, giấy nhám thông thường dễ bị bết dính, mòn không đều hoặc rách khi chà mép chi tiết góc cạnh, dẫn đến việc phải sơn lại tốn kém thời gian và chi phí.</p>",
+      "cover": {
+        "id": 149,
+        "documentId": "gtbke2az0z0v5rbuhwxzm48f",
+        "name": "Front view of 17-hole film  sandpaper disc.webp",
+        "alternativeText": "17 holes film backing sanding disc with uniform hole pattern for dust extraction",
+        "caption": "Precision 17-hole design ensures efficient dust extraction and consistent sanding performance.",
+        "width": 1000,
+        "height": 1000,
+        "formats": {
+          "small": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/small_photo_31_a32750b19a.webp",
+            "mime": "image/webp",
+            "name": "small_Front view of 17-hole film  sandpaper disc.webp",
+            "path": null,
+            "size": 10.56,
+            "width": 500,
+            "height": 500,
+            "sizeInBytes": 10556
+          },
+          "medium": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/medium_photo_31_a32750b19a.webp",
+            "mime": "image/webp",
+            "name": "medium_Front view of 17-hole film  sandpaper disc.webp",
+            "path": null,
+            "size": 18.86,
+            "width": 750,
+            "height": 750,
+            "sizeInBytes": 18858
+          },
+          "thumbnail": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/thumbnail_photo_31_a32750b19a.webp",
+            "mime": "image/webp",
+            "name": "thumbnail_Front view of 17-hole film  sandpaper disc.webp",
+            "path": null,
+            "size": 3.28,
+            "width": 156,
+            "height": 156,
+            "sizeInBytes": 3284
+          }
+        },
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 37.31,
+        "url": "https://assets.glorisauto.com/uploads/photo_31_a32750b19a.webp",
+        "previewUrl": null,
+        "createdAt": "2026-04-15T14:29:02.008Z",
+        "updatedAt": "2026-04-22T14:08:52.629Z",
+        "publishedAt": "2026-04-15T14:29:02.008Z",
+        "locale": null
+      },
+      "images": [
+        {
+          "id": 107,
+          "documentId": "es4lhtlchdhlnebmq5s8omcn",
+          "name": "film-sanding-disc-demo.mp4",
+          "alternativeText": " Film Sanding Disc for Automotive Refinishing | Dust-Free Sanding Demo",
+          "caption": "This video demonstrates the  film sanding disc used in automotive refinishing and industrial surface preparation.  Featuring a durable film backing and optimized hole pattern, it ensures efficient dust extraction and consistent sanding performance.  Ideal for body shops, paint sanding, and fine surface finishing applications.",
+          "width": null,
+          "height": null,
+          "formats": null,
+          "ext": ".mp4",
+          "mime": "video/mp4",
+          "size": 4771.12,
+          "url": "https://assets.glorisauto.com/uploads/20260209154258_d50f82b2c0.mp4",
+          "previewUrl": null,
+          "createdAt": "2026-04-10T14:24:02.995Z",
+          "updatedAt": "2026-04-15T14:48:47.910Z",
+          "publishedAt": "2026-04-10T14:24:02.995Z",
+          "locale": null
+        },
+        {
+          "id": 123,
+          "documentId": "ifef7uq8pi5takendn42yi94",
+          "name": "17 holes film sanding disc packaging image.webp",
+          "alternativeText": "17 holes film sanding disc packaging for wholesale automotive refinishing supplies",
+          "caption": "Bulk packaging of 17 holes film sanding discs for automotive refinishing and industrial supply.",
+          "width": 1000,
+          "height": 1000,
+          "formats": {
+            "small": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/small_photo_3_61df0d0266.webp",
+              "mime": "image/webp",
+              "name": "small_17 holes film sanding disc packaging image.webp",
+              "path": null,
+              "size": 16.14,
+              "width": 500,
+              "height": 500,
+              "sizeInBytes": 16144
+            },
+            "medium": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/medium_photo_3_61df0d0266.webp",
+              "mime": "image/webp",
+              "name": "medium_17 holes film sanding disc packaging image.webp",
+              "path": null,
+              "size": 26,
+              "width": 750,
+              "height": 750,
+              "sizeInBytes": 25998
+            },
+            "thumbnail": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/thumbnail_photo_3_61df0d0266.webp",
+              "mime": "image/webp",
+              "name": "thumbnail_17 holes film sanding disc packaging image.webp",
+              "path": null,
+              "size": 3.95,
+              "width": 156,
+              "height": 156,
+              "sizeInBytes": 3954
+            }
+          },
+          "ext": ".webp",
+          "mime": "image/webp",
+          "size": 38.62,
+          "url": "https://assets.glorisauto.com/uploads/photo_3_61df0d0266.webp",
+          "previewUrl": null,
+          "createdAt": "2026-04-15T11:01:03.130Z",
+          "updatedAt": "2026-05-09T10:01:15.087Z",
+          "publishedAt": "2026-04-15T11:01:03.130Z",
+          "locale": null
+        },
+        {
+          "id": 149,
+          "documentId": "gtbke2az0z0v5rbuhwxzm48f",
+          "name": "Front view of 17-hole film  sandpaper disc.webp",
+          "alternativeText": "17 holes film backing sanding disc with uniform hole pattern for dust extraction",
+          "caption": "Precision 17-hole design ensures efficient dust extraction and consistent sanding performance.",
+          "width": 1000,
+          "height": 1000,
+          "formats": {
+            "small": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/small_photo_31_a32750b19a.webp",
+              "mime": "image/webp",
+              "name": "small_Front view of 17-hole film  sandpaper disc.webp",
+              "path": null,
+              "size": 10.56,
+              "width": 500,
+              "height": 500,
+              "sizeInBytes": 10556
+            },
+            "medium": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/medium_photo_31_a32750b19a.webp",
+              "mime": "image/webp",
+              "name": "medium_Front view of 17-hole film  sandpaper disc.webp",
+              "path": null,
+              "size": 18.86,
+              "width": 750,
+              "height": 750,
+              "sizeInBytes": 18858
+            },
+            "thumbnail": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/thumbnail_photo_31_a32750b19a.webp",
+              "mime": "image/webp",
+              "name": "thumbnail_Front view of 17-hole film  sandpaper disc.webp",
+              "path": null,
+              "size": 3.28,
+              "width": 156,
+              "height": 156,
+              "sizeInBytes": 3284
+            }
+          },
+          "ext": ".webp",
+          "mime": "image/webp",
+          "size": 37.31,
+          "url": "https://assets.glorisauto.com/uploads/photo_31_a32750b19a.webp",
+          "previewUrl": null,
+          "createdAt": "2026-04-15T14:29:02.008Z",
+          "updatedAt": "2026-04-22T14:08:52.629Z",
+          "publishedAt": "2026-04-15T14:29:02.008Z",
+          "locale": null
+        },
+        {
+          "id": 113,
+          "documentId": "x3l9jmrjz1hb7hkgizcg92v6",
+          "name": "17 Back view of the perforated film abrasive paper disc.webp",
+          "alternativeText": "film backing sanding disc with durable surface for fine automotive sanding",
+          "caption": "Durable film backing provides flexibility and longer lifespan for automotive surface sanding.",
+          "width": 1200,
+          "height": 1200,
+          "formats": {
+            "large": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/large_17_holes_film_master_sanding_disc_a3bc950997.webp",
+              "mime": "image/webp",
+              "name": "large_17 Back view of the perforated film abrasive paper disc.webp",
+              "path": null,
+              "size": 51.15,
+              "width": 1000,
+              "height": 1000,
+              "sizeInBytes": 51150
+            },
+            "small": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/small_17_holes_film_master_sanding_disc_a3bc950997.webp",
+              "mime": "image/webp",
+              "name": "small_17 Back view of the perforated film abrasive paper disc.webp",
+              "path": null,
+              "size": 15.52,
+              "width": 500,
+              "height": 500,
+              "sizeInBytes": 15518
+            },
+            "medium": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/medium_17_holes_film_master_sanding_disc_a3bc950997.webp",
+              "mime": "image/webp",
+              "name": "medium_17 Back view of the perforated film abrasive paper disc.webp",
+              "path": null,
+              "size": 30.92,
+              "width": 750,
+              "height": 750,
+              "sizeInBytes": 30916
+            },
+            "thumbnail": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/thumbnail_17_holes_film_master_sanding_disc_a3bc950997.webp",
+              "mime": "image/webp",
+              "name": "thumbnail_17 Back view of the perforated film abrasive paper disc.webp",
+              "path": null,
+              "size": 3.96,
+              "width": 156,
+              "height": 156,
+              "sizeInBytes": 3956
+            }
+          },
+          "ext": ".webp",
+          "mime": "image/webp",
+          "size": 82.87,
+          "url": "https://assets.glorisauto.com/uploads/17_holes_film_master_sanding_disc_a3bc950997.webp",
+          "previewUrl": null,
+          "createdAt": "2026-04-13T17:47:08.618Z",
+          "updatedAt": "2026-04-21T10:15:18.223Z",
+          "publishedAt": "2026-04-13T17:47:08.619Z",
+          "locale": null
+        },
+        {
+          "id": 92,
+          "documentId": "txavy6hkwi7ig8xvzbn6r6ee",
+          "name": "automotive-sanding-application.webp",
+          "alternativeText": "automotive sanding disc in use for car paint surface refinishing",
+          "caption": "Ideal for automotive paint sanding and surface preparation in body shop applications.",
+          "width": 1200,
+          "height": 1200,
+          "formats": {
+            "large": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/large_film_master_sanding_disc_3_dbec4927c9.webp",
+              "mime": "image/webp",
+              "name": "large_film_master_sanding_disc_3.webp",
+              "path": null,
+              "size": 40.51,
+              "width": 1000,
+              "height": 1000,
+              "sizeInBytes": 40514
+            },
+            "small": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/small_film_master_sanding_disc_3_dbec4927c9.webp",
+              "mime": "image/webp",
+              "name": "small_film_master_sanding_disc_3.webp",
+              "path": null,
+              "size": 17.72,
+              "width": 500,
+              "height": 500,
+              "sizeInBytes": 17720
+            },
+            "medium": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/medium_film_master_sanding_disc_3_dbec4927c9.webp",
+              "mime": "image/webp",
+              "name": "medium_film_master_sanding_disc_3.webp",
+              "path": null,
+              "size": 29.86,
+              "width": 750,
+              "height": 750,
+              "sizeInBytes": 29856
+            },
+            "thumbnail": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/thumbnail_film_master_sanding_disc_3_dbec4927c9.webp",
+              "mime": "image/webp",
+              "name": "thumbnail_film_master_sanding_disc_3.webp",
+              "path": null,
+              "size": 4.3,
+              "width": 156,
+              "height": 156,
+              "sizeInBytes": 4298
+            }
+          },
+          "ext": ".webp",
+          "mime": "image/webp",
+          "size": 65.56,
+          "url": "https://assets.glorisauto.com/uploads/film_master_sanding_disc_3_dbec4927c9.webp",
+          "previewUrl": null,
+          "createdAt": "2026-04-07T11:01:21.615Z",
+          "updatedAt": "2026-04-15T14:41:55.349Z",
+          "publishedAt": "2026-04-07T11:01:21.615Z",
+          "locale": null
+        }
+      ],
+      "category": {
+        "id": 674,
+        "documentId": "un8qm7lqbp42rb1fpxvw7q26",
+        "name": "Đĩa nhám màng film",
+        "createdAt": "2026-09-22T07:48:38.176Z",
+        "updatedAt": "2026-09-24T00:16:06.941Z",
+        "publishedAt": "2026-09-24T00:16:07.211Z",
+        "locale": "vi",
+        "description": "Đĩa nhám màng film mài khô siêu mịn, bề mặt mài đồng đều, độ dẻo dai và độ bền vượt trội.",
+        "sort": 1,
+        "slug": "film-sanding-disc"
+      }
+    }
+  ],
+  "articles": [
+    {
+      "id": 1141,
+      "documentId": "l5gaclqs0ywgqlgoqn3masf7",
+      "createdAt": "2026-09-22T08:05:29.952Z",
+      "updatedAt": "2026-10-26T02:23:38.586Z",
+      "publishedAt": "2026-09-23T14:41:15.523Z",
+      "locale": "vi",
+      "title": "Hạt mài oxit nhôm và gốm lai: Cách chọn giấy nhám cho từng công đoạn",
+      "description": "So sánh hạt mài oxit nhôm và gốm lai theo hiệu suất ở từng công đoạn chà nhám ô tô, giúp người mua B2B và kỹ thuật viên cân đối hiệu quả, chi phí và chất lượng bề mặt.",
+      "slug": "aluminum-oxide-vs-ceramic-blend-abrasives",
+      "sort": 250,
+      "coverAlt": null,
+      "cover": {
+        "id": 243,
+        "documentId": "ct3xflgv37yafb3s5wtc4a2v",
+        "name": "Aluminum Oxide vs Ceramic Blend Abrasives image.webp",
+        "alternativeText": "Aluminum oxide vs ceramic abrasive sandpaper comparison for automotive sanding applications",
+        "caption": "Comparing aluminum oxide and ceramic abrasives to choose the right sandpaper for each stage of automotive surface repair",
+        "width": 800,
+        "height": 450,
+        "formats": {
+          "small": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/small_ddbb5f7cecaffa8ac59c12383be6882e_1_517f9a0a88.webp",
+            "mime": "image/webp",
+            "name": "small_Aluminum Oxide vs Ceramic Blend Abrasives image.webp",
+            "path": null,
+            "size": 12.05,
+            "width": 500,
+            "height": 281,
+            "sizeInBytes": 12054
+          },
+          "medium": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/medium_ddbb5f7cecaffa8ac59c12383be6882e_1_517f9a0a88.webp",
+            "mime": "image/webp",
+            "name": "medium_Aluminum Oxide vs Ceramic Blend Abrasives image.webp",
+            "path": null,
+            "size": 19.82,
+            "width": 750,
+            "height": 422,
+            "sizeInBytes": 19820
+          },
+          "thumbnail": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/thumbnail_ddbb5f7cecaffa8ac59c12383be6882e_1_517f9a0a88.webp",
+            "mime": "image/webp",
+            "name": "thumbnail_Aluminum Oxide vs Ceramic Blend Abrasives image.webp",
+            "path": null,
+            "size": 4.51,
+            "width": 245,
+            "height": 138,
+            "sizeInBytes": 4512
+          }
+        },
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 25.62,
+        "url": "https://assets.glorisauto.com/uploads/ddbb5f7cecaffa8ac59c12383be6882e_1_517f9a0a88.webp",
+        "previewUrl": null,
+        "createdAt": "2026-04-30T15:04:14.782Z",
+        "updatedAt": "2026-05-29T15:33:01.766Z",
+        "publishedAt": "2026-04-30T15:04:14.783Z",
+        "locale": null
+      },
+      "insight_category": {
+        "id": 117,
+        "documentId": "refue6cgx7wam0d0nz3eeyqi",
+        "createdAt": "2026-09-22T08:04:49.302Z",
+        "updatedAt": "2026-09-23T14:00:16.760Z",
+        "publishedAt": "2026-09-23T14:41:24.972Z",
+        "locale": "vi",
+        "name": "Dự án thực tế",
+        "description": "Các tình huống ứng dụng giải pháp sửa chữa bề mặt ô tô và phim ô tô.",
+        "sort": 1,
+        "slug": "application-cases"
+      }
+    },
+    {
+      "id": 1143,
+      "documentId": "g5pk1gpcyrdv9fv9k28zshde",
+      "createdAt": "2026-09-22T08:05:30.597Z",
+      "updatedAt": "2026-09-23T14:16:44.603Z",
+      "publishedAt": "2026-09-23T14:41:16.333Z",
+      "locale": "vi",
+      "title": "Từ cản nhiệt đến phong cách và riêng tư: Xu hướng nâng cấp phim cách nhiệt ô tô",
+      "description": "Người dùng ngày càng đánh giá phim cách nhiệt toàn diện hơn, từ thẩm mỹ, riêng tư, khả năng duy trì tín hiệu đến dịch vụ bảo hành dài hạn.",
+      "slug": "auto-window-film-demand-is-upgrading",
+      "sort": 300,
+      "coverAlt": null,
+      "cover": {
+        "id": 86,
+        "documentId": "urs3jfqvslmwjhihokwovq2t",
+        "name": "blog_0406_5.webp",
+        "alternativeText": null,
+        "caption": null,
+        "width": 800,
+        "height": 440,
+        "formats": {
+          "small": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/small_blog_0406_5_630a46a55d.webp",
+            "mime": "image/webp",
+            "name": "small_blog_0406_5.webp",
+            "path": null,
+            "size": 11.85,
+            "width": 500,
+            "height": 275,
+            "sizeInBytes": 11852
+          },
+          "medium": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/medium_blog_0406_5_630a46a55d.webp",
+            "mime": "image/webp",
+            "name": "medium_blog_0406_5.webp",
+            "path": null,
+            "size": 19.05,
+            "width": 750,
+            "height": 412,
+            "sizeInBytes": 19054
+          },
+          "thumbnail": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/thumbnail_blog_0406_5_630a46a55d.webp",
+            "mime": "image/webp",
+            "name": "thumbnail_blog_0406_5.webp",
+            "path": null,
+            "size": 5.1,
+            "width": 245,
+            "height": 135,
+            "sizeInBytes": 5098
+          }
+        },
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 24.35,
+        "url": "https://assets.glorisauto.com/uploads/blog_0406_5_630a46a55d.webp",
+        "previewUrl": null,
+        "createdAt": "2026-04-06T10:39:27.159Z",
+        "updatedAt": "2026-04-16T10:16:44.600Z",
+        "publishedAt": "2026-04-06T10:39:27.159Z",
+        "locale": null
+      },
+      "insight_category": {
+        "id": 118,
+        "documentId": "z61gqpdm00p8vxkl14shekq3",
+        "createdAt": "2026-09-22T08:04:49.798Z",
+        "updatedAt": "2026-09-23T14:00:16.535Z",
+        "publishedAt": "2026-09-23T14:41:25.378Z",
+        "locale": "vi",
+        "name": "Xu hướng thị trường",
+        "description": null,
+        "sort": 2,
+        "slug": "market-trends"
+      }
+    },
+    {
+      "id": 1155,
+      "documentId": "etefhowyrqa5f4fpyzrdto8o",
+      "createdAt": "2026-09-22T08:05:35.398Z",
+      "updatedAt": "2026-10-26T02:23:38.932Z",
+      "publishedAt": "2026-09-23T14:41:20.896Z",
+      "locale": "vi",
+      "title": "Cách chọn matit hợp kim Parrot 2K và matit nhập khẩu cho sửa chữa ô tô",
+      "description": "So sánh matit hợp kim Parrot® 2K với mẫu matit mịn loại 668R qua vị trí sản phẩm, hiệu năng thi công, dữ liệu thử nghiệm nội bộ và tiêu chí lựa chọn.",
+      "slug": "how-to-choose-parrot-2k-alloy-putty-and-Imported-body-filler-for-automotive-repair",
+      "sort": 230,
+      "coverAlt": null,
+      "cover": {
+        "id": 264,
+        "documentId": "j0klml9l5r0k185bvp5u7mls",
+        "name": " parrot-2k-alloy-putty-vs-imported-body-filler-cover.webp",
+        "alternativeText": "Parrot 2K alloy putty and imported body filler comparison for automotive repair applications",
+        "caption": "A practical comparison of Parrot 2K Alloy Putty and imported body filler for automotive surface repair, sanding efficiency and refinishing preparation.",
+        "width": 400,
+        "height": 220,
+        "formats": {
+          "thumbnail": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/thumbnail_20260605_800_f828c4e269.webp",
+            "mime": "image/webp",
+            "name": "thumbnail_20260605博客-800尺寸.webp",
+            "path": null,
+            "size": 9.07,
+            "width": 245,
+            "height": 135,
+            "sizeInBytes": 9068
+          }
+        },
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 18.29,
+        "url": "https://assets.glorisauto.com/uploads/20260605_800_f828c4e269.webp",
+        "previewUrl": null,
+        "createdAt": "2026-06-05T15:31:24.562Z",
+        "updatedAt": "2026-06-05T15:33:44.800Z",
+        "publishedAt": "2026-06-05T15:31:24.562Z",
+        "locale": null
+      },
+      "insight_category": {
+        "id": 117,
+        "documentId": "refue6cgx7wam0d0nz3eeyqi",
+        "createdAt": "2026-09-22T08:04:49.302Z",
+        "updatedAt": "2026-09-23T14:00:16.760Z",
+        "publishedAt": "2026-09-23T14:41:24.972Z",
+        "locale": "vi",
+        "name": "Dự án thực tế",
+        "description": "Các tình huống ứng dụng giải pháp sửa chữa bề mặt ô tô và phim ô tô.",
+        "sort": 1,
+        "slug": "application-cases"
+      }
+    }
+  ],
+  "heroMedia": {
+    "id": 36,
+    "documentId": "vam3xgdb4r3xuojfv58f78cq",
+    "name": "contact_bg.webp",
+    "alternativeText": null,
+    "caption": null,
+    "width": 2720,
+    "height": 1120,
+    "formats": {
+      "large": {
+        "ext": ".webp",
+        "url": "https://assets.glorisauto.com/uploads/large_contact_bg_dbaa20ba6a.webp",
+        "mime": "image/webp",
+        "name": "large_contact_bg.webp",
+        "path": null,
+        "size": 31.51,
+        "width": 1000,
+        "height": 412,
+        "sizeInBytes": 31514
+      },
+      "small": {
+        "ext": ".webp",
+        "url": "https://assets.glorisauto.com/uploads/small_contact_bg_dbaa20ba6a.webp",
+        "mime": "image/webp",
+        "name": "small_contact_bg.webp",
+        "path": null,
+        "size": 13.02,
+        "width": 500,
+        "height": 206,
+        "sizeInBytes": 13022
+      },
+      "medium": {
+        "ext": ".webp",
+        "url": "https://assets.glorisauto.com/uploads/medium_contact_bg_dbaa20ba6a.webp",
+        "mime": "image/webp",
+        "name": "medium_contact_bg.webp",
+        "path": null,
+        "size": 22.32,
+        "width": 750,
+        "height": 309,
+        "sizeInBytes": 22322
+      },
+      "thumbnail": {
+        "ext": ".webp",
+        "url": "https://assets.glorisauto.com/uploads/thumbnail_contact_bg_dbaa20ba6a.webp",
+        "mime": "image/webp",
+        "name": "thumbnail_contact_bg.webp",
+        "path": null,
+        "size": 5.23,
+        "width": 245,
+        "height": 101,
+        "sizeInBytes": 5226
+      }
+    },
+    "ext": ".webp",
+    "mime": "image/webp",
+    "size": 110.8,
+    "url": "https://assets.glorisauto.com/uploads/contact_bg_dbaa20ba6a.webp",
+    "previewUrl": null,
+    "createdAt": "2026-02-20T14:50:44.138Z",
+    "updatedAt": "2026-02-20T14:50:44.138Z",
+    "publishedAt": "2026-02-20T14:50:44.139Z",
+    "locale": null
+  },
+  "seo": {
+    "id": 7240,
+    "metaDescription": "Trở thành nhà phân phối hoặc nhà bán buôn sản phẩm sơn sửa ô tô Gloris. Cùng phát triển thị trường với danh mục toàn diện và hỗ trợ đối tác lâu dài.",
+    "metaRobots": null,
+    "canonicalURL": null,
+    "metaViewport": null,
+    "metaKeywords": "nhà phân phối sản phẩm ô tô, nhà bán buôn sơn sửa ô tô, đối tác Gloris, phân phối vật liệu ô tô",
+    "metaTitle": "Trở thành nhà phân phối sản phẩm Gloris | Đối tác B2B",
+    "ogTitle": "Trở thành đối tác phân phối Gloris",
+    "ogDescription": "Cùng Gloris phát triển thị trường sản phẩm sửa chữa và hoàn thiện bề mặt ô tô.",
+    "twitterTitle": "Trở thành nhà phân phối Gloris",
+    "twitterDescription": "Tìm hiểu chương trình đối tác dành cho nhà phân phối, nhà bán buôn và nhà nhập khẩu sản phẩm ô tô.",
+    "twitterCard": "summary_large_image",
+    "hideFromSearch": false,
+    "focusKeyword": "nhà phân phối sản phẩm ô tô",
+    "schemaType": "about-page",
+    "metaImage": null,
+    "ogImage": null,
+    "twitterImage": null
+  }
+}

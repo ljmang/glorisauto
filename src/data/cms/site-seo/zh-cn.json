@@ -1,0 +1,71 @@
+{
+  "id": 38,
+  "documentId": "sj6uyiiz72vwtvyqozan00m0",
+  "siteName": "Gloris Auto",
+  "siteUrl": "https://www.glorisauto.com",
+  "defaultTitle": "Gloris Auto",
+  "titleTemplate": "%s | Gloris Auto",
+  "defaultDescription": "Gloris Auto 提供汽车修补解决方案、磨料产品、技术支持与产品资料。",
+  "defaultRobots": "index,follow",
+  "companyName": "Gloris Auto",
+  "contactEmail": "sales@glorisauto.com",
+  "contactPhone": "+86 19128973352",
+  "address": "中国广东省广州市白云区 46W5+G8，510168",
+  "defaultLocale": "en",
+  "supportedLocales": [
+    "en",
+    "zh-cn",
+    "ja",
+    "ar",
+    "es"
+  ],
+  "googleVerification": null,
+  "bingVerification": null,
+  "createdAt": "2026-04-12T12:17:13.397Z",
+  "updatedAt": "2026-09-15T07:47:11.556Z",
+  "publishedAt": "2026-09-15T07:47:11.998Z",
+  "locale": "zh-cn",
+  "contactWhatsapp": null,
+  "contactWhatsappLabel": "WhatsApp",
+  "contactChatLabel": "立即聊天",
+  "addressTitle": "地址",
+  "googleMaps": "https://www.google.com/maps?q=23.1463,113.2057",
+  "mapLinkLabel": "在 Google 地图中查看",
+  "mapEmbedTitle": "Gloris 位置地图",
+  "defaultShareImage": null,
+  "companyLogo": null,
+  "sameAsLinks": [
+    {
+      "id": 261,
+      "label": "Facebook",
+      "url": "https://www.facebook.com/share/1B1sp6u6gY/"
+    },
+    {
+      "id": 262,
+      "label": "YouTube",
+      "url": "https://www.youtube.com/@haoyuanwang-v7f"
+    }
+  ],
+  "productsCollectionPage": {
+    "id": 157,
+    "heading": "汽车修补与表面护理产品",
+    "seoTitle": "汽车表面修复产品系列 | 戈力斯",
+    "seoDescription": "探索戈力斯汽车表面修复产品系列，涵盖砂纸、汽车腻子、清漆、抛光产品、车漆喷枪、汽车窗膜和PPF，满足不同汽车修补需求。",
+    "intro": "戈力斯提供覆盖表面处理、车身修复、喷涂、抛光及漆面保护的完整汽车表面修复产品系列。"
+  },
+  "helpCenterCollectionPage": {
+    "id": 158,
+    "heading": "帮助中心",
+    "seoTitle": "汽车修补帮助中心 | 选型问答、施工指南与常见问题",
+    "seoDescription": "在 Gloris 帮助中心查看砂纸选型、原子灰打磨窗口、抛光流程、窗膜性能和 PPF 养护等实用问答与操作建议。",
+    "intro": "帮助中心聚焦汽车修补和表面护理过程中的常见选型、施工与排障问题，帮助你更快找到合适产品、理解关键工艺，并把问题直接对应到具体应用场景。"
+  },
+  "insightsCollectionPage": {
+    "id": 159,
+    "heading": "洞察",
+    "seoTitle": "汽车修补行业洞察 | 技术文章、趋势观察与应用指南",
+    "seoDescription": "阅读 Gloris 最新汽车修补行业洞察，涵盖材料技术、市场趋势、工艺优化、汽车窗膜和漆面保护等主题。",
+    "intro": "洞察栏目汇集汽车修补与表面护理相关的技术文章、市场趋势和应用方法，帮助经销商、门店和售后从业者在产品之外获得更完整的业务判断与工艺参考。"
+  },
+  "solutionsCollectionPage": null
+}

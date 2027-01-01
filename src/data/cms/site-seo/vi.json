@@ -1,0 +1,72 @@
+{
+  "id": 44,
+  "documentId": "sj6uyiiz72vwtvyqozan00m0",
+  "siteName": "Gloris Auto",
+  "siteUrl": "https://www.glorisauto.com",
+  "defaultTitle": "Gloris Auto | Vật Tư & Giải Pháp Hoàn Thiện Bề Mặt Ô Tô",
+  "titleTemplate": "%s | Gloris Auto",
+  "defaultDescription": "Gloris cung cấp các giải pháp hoàn thiện bề mặt ô tô chuyên nghiệp: vật liệu mài mòn, bả matit, sơn bóng 2K, phim cách nhiệt và hỗ trợ kỹ thuật cho đối tác toàn cầu.",
+  "defaultRobots": "index,follow",
+  "companyName": "Gloris Auto",
+  "contactEmail": "sales@glorisauto.com",
+  "contactPhone": "+86 19128973352",
+  "address": "46W5+G8 Baiyun, Guangzhou, Guangdong Province, China, 510168",
+  "defaultLocale": "en",
+  "supportedLocales": [
+    "en",
+    "zh-cn",
+    "ja",
+    "ar",
+    "es",
+    "vi"
+  ],
+  "googleVerification": null,
+  "bingVerification": null,
+  "createdAt": "2026-09-22T08:05:44.422Z",
+  "updatedAt": "2026-09-22T15:06:44.140Z",
+  "publishedAt": "2026-09-22T15:06:44.543Z",
+  "locale": "vi",
+  "contactWhatsapp": null,
+  "contactWhatsappLabel": "WhatsApp",
+  "contactChatLabel": "Trò chuyện ngay",
+  "addressTitle": "Địa chỉ",
+  "googleMaps": "https://www.google.com/maps?q=23.1463,113.2057",
+  "mapLinkLabel": "Xem trên Google Maps",
+  "mapEmbedTitle": "Bản đồ vị trí Gloris",
+  "defaultShareImage": null,
+  "companyLogo": null,
+  "sameAsLinks": [
+    {
+      "id": 285,
+      "label": "Facebook",
+      "url": "https://www.facebook.com/share/1B1sp6u6gY/"
+    },
+    {
+      "id": 286,
+      "label": "YouTube",
+      "url": "https://www.youtube.com/@haoyuanwang-v7f"
+    }
+  ],
+  "productsCollectionPage": {
+    "id": 178,
+    "heading": "Sản phẩm sơn sửa ô tô",
+    "seoTitle": "Sản phẩm sơn sửa ô tô | Gloris",
+    "seoDescription": "Khám phá các sản phẩm sơn sửa ô tô của Gloris, gồm giấy nhám, bả matit, sơn bóng, sản phẩm đánh bóng, phim cách nhiệt và PPF cho nhiều nhu cầu sửa chữa.",
+    "intro": "Gloris cung cấp đầy đủ sản phẩm sơn sửa ô tô cho các công đoạn xử lý bề mặt, sửa chữa thân vỏ, sơn, đánh bóng và bảo vệ lớp sơn."
+  },
+  "helpCenterCollectionPage": {
+    "id": 179,
+    "heading": "Trung tâm hỗ trợ",
+    "seoTitle": "Trung tâm hỗ trợ sơn sửa ô tô | Câu hỏi thường gặp và hướng dẫn thi công",
+    "seoDescription": "Tìm câu trả lời thực tế về lựa chọn vật liệu mài mòn, thời gian chà nhám bả matit, quy trình đánh bóng, hiệu năng phim cách nhiệt và chăm sóc PPF qua các bài viết hỗ trợ của Gloris.",
+    "intro": "Trung tâm hỗ trợ giúp bạn so sánh sản phẩm, xử lý lỗi bề mặt và rút ngắn thời gian từ lựa chọn đến thi công. Hãy duyệt theo chủ đề hoặc bắt đầu từ sản phẩm phù hợp với quy trình của bạn."
+  },
+  "insightsCollectionPage": {
+    "id": 180,
+    "heading": "Bài viết và thông tin",
+    "seoTitle": "Thông tin sơn sửa ô tô | Công nghệ, xu hướng thị trường và quy trình",
+    "seoDescription": "Đọc các bài viết mới nhất của Gloris về công nghệ sơn sửa ô tô, xu hướng thị trường, tối ưu quy trình sửa chữa, phim cách nhiệt và giải pháp bảo vệ sơn.",
+    "intro": "Bài viết và thông tin tập hợp các nội dung mới về cải tiến quy trình sửa chữa, lựa chọn vật liệu, định hướng thị trường và chăm sóc bề mặt—dành cho nhà phân phối, xưởng sửa chữa và doanh nghiệp hậu mãi."
+  },
+  "solutionsCollectionPage": null
+}

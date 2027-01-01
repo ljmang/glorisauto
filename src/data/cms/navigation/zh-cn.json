@@ -1,0 +1,488 @@
+{
+  "id": 412,
+  "documentId": "yl5adtyf154wsbnvh5ilxy6c",
+  "createdAt": "2026-04-12T16:32:55.834Z",
+  "updatedAt": "2026-12-29T05:47:25.000Z",
+  "publishedAt": "2026-12-29T05:47:25.508Z",
+  "locale": "zh-cn",
+  "key": "main_header",
+  "title": "网站主导航",
+  "description": "网站头部主导航结构",
+  "isActive": true,
+  "version": 2,
+  "maxDepth": 3,
+  "cacheTtlSeconds": 300,
+  "items": [
+    {
+      "order": 1,
+      "id": 479,
+      "label": "产品",
+      "linkType": "internal",
+      "internalPath": "/products",
+      "externalUrl": null,
+      "openInNewTab": false,
+      "visible": true,
+      "children": [
+        {
+          "order": 1,
+          "id": 1607,
+          "label": "砂纸",
+          "linkType": "internal",
+          "internalPath": "/products/sand-paper",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 1,
+              "id": 2417,
+              "label": "薄膜砂纸",
+              "linkType": "internal",
+              "internalPath": "/products/film-sanding-disc",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 2,
+              "id": 2418,
+              "label": "网格砂纸",
+              "linkType": "internal",
+              "internalPath": "/products/sanding-mesh",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 3,
+              "id": 2419,
+              "label": "海绵砂纸",
+              "linkType": "internal",
+              "internalPath": "/products/sanding-sponges",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 4,
+              "id": 2420,
+              "label": "精磨砂纸",
+              "linkType": "internal",
+              "internalPath": "/products/fine-sanding",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 2,
+          "id": 1608,
+          "label": "腻子",
+          "linkType": "internal",
+          "internalPath": "/products/body-fillers",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 0,
+              "id": 2421,
+              "label": "2K合金腻子",
+              "linkType": "internal",
+              "internalPath": "/products/body-fillers/2k-putty-base",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 3,
+          "id": 1609,
+          "label": "抛光蜡",
+          "linkType": "internal",
+          "internalPath": "/products/polishing-compound",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 0,
+              "id": 2422,
+              "label": "快蜡10A",
+              "linkType": "internal",
+              "internalPath": "/products/polishing-compound/rubbing-compound-10a",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 0,
+              "id": 2423,
+              "label": "镜面釉 10C",
+              "linkType": "internal",
+              "internalPath": "/products/polishing-compound/mirror-glaze-wax-10C",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 4,
+          "id": 1610,
+          "label": "汽车窗膜",
+          "linkType": "internal",
+          "internalPath": "/products/automotive-window-film",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 0,
+              "id": 2424,
+              "label": "纳米陶瓷汽车窗膜",
+              "linkType": "internal",
+              "internalPath": "/products/automotive-window-film/ceramic-automotive-window-film",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 0,
+              "id": 2425,
+              "label": "金属陶瓷混合汽车窗膜",
+              "linkType": "internal",
+              "internalPath": "/products/automotive-window-film/hybrid-automotive-Window-film",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 0,
+              "id": 2426,
+              "label": "汽车磁控溅射金属膜",
+              "linkType": "internal",
+              "internalPath": "/products/automotive-window-film/metallic-automotive-window-film",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 5,
+          "id": 1611,
+          "label": "车漆保护膜",
+          "linkType": "internal",
+          "internalPath": "/products/tpu-ppf",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 0,
+              "id": 2427,
+              "label": "TPU车漆保护膜",
+              "linkType": "internal",
+              "internalPath": "/products/tpu-ppf/tpu-paint-protection-film",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 6,
+          "id": 1612,
+          "label": "清漆",
+          "linkType": "internal",
+          "internalPath": "/products/clear-coat",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 0,
+              "id": 2428,
+              "label": "5升装双组份中浓度清漆",
+              "linkType": "internal",
+              "internalPath": "/products/clear-coat/2k-ms-clear-coat",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 0,
+              "id": 2429,
+              "label": "1升装双组份中浓度清漆",
+              "linkType": "internal",
+              "internalPath": "/products/clear-coat/2k-ms-clear-coat-1l",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 3,
+              "id": 2430,
+              "label": "高性能稀释剂",
+              "linkType": "internal",
+              "internalPath": "/products/clear-coat/high-performance-thinner",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 4,
+              "id": 2431,
+              "label": "双组份超快干汽车清漆1190",
+              "linkType": "internal",
+              "internalPath": "/products/clear-coat/shuang-zhu-fen-chao-kuai-gan-qi-che-qing-qi-1190",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "id": 478,
+      "label": "解决方案",
+      "linkType": "internal",
+      "internalPath": "/solutions",
+      "externalUrl": null,
+      "openInNewTab": false,
+      "visible": true,
+      "children": []
+    },
+    {
+      "order": 3,
+      "id": 480,
+      "label": "支持",
+      "linkType": "internal",
+      "internalPath": "/support",
+      "externalUrl": null,
+      "openInNewTab": false,
+      "visible": true,
+      "children": [
+        {
+          "order": 1,
+          "id": 1613,
+          "label": "下载中心",
+          "linkType": "internal",
+          "internalPath": "/support/download",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 1,
+              "id": 2432,
+              "label": "技术文档",
+              "linkType": "internal",
+              "internalPath": "/support/download/technical-documents",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 2,
+              "id": 2433,
+              "label": "宣传册",
+              "linkType": "internal",
+              "internalPath": "/support/download/brochures",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 2,
+          "id": 1614,
+          "label": "帮助中心",
+          "linkType": "internal",
+          "internalPath": "/help",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 1,
+              "id": 2434,
+              "label": "选型指南",
+              "linkType": "internal",
+              "internalPath": "/help/selection-guide",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 2,
+              "id": 2435,
+              "label": "使用与施工",
+              "linkType": "internal",
+              "internalPath": "/help/application-process",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 3,
+              "id": 2436,
+              "label": "问题排查与保养",
+              "linkType": "internal",
+              "internalPath": "/help/troubleshooting-care",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 4,
+          "id": 1603,
+          "label": "客户服务",
+          "linkType": "internal",
+          "internalPath": "/support/customer-service",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": []
+        },
+        {
+          "order": 3,
+          "id": 1604,
+          "label": "解决方案",
+          "linkType": "internal",
+          "internalPath": "/solutions",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "id": 481,
+      "label": "关于",
+      "linkType": "internal",
+      "internalPath": "/about",
+      "externalUrl": null,
+      "openInNewTab": false,
+      "visible": true,
+      "children": [
+        {
+          "order": 1,
+          "id": 1615,
+          "label": "关于鹦鹉",
+          "linkType": "internal",
+          "internalPath": "/about",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 1,
+              "id": 2437,
+              "label": "品牌故事",
+              "linkType": "internal",
+              "internalPath": "/about/insights/news/brand-story",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 2,
+              "id": 2438,
+              "label": "生产基地",
+              "linkType": "internal",
+              "internalPath": "/about/insights/news/our-factory",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 3,
+              "id": 2439,
+              "label": "成为经销商",
+              "linkType": "internal",
+              "internalPath": "/about/dealer",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 2,
+          "id": 1616,
+          "label": "洞察",
+          "linkType": "internal",
+          "internalPath": "/about/insights",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 1,
+              "id": 2440,
+              "label": "品牌动态",
+              "linkType": "internal",
+              "internalPath": "/about/insights/news",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 2,
+              "id": 2441,
+              "label": "应用案例",
+              "linkType": "internal",
+              "internalPath": "/about/insights/application-cases",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 3,
+              "id": 2442,
+              "label": "市场趋势",
+              "linkType": "internal",
+              "internalPath": "/about/insights/market-trends",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 3,
+          "id": 1605,
+          "label": "视频",
+          "linkType": "internal",
+          "internalPath": "/about/videos",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": []
+        },
+        {
+          "order": 4,
+          "id": 1606,
+          "label": "联系我们",
+          "linkType": "internal",
+          "internalPath": "/support/customer-service",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,963 @@
+[
+  {
+    "id": 114,
+    "documentId": "bxuh5qx686ustibwjy8u1c4v",
+    "createdAt": "2026-08-17T15:59:36.501Z",
+    "updatedAt": "2026-08-17T15:59:36.501Z",
+    "publishedAt": "2026-08-17T17:46:17.931Z",
+    "locale": "es",
+    "heroTitle": "Malla de Lijado Gloris 鹦鹉R",
+    "heroSubtitle": "Corte rápido · Durable · Antiobstrucción",
+    "heroButton": "Conviértase en nuestro distribuidor",
+    "heroButtonUrl": "Gloris Sanding Mesh Sheet",
+    "aboutTItle": "Hoja de malla de lijado Gloris鹦鹉R",
+    "aboutSubtitle": "Lijado eficiente de múltiples superficies para todos los materiales",
+    "aboutContent": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "En las operaciones de lijado modernas, los usuarios profesionales exigen una preparación de superficies eficiente y fiable. Basándonos en años de investigación y desarrollo de abrasivos, presentamos el disco de lijado de malla, que presenta abrasivos de óxido de aluminio con un innovador recubrimiento de resina para un rendimiento nítido y duradero sin pérdida de abrasivo.",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "El respaldo de malla libre de polvo, combinado con un accesorio de velcro de alta resistencia, ofrece una extracción de polvo eficiente, un rendimiento antiobstrucción y una capacidad de cambio rápido, lo que extiende la vida útil del disco.",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "Disponible en una amplia gama de granos, en formatos redondo y cuadrado, compatible con lijadoras orbitales aleatorias y herramientas de lijado manual, el disco de lijado de malla es adecuado para el lijado de imprimaciones y masillas en aplicaciones automotrices, materiales compuestos, fabricación de metales, carpintería y superficies de paredes, brindando a los usuarios una solución de lijado estable y eficiente.",
+            "type": "text"
+          }
+        ]
+      }
+    ],
+    "aboutButton": null,
+    "aboutButtonUrl": null,
+    "slug": null,
+    "heroMedia": null,
+    "aboutCover": null,
+    "products": [
+      {
+        "id": 1803,
+        "documentId": "iyzl4lw9o5q5hce1950a2uy0",
+        "createdAt": "2026-08-17T17:16:35.854Z",
+        "updatedAt": "2026-09-24T04:27:26.225Z",
+        "publishedAt": "2026-09-24T04:27:27.786Z",
+        "locale": "es",
+        "name": "Hojas de lijado de malla",
+        "slug": "sanding-mesh-sheets",
+        "sort": 5,
+        "description": "Papel abrasivo abrasivo de malla con grano de óxido de aluminio, respaldo de red antiobstrucción y accesorio de gancho y bucle, más afilado y más duradero.",
+        "productFeatures": "**Revestimiento innovador: duradero y resistente al grano**\n\nUn novedoso recubrimiento de resina y estearato une firmemente abrasivos de óxido de aluminio especialmente tratados a un soporte de tela de poliamida, mejorando la resistencia al desgaste y previniendo la pérdida de abrasivo.\n\n\n\n**Abrasivo de óxido de aluminio: eficiencia de corte mejorada**\n\nEn comparación con el papel abrasivo convencional, los bordes cortantes más afilados reducen el esfuerzo y mejoran significativamente la eficiencia del corte. Con mayor tenacidad y resistencia al desgaste, también extiende la vida útil del producto.\n\n\n\n**Innovador respaldo de red, antiobstrucción y prácticamente libre de polvo**\n\nA diferencia del papel abrasivo tradicional con orificios fijos limitados, este Mesh Abrasives presenta una innovadora estructura de respaldo de red con miles de microaberturas permeables al aire.\nEste diseño previene eficazmente la acumulación de polvo, mejora el rendimiento antiobstrucción y crea un entorno de trabajo prácticamente libre de polvo y más saludable, al tiempo que prolonga la durabilidad del disco.\n\n\n\n**Respaldo de gancho y bucle: fijación segura y cambio rápido**\n\nEquipado con un respaldo de velcro de alta resistencia, el abrasivo de red garantiza una fijación estable sin desplazamientos durante el funcionamiento a alta velocidad.\nEl diseño de cambio rápido permite un rápido reemplazo del disco, lo que mejora la eficiencia general del lijado.",
+        "industryPainPoints": null,
+        "cover": {
+          "id": 124,
+          "documentId": "l98tofhqoxvh8nkbooir4037",
+          "name": "mesh-sanding-sheets-packaging.webp",
+          "alternativeText": "mesh sanding sheets packaging for wholesale dust-free abrasive solutions",
+          "caption": "Bulk packaging of mesh sanding sheets designed for dust-free sanding and industrial supply.",
+          "width": 1000,
+          "height": 1000,
+          "formats": {
+            "small": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/small_photo_26_064cf1cbbe.webp",
+              "mime": "image/webp",
+              "name": "small_mesh-sanding-sheets-packaging.webp",
+              "path": null,
+              "size": 12.02,
+              "width": 500,
+              "height": 500,
+              "sizeInBytes": 12020
+            },
+            "medium": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/medium_photo_26_064cf1cbbe.webp",
+              "mime": "image/webp",
+              "name": "medium_mesh-sanding-sheets-packaging.webp",
+              "path": null,
+              "size": 20.8,
+              "width": 750,
+              "height": 750,
+              "sizeInBytes": 20804
+            },
+            "thumbnail": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/thumbnail_photo_26_064cf1cbbe.webp",
+              "mime": "image/webp",
+              "name": "thumbnail_mesh-sanding-sheets-packaging.webp",
+              "path": null,
+              "size": 2.71,
+              "width": 156,
+              "height": 156,
+              "sizeInBytes": 2706
+            }
+          },
+          "ext": ".webp",
+          "mime": "image/webp",
+          "size": 30.8,
+          "url": "https://assets.glorisauto.com/uploads/photo_26_064cf1cbbe.webp",
+          "previewUrl": null,
+          "createdAt": "2026-04-15T11:01:06.251Z",
+          "updatedAt": "2026-05-06T14:56:09.997Z",
+          "publishedAt": "2026-04-15T11:01:06.251Z",
+          "locale": null
+        },
+        "images": [
+          {
+            "id": 115,
+            "documentId": "wjm2p1oxnj4tf4va3e1o6an9",
+            "name": "Sanding Mesh pro.mp4",
+            "alternativeText": null,
+            "caption": null,
+            "width": null,
+            "height": null,
+            "formats": null,
+            "ext": ".mp4",
+            "mime": "video/mp4",
+            "size": 2664.97,
+            "url": "https://assets.glorisauto.com/uploads/Sanding_Mesh_pro_2ee03f0fba.mp4",
+            "previewUrl": null,
+            "createdAt": "2026-04-14T09:16:38.686Z",
+            "updatedAt": "2026-04-14T09:16:38.686Z",
+            "publishedAt": "2026-04-14T09:16:38.686Z",
+            "locale": null
+          },
+          {
+            "id": 124,
+            "documentId": "l98tofhqoxvh8nkbooir4037",
+            "name": "mesh-sanding-sheets-packaging.webp",
+            "alternativeText": "mesh sanding sheets packaging for wholesale dust-free abrasive solutions",
+            "caption": "Bulk packaging of mesh sanding sheets designed for dust-free sanding and industrial supply.",
+            "width": 1000,
+            "height": 1000,
+            "formats": {
+              "small": {
+                "ext": ".webp",
+                "url": "https://assets.glorisauto.com/uploads/small_photo_26_064cf1cbbe.webp",
+                "mime": "image/webp",
+                "name": "small_mesh-sanding-sheets-packaging.webp",
+                "path": null,
+                "size": 12.02,
+                "width": 500,
+                "height": 500,
+                "sizeInBytes": 12020
+              },
+              "medium": {
+                "ext": ".webp",
+                "url": "https://assets.glorisauto.com/uploads/medium_photo_26_064cf1cbbe.webp",
+                "mime": "image/webp",
+                "name": "medium_mesh-sanding-sheets-packaging.webp",
+                "path": null,
+                "size": 20.8,
+                "width": 750,
+                "height": 750,
+                "sizeInBytes": 20804
+              },
+              "thumbnail": {
+                "ext": ".webp",
+                "url": "https://assets.glorisauto.com/uploads/thumbnail_photo_26_064cf1cbbe.webp",
+                "mime": "image/webp",
+                "name": "thumbnail_mesh-sanding-sheets-packaging.webp",
+                "path": null,
+                "size": 2.71,
+                "width": 156,
+                "height": 156,
+                "sizeInBytes": 2706
+              }
+            },
+            "ext": ".webp",
+            "mime": "image/webp",
+            "size": 30.8,
+            "url": "https://assets.glorisauto.com/uploads/photo_26_064cf1cbbe.webp",
+            "previewUrl": null,
+            "createdAt": "2026-04-15T11:01:06.251Z",
+            "updatedAt": "2026-05-06T14:56:09.997Z",
+            "publishedAt": "2026-04-15T11:01:06.251Z",
+            "locale": null
+          },
+          {
+            "id": 94,
+            "documentId": "ijkbh4j9ptkpzzklohzbmvr4",
+            "name": "mesh-sanding-sheets-detail.webp",
+            "alternativeText": "mesh sanding sheets with open net structure for dust-free and anti-clogging sanding",
+            "caption": "Open mesh structure allows maximum dust extraction, reducing clogging and extending sanding life.",
+            "width": 1200,
+            "height": 1200,
+            "formats": {
+              "large": {
+                "ext": ".webp",
+                "url": "https://assets.glorisauto.com/uploads/large_mesh_sanding_sheets_3_1ee3481e1f.webp",
+                "mime": "image/webp",
+                "name": "large_mesh_sanding_sheets_3.webp",
+                "path": null,
+                "size": 131.64,
+                "width": 1000,
+                "height": 1000,
+                "sizeInBytes": 131640
+              },
+              "small": {
+                "ext": ".webp",
+                "url": "https://assets.glorisauto.com/uploads/small_mesh_sanding_sheets_3_1ee3481e1f.webp",
+                "mime": "image/webp",
+                "name": "small_mesh_sanding_sheets_3.webp",
+                "path": null,
+                "size": 50.78,
+                "width": 500,
+                "height": 500,
+                "sizeInBytes": 50782
+              },
+              "medium": {
+                "ext": ".webp",
+                "url": "https://assets.glorisauto.com/uploads/medium_mesh_sanding_sheets_3_1ee3481e1f.webp",
+                "mime": "image/webp",
+                "name": "medium_mesh_sanding_sheets_3.webp",
+                "path": null,
+                "size": 93.15,
+                "width": 750,
+                "height": 750,
+                "sizeInBytes": 93154
+              },
+              "thumbnail": {
+                "ext": ".webp",
+                "url": "https://assets.glorisauto.com/uploads/thumbnail_mesh_sanding_sheets_3_1ee3481e1f.webp",
+                "mime": "image/webp",
+                "name": "thumbnail_mesh_sanding_sheets_3.webp",
+                "path": null,
+                "size": 5.98,
+                "width": 156,
+                "height": 156,
+                "sizeInBytes": 5976
+              }
+            },
+            "ext": ".webp",
+            "mime": "image/webp",
+            "size": 204.17,
+            "url": "https://assets.glorisauto.com/uploads/mesh_sanding_sheets_3_1ee3481e1f.webp",
+            "previewUrl": null,
+            "createdAt": "2026-04-07T11:07:41.313Z",
+            "updatedAt": "2026-04-15T16:04:47.095Z",
+            "publishedAt": "2026-04-07T11:07:41.313Z",
+            "locale": null
+          },
+          {
+            "id": 41,
+            "documentId": "kzc3grq8m1o0bo3spscmbuvy",
+            "name": "mesh-sanding-disc-detail.webp",
+            "alternativeText": "mesh sanding disc with aluminum oxide abrasive and hook and loop backing",
+            "caption": "Durable aluminum oxide abrasive firmly bonded to mesh backing with strong hook and loop for stable sanding.",
+            "width": 1200,
+            "height": 1200,
+            "formats": {
+              "large": {
+                "ext": ".webp",
+                "url": "https://assets.glorisauto.com/uploads/large_mesh_sanding_sheets_9490b3bf0c.webp",
+                "mime": "image/webp",
+                "name": "large_mesh_sanding_sheets.webp",
+                "path": null,
+                "size": 296.79,
+                "width": 1000,
+                "height": 1000,
+                "sizeInBytes": 296792
+              },
+              "small": {
+                "ext": ".webp",
+                "url": "https://assets.glorisauto.com/uploads/small_mesh_sanding_sheets_9490b3bf0c.webp",
+                "mime": "image/webp",
+                "name": "small_mesh_sanding_sheets.webp",
+                "path": null,
+                "size": 92.43,
+                "width": 500,
+                "height": 500,
+                "sizeInBytes": 92428
+              },
+              "medium": {
+                "ext": ".webp",
+                "url": "https://assets.glorisauto.com/uploads/medium_mesh_sanding_sheets_9490b3bf0c.webp",
+                "mime": "image/webp",
+                "name": "medium_mesh_sanding_sheets.webp",
+                "path": null,
+                "size": 186.43,
+                "width": 750,
+                "height": 750,
+                "sizeInBytes": 186428
+              },
+              "thumbnail": {
+                "ext": ".webp",
+                "url": "https://assets.glorisauto.com/uploads/thumbnail_mesh_sanding_sheets_9490b3bf0c.webp",
+                "mime": "image/webp",
+                "name": "thumbnail_mesh_sanding_sheets.webp",
+                "path": null,
+                "size": 5.76,
+                "width": 156,
+                "height": 156,
+                "sizeInBytes": 5758
+              }
+            },
+            "ext": ".webp",
+            "mime": "image/webp",
+            "size": 421.32,
+            "url": "https://assets.glorisauto.com/uploads/mesh_sanding_sheets_9490b3bf0c.webp",
+            "previewUrl": null,
+            "createdAt": "2026-03-11T14:46:29.924Z",
+            "updatedAt": "2026-04-15T16:05:20.586Z",
+            "publishedAt": "2026-03-11T14:46:29.924Z",
+            "locale": null
+          },
+          {
+            "id": 93,
+            "documentId": "qs2ducq00sj2loqkwqonjp3u",
+            "name": "mesh-sanding-automotive-application.webp",
+            "alternativeText": "mesh sanding sheets used for dust-free automotive surface sanding and refinishing",
+            "caption": "Ideal for automotive refinishing, providing near dust-free sanding and a cleaner working environment.",
+            "width": 1200,
+            "height": 1200,
+            "formats": {
+              "large": {
+                "ext": ".webp",
+                "url": "https://assets.glorisauto.com/uploads/large_mesh_sanding_sheets_2_82f21cdccb.webp",
+                "mime": "image/webp",
+                "name": "large_mesh_sanding_sheets_2.webp",
+                "path": null,
+                "size": 77.43,
+                "width": 1000,
+                "height": 1000,
+                "sizeInBytes": 77434
+              },
+              "small": {
+                "ext": ".webp",
+                "url": "https://assets.glorisauto.com/uploads/small_mesh_sanding_sheets_2_82f21cdccb.webp",
+                "mime": "image/webp",
+                "name": "small_mesh_sanding_sheets_2.webp",
+                "path": null,
+                "size": 28.55,
+                "width": 500,
+                "height": 500,
+                "sizeInBytes": 28546
+              },
+              "medium": {
+                "ext": ".webp",
+                "url": "https://assets.glorisauto.com/uploads/medium_mesh_sanding_sheets_2_82f21cdccb.webp",
+                "mime": "image/webp",
+                "name": "medium_mesh_sanding_sheets_2.webp",
+                "path": null,
+                "size": 53.01,
+                "width": 750,
+                "height": 750,
+                "sizeInBytes": 53014
+              },
+              "thumbnail": {
+                "ext": ".webp",
+                "url": "https://assets.glorisauto.com/uploads/thumbnail_mesh_sanding_sheets_2_82f21cdccb.webp",
+                "mime": "image/webp",
+                "name": "thumbnail_mesh_sanding_sheets_2.webp",
+                "path": null,
+                "size": 4.66,
+                "width": 156,
+                "height": 156,
+                "sizeInBytes": 4656
+              }
+            },
+            "ext": ".webp",
+            "mime": "image/webp",
+            "size": 123.3,
+            "url": "https://assets.glorisauto.com/uploads/mesh_sanding_sheets_2_82f21cdccb.webp",
+            "previewUrl": null,
+            "createdAt": "2026-04-07T11:07:41.201Z",
+            "updatedAt": "2026-04-15T16:05:56.934Z",
+            "publishedAt": "2026-04-07T11:07:41.201Z",
+            "locale": null
+          },
+          {
+            "id": 130,
+            "documentId": "if2kekeeamg24hgddc2owkqt",
+            "name": "mesh-sanding-automotive-application2.webp",
+            "alternativeText": "mesh sanding sheets for fast cutting and efficient surface preparation in automotive applications",
+            "caption": "Sharp abrasive grains deliver strong cutting performance, improving sanding efficiency in automotive use.",
+            "width": 1000,
+            "height": 1000,
+            "formats": {
+              "small": {
+                "ext": ".webp",
+                "url": "https://assets.glorisauto.com/uploads/small_photo_22_848ea6f770.webp",
+                "mime": "image/webp",
+                "name": "small_photo_22.webp",
+                "path": null,
+                "size": 18.4,
+                "width": 500,
+                "height": 500,
+                "sizeInBytes": 18402
+              },
+              "medium": {
+                "ext": ".webp",
+                "url": "https://assets.glorisauto.com/uploads/medium_photo_22_848ea6f770.webp",
+                "mime": "image/webp",
+                "name": "medium_photo_22.webp",
+                "path": null,
+                "size": 27.56,
+                "width": 750,
+                "height": 750,
+                "sizeInBytes": 27560
+              },
+              "thumbnail": {
+                "ext": ".webp",
+                "url": "https://assets.glorisauto.com/uploads/thumbnail_photo_22_848ea6f770.webp",
+                "mime": "image/webp",
+                "name": "thumbnail_photo_22.webp",
+                "path": null,
+                "size": 3.81,
+                "width": 156,
+                "height": 156,
+                "sizeInBytes": 3810
+              }
+            },
+            "ext": ".webp",
+            "mime": "image/webp",
+            "size": 47.2,
+            "url": "https://assets.glorisauto.com/uploads/photo_22_848ea6f770.webp",
+            "previewUrl": null,
+            "createdAt": "2026-04-15T11:01:09.982Z",
+            "updatedAt": "2026-04-15T16:07:30.341Z",
+            "publishedAt": "2026-04-15T11:01:09.982Z",
+            "locale": null
+          },
+          {
+            "id": 430,
+            "documentId": "kehavhkzjggm8apkmhxlcwgi",
+            "name": "gloris-mesh-sanding-sheets-car-body-grinding.jpg",
+            "alternativeText": "Mesh sanding sheets dry sanding on auto body filler, car body repair sanding work in auto shop",
+            "caption": "mesh sanding sheets, dry sanding, auto body filler, automotive refinish, car body sanding",
+            "width": 1000,
+            "height": 1000,
+            "formats": {
+              "small": {
+                "ext": ".jpg",
+                "url": "https://assets.glorisauto.com/uploads/small_1_fb150b5d7e.jpg",
+                "mime": "image/jpeg",
+                "name": "small_网格砂- 1.jpg",
+                "path": null,
+                "size": 37.94,
+                "width": 500,
+                "height": 500,
+                "sizeInBytes": 37939
+              },
+              "medium": {
+                "ext": ".jpg",
+                "url": "https://assets.glorisauto.com/uploads/medium_1_fb150b5d7e.jpg",
+                "mime": "image/jpeg",
+                "name": "medium_网格砂- 1.jpg",
+                "path": null,
+                "size": 71.68,
+                "width": 750,
+                "height": 750,
+                "sizeInBytes": 71676
+              },
+              "thumbnail": {
+                "ext": ".jpg",
+                "url": "https://assets.glorisauto.com/uploads/thumbnail_1_fb150b5d7e.jpg",
+                "mime": "image/jpeg",
+                "name": "thumbnail_网格砂- 1.jpg",
+                "path": null,
+                "size": 6.05,
+                "width": 156,
+                "height": 156,
+                "sizeInBytes": 6045
+              }
+            },
+            "ext": ".jpg",
+            "mime": "image/jpeg",
+            "size": 112.58,
+            "url": "https://assets.glorisauto.com/uploads/1_fb150b5d7e.jpg",
+            "previewUrl": null,
+            "createdAt": "2026-09-24T03:41:56.014Z",
+            "updatedAt": "2026-09-27T07:22:04.198Z",
+            "publishedAt": "2026-09-24T03:41:56.016Z",
+            "locale": null
+          }
+        ],
+        "category": {
+          "id": 554,
+          "documentId": "ob4yy1cn4kqq0aiuulhzohr2",
+          "name": "Malla de lijado",
+          "createdAt": "2026-08-17T15:58:42.578Z",
+          "updatedAt": "2026-08-17T15:59:12.553Z",
+          "publishedAt": "2026-08-17T17:38:17.304Z",
+          "locale": "es",
+          "description": "Especialmente ideal para lijar masilla e imprimación antes de pintar.",
+          "sort": 2,
+          "slug": "sanding-mesh"
+        }
+      }
+    ],
+    "advantages": [],
+    "help_centers": [],
+    "seo": {
+      "id": 5642,
+      "metaDescription": "En las operaciones de lijado modernas, los usuarios profesionales exigen una preparación de superficies eficiente y fiable. Sobre la base de años de investigación y desarrollo de abrasivos,...",
+      "metaRobots": null,
+      "canonicalURL": null,
+      "metaViewport": null,
+      "metaKeywords": "malla de lijado gloris 鹦鹉r",
+      "metaTitle": "Malla de Lijado Gloris 鹦鹉R",
+      "ogTitle": "Malla de Lijado Gloris 鹦鹉R",
+      "ogDescription": "En las operaciones de lijado modernas, los usuarios profesionales exigen una preparación de superficies eficiente y fiable. Sobre la base de años de investigación y desarrollo de abrasivos,...",
+      "twitterTitle": "Malla de Lijado Gloris 鹦鹉R",
+      "twitterDescription": "En las operaciones de lijado modernas, los usuarios profesionales exigen una preparación de superficies eficiente y fiable. Sobre la base de años de investigación y desarrollo de abrasivos,...",
+      "twitterCard": "summary_large_image",
+      "hideFromSearch": false,
+      "focusKeyword": "Malla de Lijado Gloris 鹦鹉R",
+      "schemaType": "collection-page",
+      "metaImage": null,
+      "ogImage": null,
+      "twitterImage": null
+    }
+  },
+  {
+    "id": 115,
+    "documentId": "f7ycqsoih77ejxnq7cercjgu",
+    "createdAt": "2026-08-17T15:59:45.359Z",
+    "updatedAt": "2026-08-17T15:59:45.359Z",
+    "publishedAt": "2026-08-17T17:46:23.038Z",
+    "locale": "es",
+    "heroTitle": "Gloris 鹦鹉R Rellenos para carrocería",
+    "heroSubtitle": "Fuerte adherencia · Fácil lijado · Resistente a grietas",
+    "heroButton": null,
+    "heroButtonUrl": "2k putty base",
+    "aboutTItle": "Base de masilla Gloris®R 2K",
+    "aboutSubtitle": "Para reparación de abolladuras, óxido y rayones en superficies de metal y plástico",
+    "aboutContent": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "En la reparación de carrocerías de automóviles, los técnicos necesitan un relleno confiable y al mismo tiempo esperan una aplicación eficiente y un lijado suave. Basándonos en años de experiencia en materiales de reparación de automóviles, presentamos 2K Putty Base, diseñada para proporcionar una solución estable y confiable para reparar abolladuras, óxido y rayones.",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "Con una fuerte adhesión, sin contracción, fácil extensión, lijado suave y rendimiento resistente a obstrucciones, es adecuado tanto para sustratos metálicos como plásticos seleccionados. Se usa ampliamente para la reparación de carrocerías de automóviles, relleno de abolladuras, restauración de óxido y nivelación de superficies, lo que ayuda a mejorar la eficiencia de la reparación y al mismo tiempo brinda un acabado superficial más suave.",
+            "type": "text"
+          }
+        ]
+      }
+    ],
+    "aboutButton": null,
+    "aboutButtonUrl": null,
+    "slug": "2k-putty-base",
+    "heroMedia": null,
+    "aboutCover": null,
+    "products": [],
+    "advantages": [],
+    "help_centers": [],
+    "seo": {
+      "id": 5643,
+      "metaDescription": "En la reparación de carrocerías de automóviles, los técnicos necesitan un relleno confiable y al mismo tiempo esperan una aplicación eficiente y un lijado suave. Basado en años de experiencia en…",
+      "metaRobots": null,
+      "canonicalURL": null,
+      "metaViewport": null,
+      "metaKeywords": "base de masilla 2k",
+      "metaTitle": "Gloris 鹦鹉R Rellenos para carrocería",
+      "ogTitle": "Gloris 鹦鹉R Rellenos para carrocería",
+      "ogDescription": "En la reparación de carrocerías de automóviles, los técnicos necesitan un relleno confiable y al mismo tiempo esperan una aplicación eficiente y un lijado suave. Basado en años de experiencia en…",
+      "twitterTitle": "Gloris 鹦鹉R Rellenos para carrocería",
+      "twitterDescription": "En la reparación de carrocerías de automóviles, los técnicos necesitan un relleno confiable y al mismo tiempo esperan una aplicación eficiente y un lijado suave. Basado en años de experiencia en…",
+      "twitterCard": "summary_large_image",
+      "hideFromSearch": false,
+      "focusKeyword": "Gloris 鹦鹉R Rellenos para carrocería",
+      "schemaType": "collection-page",
+      "metaImage": null,
+      "ogImage": null,
+      "twitterImage": null
+    }
+  },
+  {
+    "id": 120,
+    "documentId": "khr5e8n8gnbk3txvf4192kjh",
+    "createdAt": "2026-08-17T15:59:28.766Z",
+    "updatedAt": "2026-08-17T18:20:50.937Z",
+    "publishedAt": "2026-08-17T18:20:57.165Z",
+    "locale": "es",
+    "heroTitle": "Herramienta Abrasivos Gloris 鹦鹉R",
+    "heroSubtitle": "Corte rápido · Durable · Antiobstrucción",
+    "heroButton": "Conviértase en nuestro distribuidor",
+    "heroButtonUrl": "Gloris Film Master Sanding Disc",
+    "aboutTItle": "Disco de lijado Gloris 鹦鹉R Film Master",
+    "aboutSubtitle": "Para pintura automotriz y reparación de carrocerías",
+    "aboutContent": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "En el entorno de lijado actual, los profesionales exigen abrasivos que ofrezcan alta eficiencia y resultados de acabado consistentes. Con años de experiencia en la fabricación de abrasivos, desarrollamos el disco de lijado Film Master, una solución confiable diseñada para mejorar el rendimiento y la productividad del lijado.",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "El disco de lijado Film Master cuenta con un respaldo de película duradero y abrasivos híbridos cerámicos, lo que proporciona un corte rápido y una larga vida útil. El revestimiento antiobstrucción ayuda a reducir la carga de polvo y mantiene la superficie abrasiva afilada durante períodos más prolongados. Adecuado para la mayoría de las lijadoras orbitales y herramientas de lijado, se usa ampliamente en la reparación de pintura de automóviles, acabado de metales, lijado de madera y preparación de superficies industriales, lo que ayuda al profesional.Los profesionales logran superficies más suaves y resultados más consistentes.",
+            "type": "text"
+          }
+        ]
+      }
+    ],
+    "aboutButton": "Obtenga las muestras",
+    "aboutButtonUrl": null,
+    "slug": "film-master-sanding-disc",
+    "heroMedia": [
+      {
+        "id": 29,
+        "documentId": "dy9slzu7na5mddun8yjlqh76",
+        "name": "topbrand-banner.webp",
+        "alternativeText": null,
+        "caption": null,
+        "width": 2880,
+        "height": 1106,
+        "formats": {
+          "large": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/large_topbrand_banner_2f7107c435.webp",
+            "mime": "image/webp",
+            "name": "large_topbrand-banner.webp",
+            "path": null,
+            "size": 25.66,
+            "width": 1000,
+            "height": 384,
+            "sizeInBytes": 25658
+          },
+          "small": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/small_topbrand_banner_2f7107c435.webp",
+            "mime": "image/webp",
+            "name": "small_topbrand-banner.webp",
+            "path": null,
+            "size": 9.95,
+            "width": 500,
+            "height": 192,
+            "sizeInBytes": 9950
+          },
+          "medium": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/medium_topbrand_banner_2f7107c435.webp",
+            "mime": "image/webp",
+            "name": "medium_topbrand-banner.webp",
+            "path": null,
+            "size": 17.59,
+            "width": 750,
+            "height": 288,
+            "sizeInBytes": 17586
+          },
+          "thumbnail": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/thumbnail_topbrand_banner_2f7107c435.webp",
+            "mime": "image/webp",
+            "name": "thumbnail_topbrand-banner.webp",
+            "path": null,
+            "size": 3.83,
+            "width": 245,
+            "height": 94,
+            "sizeInBytes": 3830
+          }
+        },
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 137.22,
+        "url": "https://assets.glorisauto.com/uploads/topbrand_banner_2f7107c435.webp",
+        "previewUrl": null,
+        "createdAt": "2026-02-15T13:54:45.922Z",
+        "updatedAt": "2026-02-15T13:54:45.922Z",
+        "publishedAt": "2026-02-15T13:54:45.923Z",
+        "locale": null
+      }
+    ],
+    "aboutCover": {
+      "id": 28,
+      "documentId": "pzdnyq41mma40o3nt0s8uin1",
+      "name": "topbrand_cover.webp",
+      "alternativeText": null,
+      "caption": null,
+      "width": 1120,
+      "height": 720,
+      "formats": {
+        "large": {
+          "ext": ".webp",
+          "url": "https://assets.glorisauto.com/uploads/large_topbrand_cover_9ea6d64d57.webp",
+          "mime": "image/webp",
+          "name": "large_topbrand_cover.webp",
+          "path": null,
+          "size": 36.3,
+          "width": 1000,
+          "height": 643,
+          "sizeInBytes": 36304
+        },
+        "small": {
+          "ext": ".webp",
+          "url": "https://assets.glorisauto.com/uploads/small_topbrand_cover_9ea6d64d57.webp",
+          "mime": "image/webp",
+          "name": "small_topbrand_cover.webp",
+          "path": null,
+          "size": 16.74,
+          "width": 500,
+          "height": 321,
+          "sizeInBytes": 16736
+        },
+        "medium": {
+          "ext": ".webp",
+          "url": "https://assets.glorisauto.com/uploads/medium_topbrand_cover_9ea6d64d57.webp",
+          "mime": "image/webp",
+          "name": "medium_topbrand_cover.webp",
+          "path": null,
+          "size": 26.64,
+          "width": 750,
+          "height": 482,
+          "sizeInBytes": 26644
+        },
+        "thumbnail": {
+          "ext": ".webp",
+          "url": "https://assets.glorisauto.com/uploads/thumbnail_topbrand_cover_9ea6d64d57.webp",
+          "mime": "image/webp",
+          "name": "thumbnail_topbrand_cover.webp",
+          "path": null,
+          "size": 6.75,
+          "width": 243,
+          "height": 156,
+          "sizeInBytes": 6752
+        }
+      },
+      "ext": ".webp",
+      "mime": "image/webp",
+      "size": 50.83,
+      "url": "https://assets.glorisauto.com/uploads/topbrand_cover_9ea6d64d57.webp",
+      "previewUrl": null,
+      "createdAt": "2026-02-15T13:47:06.379Z",
+      "updatedAt": "2026-02-15T13:47:06.379Z",
+      "publishedAt": "2026-02-15T13:47:06.380Z",
+      "locale": null
+    },
+    "products": [],
+    "advantages": [],
+    "help_centers": [],
+    "seo": {
+      "id": 5692,
+      "metaDescription": "En el entorno de lijado actual, los profesionales exigen abrasivos que ofrezcan alta eficiencia y resultados de acabado consistentes. Con años de experiencia…",
+      "metaRobots": null,
+      "canonicalURL": null,
+      "metaViewport": null,
+      "metaKeywords": "disco de lijado film master",
+      "metaTitle": "Herramienta Abrasivos Gloris 鹦鹉R",
+      "ogTitle": "Herramienta Abrasivos Gloris 鹦鹉R",
+      "ogDescription": "En el entorno de lijado actual, los profesionales exigen abrasivos que ofrezcan alta eficiencia y resultados de acabado consistentes. Con años de experiencia…",
+      "twitterTitle": "Herramienta Abrasivos Gloris 鹦鹉R",
+      "twitterDescription": "En el entorno de lijado actual, los profesionales exigen abrasivos que ofrezcan alta eficiencia y resultados de acabado consistentes. Con años de experiencia…",
+      "twitterCard": "summary_large_image",
+      "hideFromSearch": false,
+      "focusKeyword": "Herramienta Abrasivos Gloris 鹦鹉R",
+      "schemaType": "collection-page",
+      "metaImage": null,
+      "ogImage": null,
+      "twitterImage": null
+    }
+  },
+  {
+    "id": 121,
+    "documentId": "fdjy6yvs3kna1znmcj24y293",
+    "createdAt": "2026-08-17T16:00:03.228Z",
+    "updatedAt": "2026-08-18T09:24:40.192Z",
+    "publishedAt": "2026-08-18T09:24:47.623Z",
+    "locale": "es",
+    "heroTitle": "Compuesto de pulido Gloris 鹦鹉R",
+    "heroSubtitle": "Corte rápido, reparación rápida, restaura un acabado de espejo perfecto",
+    "heroButton": null,
+    "heroButtonUrl": null,
+    "aboutTItle": "Gloris鹦鹉R Cera para esmalte de espejo 10C",
+    "aboutSubtitle": "Para pintura automotriz: eliminación de remolinos y hologramas para un acabado similar a un espejo",
+    "aboutContent": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "En el cuidado de la pintura automotriz, tanto los detallistas profesionales como los propietarios de automóviles buscan eliminar las imperfecciones y al mismo tiempo restaurar la claridad y el brillo de un espejo. Basándonos en años de experiencia en pulido de automóviles, presentamos Mirror Glaze Wax 10C, diseñado para el acabado preciso de superficies de pintura de automóviles.",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "Formulado con abrasivos refinados, elimina rápidamente marcas de remolinos, hologramas y rayones de lijado fino mientras refina la textura de la pintura para obtener una base ideal antes de encerar o sellar. Sin silicona ni cera, garantiza superficies limpias y una amplia compatibilidad con diversos revestimientos. Durante el pulido, se forma una capa protectora con excelentes propiedades oleo e hidrofóbicas, lo que prolonga la durabilidad del brillo. Adecuado para manoo aplicación a máquina, Mirror Glaze Wax 10C ofrece un acabado de espejo suave, uniforme y duradero.",
+            "type": "text"
+          }
+        ]
+      }
+    ],
+    "aboutButton": null,
+    "aboutButtonUrl": null,
+    "slug": null,
+    "heroMedia": null,
+    "aboutCover": null,
+    "products": [],
+    "advantages": [],
+    "help_centers": [],
+    "seo": {
+      "id": 5771,
+      "metaDescription": "En el cuidado de la pintura automotriz, tanto los detallistas profesionales como los propietarios de automóviles buscan eliminar las imperfecciones y al mismo tiempo restaurar la claridad y el brillo similar al de un espejo. Construyendo sobre…",
+      "metaRobots": null,
+      "canonicalURL": null,
+      "metaViewport": null,
+      "metaKeywords": "compuesto de pulido gloris 鹦鹉r",
+      "metaTitle": "Compuesto de pulido Gloris 鹦鹉R",
+      "ogTitle": "Compuesto de pulido Gloris 鹦鹉R",
+      "ogDescription": "En el cuidado de la pintura automotriz, tanto los detallistas profesionales como los propietarios de automóviles buscan eliminar las imperfecciones y al mismo tiempo restaurar la claridad y el brillo similar al de un espejo. Construyendo sobre…",
+      "twitterTitle": "Compuesto de pulido Gloris 鹦鹉R",
+      "twitterDescription": "En el cuidado de la pintura automotriz, tanto los detallistas profesionales como los propietarios de automóviles buscan eliminar las imperfecciones y al mismo tiempo restaurar la claridad y el brillo similar al de un espejo. Construyendo sobre…",
+      "twitterCard": "summary_large_image",
+      "hideFromSearch": false,
+      "focusKeyword": "Compuesto de pulido Gloris 鹦鹉R",
+      "schemaType": "collection-page",
+      "metaImage": null,
+      "ogImage": null,
+      "twitterImage": null
+    }
+  },
+  {
+    "id": 122,
+    "documentId": "hsoqdas5boj27j01r4kdqhyt",
+    "createdAt": "2026-08-17T16:00:10.168Z",
+    "updatedAt": "2026-08-18T09:24:53.778Z",
+    "publishedAt": "2026-08-18T09:25:00.809Z",
+    "locale": "es",
+    "heroTitle": "Película híbrida para ventanas automotrices de cerámica y metal",
+    "heroSubtitle": "Alta claridad Protección contra roturas Rechazo de calor",
+    "heroButton": null,
+    "heroButtonUrl": null,
+    "aboutTItle": "Película híbrida para ventanas automotrices de cerámica y metal",
+    "aboutSubtitle": "结合陶瓷高效散热与金属强力太阳能阻隔技术",
+    "aboutContent": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "La película para lunas automotrices híbrida de cerámica y metal combina partículas nanocerámicas con capas metálicas de precisión mediante tecnología avanzada de pulverización catódica con magnetrón. Esta película de control solar de alto rendimiento ofrece un excelente rechazo del calor, más del 99 % de protección UV y una visibilidad nítida sin interferencias de señal. Diseñado para brindar durabilidad y comodidad de conducción, ayuda a mantener el interior del vehículo más fresco y al mismo tiempo mejora la seguridad., privacidad y protección a largo plazo.",
+            "type": "text"
+          }
+        ]
+      }
+    ],
+    "aboutButton": null,
+    "aboutButtonUrl": null,
+    "slug": null,
+    "heroMedia": null,
+    "aboutCover": null,
+    "products": [],
+    "advantages": [],
+    "help_centers": [],
+    "seo": {
+      "id": 5772,
+      "metaDescription": "La película para lunas automotrices híbrida de cerámica y metal combina partículas nanocerámicas con capas metálicas de precisión a través de tecnología avanzada de pulverización catódica con magnetrón.…",
+      "metaRobots": null,
+      "canonicalURL": null,
+      "metaViewport": null,
+      "metaKeywords": "Película híbrida para ventanas de automóviles, cerámica y metal.",
+      "metaTitle": "Película híbrida para ventanas automotrices de cerámica y metal",
+      "ogTitle": "Película híbrida para ventanas automotrices de cerámica y metal",
+      "ogDescription": "La película para lunas automotrices híbrida de cerámica y metal combina partículas nanocerámicas con capas metálicas de precisión a través de tecnología avanzada de pulverización catódica con magnetrón.…",
+      "twitterTitle": "Película híbrida para ventanas automotrices de cerámica y metal",
+      "twitterDescription": "La película para lunas automotrices híbrida de cerámica y metal combina partículas nanocerámicas con capas metálicas de precisión a través de tecnología avanzada de pulverización catódica con magnetrón.…",
+      "twitterCard": "summary_large_image",
+      "hideFromSearch": false,
+      "focusKeyword": "Película híbrida para ventanas automotrices de cerámica y metal",
+      "schemaType": "collection-page",
+      "metaImage": null,
+      "ogImage": null,
+      "twitterImage": null
+    }
+  },
+  {
+    "id": 123,
+    "documentId": "rkdv2g5v2gexsvu6780yy2gx",
+    "createdAt": "2026-08-17T15:59:55.224Z",
+    "updatedAt": "2026-08-18T09:25:06.616Z",
+    "publishedAt": "2026-08-18T09:25:13.808Z",
+    "locale": "es",
+    "heroTitle": "Compuesto de pulido Gloris 鹦鹉R",
+    "heroSubtitle": "Corte eficiente, reparación y limpieza 5 en 1, restauración suave de pintura",
+    "heroButton": null,
+    "heroButtonUrl": null,
+    "aboutTItle": "Gloris 鹦鹉 Compuesto para frotar 10A",
+    "aboutSubtitle": "Para pintura metálica automotriz: lijado, reparación y restauración del brillo",
+    "aboutContent": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "En el cuidado de la pintura para automóviles, tanto los detallistas profesionales como los propietarios de automóviles buscan una corrección rápida de los defectos y al mismo tiempo mejoran el brillo y la protección. Basándonos en años de experiencia en pulido de automóviles, presentamos el compuesto para frotar Gloris® 10A, diseñado para pulir, restaurar y pulir superficies de pintura metálica de automóviles para lograr un acabado brillante y vibrante.",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "Con una formulación de corte rápido y una tecnología de limpieza y restauración cinco en uno, elimina la oxidación, las manchas, los rayones finos, las imperfecciones de la superficie y la cera vieja en un solo paso, lo que reduce el tiempo de trabajo y mejora la eficiencia general del flujo de trabajo. Durante el pulido, se forma una capa protectora con excelentes propiedades oleo e hidrofóbicas, lo que prolonga la durabilidad del brillo. Compatible con una amplia gama de recubrimientos y adecuado paraYa sea que se aplique a mano o a máquina, el compuesto para frotar Gloris 鹦鹉 10A ofrece un acabado suave, uniforme y brillante de larga duración tanto para detalles profesionales como para el cuidado en el hogar.",
+            "type": "text"
+          }
+        ]
+      }
+    ],
+    "aboutButton": null,
+    "aboutButtonUrl": null,
+    "slug": "rubbing-compound-10a",
+    "heroMedia": null,
+    "aboutCover": null,
+    "products": [],
+    "advantages": [],
+    "help_centers": [],
+    "seo": {
+      "id": 5773,
+      "metaDescription": "En el cuidado de la pintura para automóviles, tanto los detallistas profesionales como los propietarios de automóviles buscan una corrección rápida de los defectos y al mismo tiempo mejoran el brillo y la protección. Aprovechando años de...",
+      "metaRobots": null,
+      "canonicalURL": null,
+      "metaViewport": null,
+      "metaKeywords": "compuesto para frotar 10a",
+      "metaTitle": "Compuesto de pulido Gloris 鹦鹉R",
+      "ogTitle": "Compuesto de pulido Gloris 鹦鹉R",
+      "ogDescription": "En el cuidado de la pintura para automóviles, tanto los detallistas profesionales como los propietarios de automóviles buscan una corrección rápida de los defectos y al mismo tiempo mejoran el brillo y la protección. Aprovechando años de...",
+      "twitterTitle": "Compuesto de pulido Gloris 鹦鹉R",
+      "twitterDescription": "En el cuidado de la pintura para automóviles, tanto los detallistas profesionales como los propietarios de automóviles buscan una corrección rápida de los defectos y al mismo tiempo mejoran el brillo y la protección. Aprovechando años de...",
+      "twitterCard": "summary_large_image",
+      "hideFromSearch": null,
+      "focusKeyword": "Compuesto de pulido Gloris 鹦鹉R",
+      "schemaType": "collection-page",
+      "metaImage": null,
+      "ogImage": null,
+      "twitterImage": null
+    }
+  }
+]

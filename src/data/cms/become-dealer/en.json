@@ -1,0 +1,2983 @@
+{
+  "id": 70,
+  "documentId": "a9ijv7uv5l7d2z6123iztr8l",
+  "createdAt": "2026-02-20T14:43:52.578Z",
+  "updatedAt": "2026-09-15T08:39:57.623Z",
+  "publishedAt": "2026-09-15T08:39:58.827Z",
+  "locale": "en",
+  "title": "Become a Gloris Automotive Refinishing Products Wholesaler or Distributor",
+  "joinUsTitle": "Join Us Now",
+  "yourName": "Your Name",
+  "yourEmail": "Your Email",
+  "country": "Country/Regionl",
+  "yourPhone": "Your Phone",
+  "message": "Message",
+  "customerServiceTitle": "Customer Service",
+  "advantagesTitle": "What Gloris Brings to Our Partner Dealers",
+  "introContent": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Gloris is an automotive refinishing products manufacturer and supplier, specializing in surface preparation, repair and protection. Our complete product portfolio covers:",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "We are looking for automotive product distributors, wholesalers, importers and channel partners worldwide to grow local markets together.",
+          "type": "text"
+        }
+      ]
+    }
+  ],
+  "supportTitle": "Distributor Support",
+  "processTitle": "How to start",
+  "productsTitle": "Gloris Products",
+  "productsLinkLabel": "View all products",
+  "productsLink": "products/",
+  "articlesTitle": "What Gloris Brings to Our Partner Dealers",
+  "articlesLinkLabel": "View all",
+  "articlesLink": "about/insights/",
+  "heroSubtitle": "Expand Your Product Portfolio. Unlock New Market Opportunities.",
+  "heroPrimaryLabel": "Explore Products",
+  "heroPrimaryLink": "/products",
+  "heroSecondaryLabel": "Explore Wholesale & Distribution",
+  "heroSecondaryLink": "#support",
+  "introProductLine": "Sandpaper | Body Filler | Clear Coat | Paint Spray Gun | Polishing Products | Automotive Window Film | PPF",
+  "faqTitle": "FAQ",
+  "processTagline": "Partner with Gloris® and offer your customers a more complete automotive refinishing solution.",
+  "introMedia": {
+    "id": 403,
+    "documentId": "kabd8akkcxh3hvu2lti2emul",
+    "name": "products.webp",
+    "alternativeText": null,
+    "caption": null,
+    "width": 1200,
+    "height": 541,
+    "formats": {
+      "large": {
+        "ext": ".webp",
+        "url": "https://assets.glorisauto.com/uploads/large_products_54ef3ffa4e.webp",
+        "mime": "image/webp",
+        "name": "large_products.webp",
+        "path": null,
+        "size": 42.82,
+        "width": 1000,
+        "height": 451,
+        "sizeInBytes": 42822
+      },
+      "small": {
+        "ext": ".webp",
+        "url": "https://assets.glorisauto.com/uploads/small_products_54ef3ffa4e.webp",
+        "mime": "image/webp",
+        "name": "small_products.webp",
+        "path": null,
+        "size": 16.79,
+        "width": 500,
+        "height": 225,
+        "sizeInBytes": 16794
+      },
+      "medium": {
+        "ext": ".webp",
+        "url": "https://assets.glorisauto.com/uploads/medium_products_54ef3ffa4e.webp",
+        "mime": "image/webp",
+        "name": "medium_products.webp",
+        "path": null,
+        "size": 28.59,
+        "width": 750,
+        "height": 338,
+        "sizeInBytes": 28592
+      },
+      "thumbnail": {
+        "ext": ".webp",
+        "url": "https://assets.glorisauto.com/uploads/thumbnail_products_54ef3ffa4e.webp",
+        "mime": "image/webp",
+        "name": "thumbnail_products.webp",
+        "path": null,
+        "size": 6.33,
+        "width": 245,
+        "height": 110,
+        "sizeInBytes": 6332
+      }
+    },
+    "ext": ".webp",
+    "mime": "image/webp",
+    "size": 58.48,
+    "url": "https://assets.glorisauto.com/uploads/products_54ef3ffa4e.webp",
+    "previewUrl": null,
+    "createdAt": "2026-09-15T07:04:52.187Z",
+    "updatedAt": "2026-09-15T07:04:52.187Z",
+    "publishedAt": "2026-09-15T07:04:52.188Z",
+    "locale": null
+  },
+  "focus": [
+    {
+      "id": 1134,
+      "title": "Exclusive Regional Rights & Stable Profit",
+      "content": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "bold": true,
+              "text": "Protected regional rights, stable pricing, and fair profit margins for long-term business growth.",
+              "type": "text"
+            }
+          ]
+        }
+      ],
+      "url": null,
+      "cover": {
+        "id": 34,
+        "documentId": "pj8cw1bqpfzih6jgsukw9kvz",
+        "name": "focus1.webp",
+        "alternativeText": null,
+        "caption": null,
+        "width": 128,
+        "height": 128,
+        "formats": {},
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 2.62,
+        "url": "https://assets.glorisauto.com/uploads/focus1_1fdb629497.webp",
+        "previewUrl": null,
+        "createdAt": "2026-02-20T14:42:45.911Z",
+        "updatedAt": "2026-05-19T11:07:53.247Z",
+        "publishedAt": "2026-02-20T14:42:45.911Z",
+        "locale": null
+      }
+    },
+    {
+      "id": 1135,
+      "title": "Comprehensive Market Support",
+      "content": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "bold": true,
+              "text": "Samples, training, marketing materials, demos, and display support to help dealers attract customers.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "bold": true,
+              "text": "",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "bold": true,
+              "text": "",
+              "type": "text"
+            }
+          ]
+        }
+      ],
+      "url": null,
+      "cover": {
+        "id": 33,
+        "documentId": "fihar6tg73c4nes7gv30ndao",
+        "name": "focus2.webp",
+        "alternativeText": null,
+        "caption": null,
+        "width": 128,
+        "height": 128,
+        "formats": {},
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 3.8,
+        "url": "https://assets.glorisauto.com/uploads/focus2_1b71844d98.webp",
+        "previewUrl": null,
+        "createdAt": "2026-02-20T14:42:45.433Z",
+        "updatedAt": "2026-05-19T11:08:03.121Z",
+        "publishedAt": "2026-02-20T14:42:45.434Z",
+        "locale": null
+      }
+    },
+    {
+      "id": 1136,
+      "title": "Reliable Quality & After-Sales Service",
+      "content": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "bold": true,
+              "text": "Consistent product quality, professional support, required documents, invoices, and stable supply.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "bold": true,
+              "text": "",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "bold": true,
+              "text": "",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "bold": true,
+              "text": "",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "bold": true,
+              "text": "",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "bold": true,
+              "text": "",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "bold": true,
+              "text": "",
+              "type": "text"
+            }
+          ]
+        }
+      ],
+      "url": null,
+      "cover": {
+        "id": 35,
+        "documentId": "t84rgpneuduq7hw0dxfs538o",
+        "name": "focus3.webp",
+        "alternativeText": null,
+        "caption": null,
+        "width": 256,
+        "height": 256,
+        "formats": {
+          "thumbnail": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/thumbnail_focus3_e1a93dc465.webp",
+            "mime": "image/webp",
+            "name": "thumbnail_focus3.webp",
+            "path": null,
+            "size": 4.2,
+            "width": 156,
+            "height": 156,
+            "sizeInBytes": 4198
+          }
+        },
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 3.66,
+        "url": "https://assets.glorisauto.com/uploads/focus3_e1a93dc465.webp",
+        "previewUrl": null,
+        "createdAt": "2026-02-20T14:42:45.975Z",
+        "updatedAt": "2026-02-20T14:42:45.975Z",
+        "publishedAt": "2026-02-20T14:42:45.976Z",
+        "locale": null
+      }
+    }
+  ],
+  "supportItems": [
+    {
+      "id": 223,
+      "title": "Free Sample Support",
+      "description": "Market Testing Made Easy: Free product samples to help distributors evaluate product performance and validate local market demand.",
+      "icon": {
+        "id": 272,
+        "documentId": "j64dv3hamsfjm01bjr56nzow",
+        "name": "support-1.svg",
+        "alternativeText": null,
+        "caption": null,
+        "width": 64,
+        "height": 64,
+        "formats": null,
+        "ext": ".svg",
+        "mime": "image/svg+xml",
+        "size": 2.76,
+        "url": "https://assets.glorisauto.com/uploads/support_1_64d0477c52.svg",
+        "previewUrl": null,
+        "createdAt": "2026-06-11T22:26:46.589Z",
+        "updatedAt": "2026-06-11T22:26:46.589Z",
+        "publishedAt": "2026-06-11T22:26:46.590Z",
+        "locale": null
+      }
+    },
+    {
+      "id": 224,
+      "title": "Technical & Application Resources",
+      "description": "Professional Product Support: Complete technical documentation and application guides for sales and end-user training.",
+      "icon": {
+        "id": 269,
+        "documentId": "n91darwj4aeo64pnrb7vjc3s",
+        "name": "support-2.svg",
+        "alternativeText": null,
+        "caption": null,
+        "width": 64,
+        "height": 64,
+        "formats": null,
+        "ext": ".svg",
+        "mime": "image/svg+xml",
+        "size": 3.21,
+        "url": "https://assets.glorisauto.com/uploads/support_2_783a0c867e.svg",
+        "previewUrl": null,
+        "createdAt": "2026-06-11T22:26:42.211Z",
+        "updatedAt": "2026-06-11T22:26:42.211Z",
+        "publishedAt": "2026-06-11T22:26:42.211Z",
+        "locale": null
+      }
+    },
+    {
+      "id": 225,
+      "title": "Premium Marketing Assets",
+      "description": "Industrial photography, product catalogs, and promotional video support",
+      "icon": {
+        "id": 268,
+        "documentId": "q0kdhzu4k91sv3fv2oxfpci2",
+        "name": "support-3.svg",
+        "alternativeText": null,
+        "caption": null,
+        "width": 64,
+        "height": 64,
+        "formats": null,
+        "ext": ".svg",
+        "mime": "image/svg+xml",
+        "size": 2.11,
+        "url": "https://assets.glorisauto.com/uploads/support_3_45d6714e06.svg",
+        "previewUrl": null,
+        "createdAt": "2026-06-11T22:26:41.814Z",
+        "updatedAt": "2026-06-11T22:26:41.814Z",
+        "publishedAt": "2026-06-11T22:26:41.814Z",
+        "locale": null
+      }
+    },
+    {
+      "id": 226,
+      "title": "Stable & Direct Supply Chain",
+      "description": "Factory-Direct Supply: Reliable manufacturing capacity ensuring consistent quality and stable global delivery.",
+      "icon": {
+        "id": 270,
+        "documentId": "lxmvwqzcl40vftpqyiygf0kv",
+        "name": "support-4.svg",
+        "alternativeText": null,
+        "caption": null,
+        "width": 64,
+        "height": 64,
+        "formats": null,
+        "ext": ".svg",
+        "mime": "image/svg+xml",
+        "size": 2.55,
+        "url": "https://assets.glorisauto.com/uploads/support_4_399f77ce04.svg",
+        "previewUrl": null,
+        "createdAt": "2026-06-11T22:26:42.546Z",
+        "updatedAt": "2026-06-11T22:26:42.546Z",
+        "publishedAt": "2026-06-11T22:26:42.547Z",
+        "locale": null
+      }
+    },
+    {
+      "id": 227,
+      "title": "Territory & Price Protection",
+      "description": "Market Protection: Strict territory and price control systems to safeguard your profit margins.",
+      "icon": {
+        "id": 267,
+        "documentId": "ynr492y9ve5jaotdhtxrs2d2",
+        "name": "support-5.svg",
+        "alternativeText": null,
+        "caption": null,
+        "width": 64,
+        "height": 64,
+        "formats": null,
+        "ext": ".svg",
+        "mime": "image/svg+xml",
+        "size": 2.81,
+        "url": "https://assets.glorisauto.com/uploads/support_5_ac0552df4b.svg",
+        "previewUrl": null,
+        "createdAt": "2026-06-11T22:26:41.569Z",
+        "updatedAt": "2026-06-11T22:26:41.569Z",
+        "publishedAt": "2026-06-11T22:26:41.569Z",
+        "locale": null
+      }
+    },
+    {
+      "id": 228,
+      "title": "Global Lead Forwarding",
+      "description": "Lead Generation: Local business inquiries from our global marketing and SEO are forwarded directly to you.",
+      "icon": {
+        "id": 266,
+        "documentId": "jge5fhcsljpyujvlt21u27fy",
+        "name": "support-6.svg",
+        "alternativeText": null,
+        "caption": null,
+        "width": 64,
+        "height": 64,
+        "formats": null,
+        "ext": ".svg",
+        "mime": "image/svg+xml",
+        "size": 1.76,
+        "url": "https://assets.glorisauto.com/uploads/support_6_dc3d768111.svg",
+        "previewUrl": null,
+        "createdAt": "2026-06-11T22:26:40.142Z",
+        "updatedAt": "2026-06-11T22:26:40.142Z",
+        "publishedAt": "2026-06-11T22:26:40.142Z",
+        "locale": null
+      }
+    }
+  ],
+  "supportGroups": [
+    {
+      "id": 3,
+      "title": "Gloris Global Wholesale Support",
+      "ctaLabel": "Become Gloris Wholesaler",
+      "ctaLink": "#dealer-form",
+      "items": [
+        {
+          "id": 11,
+          "title": "01 | Product Sample Support",
+          "subtitle": "Test Before You Buy in Bulk",
+          "description": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Eligible partners can request free product samples for market testing, performance evaluation, customer validation and comparison before placing bulk orders.",
+                  "type": "text"
+                }
+              ]
+            }
+          ],
+          "supportScope": null,
+          "ctaLabel": "Request Samples",
+          "ctaLink": "#dealer-form",
+          "gallery": null
+        },
+        {
+          "id": 12,
+          "title": "02 | Technical & After-Sales Support",
+          "subtitle": "More Than Products—Support for Your Customers",
+          "description": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Gloris® provides technical support for product application and installation, helping partners analyze application issues and find practical solutions.",
+                  "type": "text"
+                }
+              ]
+            }
+          ],
+          "supportScope": "Support includes: Product Selection | Application Guidance | Problem Analysis | Technical Training | After-Sales Support",
+          "ctaLabel": null,
+          "ctaLink": null,
+          "gallery": null
+        },
+        {
+          "id": 13,
+          "title": "03 | Global Logistics Services",
+          "subtitle": null,
+          "description": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Reliable international logistics support for safe, efficient and stable product delivery worldwide.",
+                  "type": "text"
+                }
+              ]
+            }
+          ],
+          "supportScope": null,
+          "ctaLabel": null,
+          "ctaLink": null,
+          "gallery": null
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Gloris Global Distributor Support",
+      "ctaLabel": "Become Gloris Distributor",
+      "ctaLink": "#dealer-form",
+      "items": [
+        {
+          "id": 14,
+          "title": "01 | Product Sample Support",
+          "subtitle": "Test Before You Buy in Bulk",
+          "description": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Eligible partners can request free product samples for market testing, performance evaluation, customer validation and comparison before placing bulk orders.",
+                  "type": "text"
+                }
+              ]
+            }
+          ],
+          "supportScope": null,
+          "ctaLabel": "Request Samples",
+          "ctaLink": "#dealer-form",
+          "gallery": null
+        },
+        {
+          "id": 15,
+          "title": "02 | Technical & After-Sales Support",
+          "subtitle": "More Than Products—Support for Your Customers",
+          "description": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Gloris provides technical support for product application and installation, helping partners analyze application issues and find practical solutions.",
+                  "type": "text"
+                }
+              ]
+            }
+          ],
+          "supportScope": "Support includes: Product Selection | Application Guidance | Problem Analysis | Technical Training | After-Sales Support",
+          "ctaLabel": null,
+          "ctaLink": null,
+          "gallery": [
+            {
+              "id": 399,
+              "documentId": "zw2ubu5rgp665ih0xss8iw4a",
+              "name": "dealer_3_1x.webp",
+              "alternativeText": null,
+              "caption": null,
+              "width": 800,
+              "height": 445,
+              "formats": {
+                "small": {
+                  "ext": ".webp",
+                  "url": "https://assets.glorisauto.com/uploads/small_dealer_3_1x_f5900b0e83.webp",
+                  "mime": "image/webp",
+                  "name": "small_dealer_3_1x.webp",
+                  "path": null,
+                  "size": 12.21,
+                  "width": 500,
+                  "height": 278,
+                  "sizeInBytes": 12206
+                },
+                "medium": {
+                  "ext": ".webp",
+                  "url": "https://assets.glorisauto.com/uploads/medium_dealer_3_1x_f5900b0e83.webp",
+                  "mime": "image/webp",
+                  "name": "medium_dealer_3_1x.webp",
+                  "path": null,
+                  "size": 19.87,
+                  "width": 750,
+                  "height": 417,
+                  "sizeInBytes": 19866
+                },
+                "thumbnail": {
+                  "ext": ".webp",
+                  "url": "https://assets.glorisauto.com/uploads/thumbnail_dealer_3_1x_f5900b0e83.webp",
+                  "mime": "image/webp",
+                  "name": "thumbnail_dealer_3_1x.webp",
+                  "path": null,
+                  "size": 4.73,
+                  "width": 245,
+                  "height": 136,
+                  "sizeInBytes": 4728
+                }
+              },
+              "ext": ".webp",
+              "mime": "image/webp",
+              "size": 25.5,
+              "url": "https://assets.glorisauto.com/uploads/dealer_3_1x_f5900b0e83.webp",
+              "previewUrl": null,
+              "createdAt": "2026-09-15T06:09:05.118Z",
+              "updatedAt": "2026-09-15T06:09:05.118Z",
+              "publishedAt": "2026-09-15T06:09:05.119Z",
+              "locale": null
+            },
+            {
+              "id": 398,
+              "documentId": "x9barlswa5qcccfi1q0a2p86",
+              "name": "dealer_01_1x.webp",
+              "alternativeText": null,
+              "caption": null,
+              "width": 800,
+              "height": 445,
+              "formats": {
+                "small": {
+                  "ext": ".webp",
+                  "url": "https://assets.glorisauto.com/uploads/small_dealer_01_1x_60d5d6f8c4.webp",
+                  "mime": "image/webp",
+                  "name": "small_dealer_01_1x.webp",
+                  "path": null,
+                  "size": 17.62,
+                  "width": 500,
+                  "height": 278,
+                  "sizeInBytes": 17618
+                },
+                "medium": {
+                  "ext": ".webp",
+                  "url": "https://assets.glorisauto.com/uploads/medium_dealer_01_1x_60d5d6f8c4.webp",
+                  "mime": "image/webp",
+                  "name": "medium_dealer_01_1x.webp",
+                  "path": null,
+                  "size": 28.11,
+                  "width": 750,
+                  "height": 417,
+                  "sizeInBytes": 28110
+                },
+                "thumbnail": {
+                  "ext": ".webp",
+                  "url": "https://assets.glorisauto.com/uploads/thumbnail_dealer_01_1x_60d5d6f8c4.webp",
+                  "mime": "image/webp",
+                  "name": "thumbnail_dealer_01_1x.webp",
+                  "path": null,
+                  "size": 6.36,
+                  "width": 245,
+                  "height": 136,
+                  "sizeInBytes": 6364
+                }
+              },
+              "ext": ".webp",
+              "mime": "image/webp",
+              "size": 37.05,
+              "url": "https://assets.glorisauto.com/uploads/dealer_01_1x_60d5d6f8c4.webp",
+              "previewUrl": null,
+              "createdAt": "2026-09-15T06:09:05.011Z",
+              "updatedAt": "2026-09-15T06:09:05.011Z",
+              "publishedAt": "2026-09-15T06:09:05.016Z",
+              "locale": null
+            },
+            {
+              "id": 397,
+              "documentId": "faxssnxbgivnih826mpgegu7",
+              "name": "dealer_2_1x.webp",
+              "alternativeText": null,
+              "caption": null,
+              "width": 800,
+              "height": 445,
+              "formats": {
+                "small": {
+                  "ext": ".webp",
+                  "url": "https://assets.glorisauto.com/uploads/small_dealer_2_1x_62e7b24e61.webp",
+                  "mime": "image/webp",
+                  "name": "small_dealer_2_1x.webp",
+                  "path": null,
+                  "size": 17.42,
+                  "width": 500,
+                  "height": 278,
+                  "sizeInBytes": 17418
+                },
+                "medium": {
+                  "ext": ".webp",
+                  "url": "https://assets.glorisauto.com/uploads/medium_dealer_2_1x_62e7b24e61.webp",
+                  "mime": "image/webp",
+                  "name": "medium_dealer_2_1x.webp",
+                  "path": null,
+                  "size": 27.91,
+                  "width": 750,
+                  "height": 417,
+                  "sizeInBytes": 27914
+                },
+                "thumbnail": {
+                  "ext": ".webp",
+                  "url": "https://assets.glorisauto.com/uploads/thumbnail_dealer_2_1x_62e7b24e61.webp",
+                  "mime": "image/webp",
+                  "name": "thumbnail_dealer_2_1x.webp",
+                  "path": null,
+                  "size": 6.34,
+                  "width": 245,
+                  "height": 136,
+                  "sizeInBytes": 6344
+                }
+              },
+              "ext": ".webp",
+              "mime": "image/webp",
+              "size": 36.21,
+              "url": "https://assets.glorisauto.com/uploads/dealer_2_1x_62e7b24e61.webp",
+              "previewUrl": null,
+              "createdAt": "2026-09-15T06:09:04.847Z",
+              "updatedAt": "2026-09-15T06:09:04.847Z",
+              "publishedAt": "2026-09-15T06:09:04.848Z",
+              "locale": null
+            }
+          ]
+        },
+        {
+          "id": 16,
+          "title": "03 | Digital Marketing & Lead Support",
+          "subtitle": "Build Local Market Demand",
+          "description": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Gloris promotes its brand and products through Google Ads, Facebook and TikTok, and may refer qualified leads to local partners according to our cooperation policy.",
+                  "type": "text"
+                }
+              ]
+            }
+          ],
+          "supportScope": null,
+          "ctaLabel": null,
+          "ctaLink": null,
+          "gallery": [
+            {
+              "id": 396,
+              "documentId": "t87vy5io6nluyfmt6gnmrl6b",
+              "name": "dealer_4_1x.webp",
+              "alternativeText": null,
+              "caption": null,
+              "width": 800,
+              "height": 445,
+              "formats": {
+                "small": {
+                  "ext": ".webp",
+                  "url": "https://assets.glorisauto.com/uploads/small_dealer_4_1x_747ca96f76.webp",
+                  "mime": "image/webp",
+                  "name": "small_dealer_4_1x.webp",
+                  "path": null,
+                  "size": 11.18,
+                  "width": 500,
+                  "height": 278,
+                  "sizeInBytes": 11178
+                },
+                "medium": {
+                  "ext": ".webp",
+                  "url": "https://assets.glorisauto.com/uploads/medium_dealer_4_1x_747ca96f76.webp",
+                  "mime": "image/webp",
+                  "name": "medium_dealer_4_1x.webp",
+                  "path": null,
+                  "size": 16.83,
+                  "width": 750,
+                  "height": 417,
+                  "sizeInBytes": 16834
+                },
+                "thumbnail": {
+                  "ext": ".webp",
+                  "url": "https://assets.glorisauto.com/uploads/thumbnail_dealer_4_1x_747ca96f76.webp",
+                  "mime": "image/webp",
+                  "name": "thumbnail_dealer_4_1x.webp",
+                  "path": null,
+                  "size": 5.06,
+                  "width": 245,
+                  "height": 136,
+                  "sizeInBytes": 5058
+                }
+              },
+              "ext": ".webp",
+              "mime": "image/webp",
+              "size": 23.23,
+              "url": "https://assets.glorisauto.com/uploads/dealer_4_1x_747ca96f76.webp",
+              "previewUrl": null,
+              "createdAt": "2026-09-15T06:09:04.431Z",
+              "updatedAt": "2026-09-15T06:09:04.431Z",
+              "publishedAt": "2026-09-15T06:09:04.445Z",
+              "locale": null
+            }
+          ]
+        },
+        {
+          "id": 17,
+          "title": "04 | Regional & Price Protection",
+          "subtitle": "Protect Your Long-Term Market Opportunity",
+          "description": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Gloris manages channel pricing and regional markets to reduce unhealthy price competition and support sustainable distributor growth.",
+                  "type": "text"
+                }
+              ]
+            }
+          ],
+          "supportScope": null,
+          "ctaLabel": null,
+          "ctaLink": null,
+          "gallery": null
+        },
+        {
+          "id": 18,
+          "title": "05 | Brand & Point-of-Sale Support",
+          "subtitle": "Build a Professional Brand Presence",
+          "description": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Gloris can provide storefront branding and visual design support to help partners build a consistent and professional local brand presence.",
+                  "type": "text"
+                }
+              ]
+            }
+          ],
+          "supportScope": null,
+          "ctaLabel": null,
+          "ctaLink": null,
+          "gallery": [
+            {
+              "id": 402,
+              "documentId": "t69w2vqhwhbkokcw5nnei5sj",
+              "name": "dealer_5_1x.webp",
+              "alternativeText": null,
+              "caption": null,
+              "width": 800,
+              "height": 445,
+              "formats": {
+                "small": {
+                  "ext": ".webp",
+                  "url": "https://assets.glorisauto.com/uploads/small_dealer_5_1x_573b4d55a4.webp",
+                  "mime": "image/webp",
+                  "name": "small_dealer_5_1x.webp",
+                  "path": null,
+                  "size": 20.39,
+                  "width": 500,
+                  "height": 278,
+                  "sizeInBytes": 20386
+                },
+                "medium": {
+                  "ext": ".webp",
+                  "url": "https://assets.glorisauto.com/uploads/medium_dealer_5_1x_573b4d55a4.webp",
+                  "mime": "image/webp",
+                  "name": "medium_dealer_5_1x.webp",
+                  "path": null,
+                  "size": 34.17,
+                  "width": 750,
+                  "height": 417,
+                  "sizeInBytes": 34174
+                },
+                "thumbnail": {
+                  "ext": ".webp",
+                  "url": "https://assets.glorisauto.com/uploads/thumbnail_dealer_5_1x_573b4d55a4.webp",
+                  "mime": "image/webp",
+                  "name": "thumbnail_dealer_5_1x.webp",
+                  "path": null,
+                  "size": 7.73,
+                  "width": 245,
+                  "height": 136,
+                  "sizeInBytes": 7728
+                }
+              },
+              "ext": ".webp",
+              "mime": "image/webp",
+              "size": 44.1,
+              "url": "https://assets.glorisauto.com/uploads/dealer_5_1x_573b4d55a4.webp",
+              "previewUrl": null,
+              "createdAt": "2026-09-15T06:09:06.809Z",
+              "updatedAt": "2026-09-15T06:58:52.933Z",
+              "publishedAt": "2026-09-15T06:09:06.811Z",
+              "locale": null
+            },
+            {
+              "id": 401,
+              "documentId": "ohy844zzu1jjd8bymzfg8g97",
+              "name": "dealer_6_1x.webp",
+              "alternativeText": null,
+              "caption": null,
+              "width": 800,
+              "height": 445,
+              "formats": {
+                "small": {
+                  "ext": ".webp",
+                  "url": "https://assets.glorisauto.com/uploads/small_dealer_6_1x_9c91c1f82b.webp",
+                  "mime": "image/webp",
+                  "name": "small_dealer_6_1x.webp",
+                  "path": null,
+                  "size": 18.74,
+                  "width": 500,
+                  "height": 278,
+                  "sizeInBytes": 18740
+                },
+                "medium": {
+                  "ext": ".webp",
+                  "url": "https://assets.glorisauto.com/uploads/medium_dealer_6_1x_9c91c1f82b.webp",
+                  "mime": "image/webp",
+                  "name": "medium_dealer_6_1x.webp",
+                  "path": null,
+                  "size": 32.47,
+                  "width": 750,
+                  "height": 417,
+                  "sizeInBytes": 32468
+                },
+                "thumbnail": {
+                  "ext": ".webp",
+                  "url": "https://assets.glorisauto.com/uploads/thumbnail_dealer_6_1x_9c91c1f82b.webp",
+                  "mime": "image/webp",
+                  "name": "thumbnail_dealer_6_1x.webp",
+                  "path": null,
+                  "size": 6.35,
+                  "width": 245,
+                  "height": 136,
+                  "sizeInBytes": 6350
+                }
+              },
+              "ext": ".webp",
+              "mime": "image/webp",
+              "size": 40.12,
+              "url": "https://assets.glorisauto.com/uploads/dealer_6_1x_9c91c1f82b.webp",
+              "previewUrl": null,
+              "createdAt": "2026-09-15T06:09:06.757Z",
+              "updatedAt": "2026-09-15T06:59:00.512Z",
+              "publishedAt": "2026-09-15T06:09:06.758Z",
+              "locale": null
+            }
+          ]
+        },
+        {
+          "id": 19,
+          "title": "06 | Marketing Materials",
+          "subtitle": "Make Local Marketing More Efficient",
+          "description": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Depending on the partnership, Gloris can provide catalogs, product images, videos, technical documents and brand assets to support local marketing.",
+                  "type": "text"
+                }
+              ]
+            }
+          ],
+          "supportScope": null,
+          "ctaLabel": null,
+          "ctaLink": null,
+          "gallery": [
+            {
+              "id": 400,
+              "documentId": "t31mjmqp39qwzb1zjdsxd5o4",
+              "name": "dealer_8_1x.webp",
+              "alternativeText": null,
+              "caption": null,
+              "width": 800,
+              "height": 445,
+              "formats": {
+                "small": {
+                  "ext": ".webp",
+                  "url": "https://assets.glorisauto.com/uploads/small_dealer_8_1x_cafa749cdd.webp",
+                  "mime": "image/webp",
+                  "name": "small_dealer_8_1x.webp",
+                  "path": null,
+                  "size": 20.91,
+                  "width": 500,
+                  "height": 278,
+                  "sizeInBytes": 20914
+                },
+                "medium": {
+                  "ext": ".webp",
+                  "url": "https://assets.glorisauto.com/uploads/medium_dealer_8_1x_cafa749cdd.webp",
+                  "mime": "image/webp",
+                  "name": "medium_dealer_8_1x.webp",
+                  "path": null,
+                  "size": 36.26,
+                  "width": 750,
+                  "height": 417,
+                  "sizeInBytes": 36260
+                },
+                "thumbnail": {
+                  "ext": ".webp",
+                  "url": "https://assets.glorisauto.com/uploads/thumbnail_dealer_8_1x_cafa749cdd.webp",
+                  "mime": "image/webp",
+                  "name": "thumbnail_dealer_8_1x.webp",
+                  "path": null,
+                  "size": 7.67,
+                  "width": 245,
+                  "height": 136,
+                  "sizeInBytes": 7666
+                }
+              },
+              "ext": ".webp",
+              "mime": "image/webp",
+              "size": 47.85,
+              "url": "https://assets.glorisauto.com/uploads/dealer_8_1x_cafa749cdd.webp",
+              "previewUrl": null,
+              "createdAt": "2026-09-15T06:09:05.740Z",
+              "updatedAt": "2026-09-15T06:09:05.740Z",
+              "publishedAt": "2026-09-15T06:09:05.742Z",
+              "locale": null
+            },
+            {
+              "id": 395,
+              "documentId": "g133lqgv9nq0yfknc2ju4h2u",
+              "name": "dealer_7_1x.webp",
+              "alternativeText": null,
+              "caption": null,
+              "width": 800,
+              "height": 445,
+              "formats": {
+                "small": {
+                  "ext": ".webp",
+                  "url": "https://assets.glorisauto.com/uploads/small_dealer_7_1x_21bcc3c0a0.webp",
+                  "mime": "image/webp",
+                  "name": "small_dealer_7_1x.webp",
+                  "path": null,
+                  "size": 15.63,
+                  "width": 500,
+                  "height": 278,
+                  "sizeInBytes": 15626
+                },
+                "medium": {
+                  "ext": ".webp",
+                  "url": "https://assets.glorisauto.com/uploads/medium_dealer_7_1x_21bcc3c0a0.webp",
+                  "mime": "image/webp",
+                  "name": "medium_dealer_7_1x.webp",
+                  "path": null,
+                  "size": 26.96,
+                  "width": 750,
+                  "height": 417,
+                  "sizeInBytes": 26960
+                },
+                "thumbnail": {
+                  "ext": ".webp",
+                  "url": "https://assets.glorisauto.com/uploads/thumbnail_dealer_7_1x_21bcc3c0a0.webp",
+                  "mime": "image/webp",
+                  "name": "thumbnail_dealer_7_1x.webp",
+                  "path": null,
+                  "size": 5.43,
+                  "width": 245,
+                  "height": 136,
+                  "sizeInBytes": 5432
+                }
+              },
+              "ext": ".webp",
+              "mime": "image/webp",
+              "size": 36.4,
+              "url": "https://assets.glorisauto.com/uploads/dealer_7_1x_21bcc3c0a0.webp",
+              "previewUrl": null,
+              "createdAt": "2026-09-15T06:09:01.466Z",
+              "updatedAt": "2026-09-15T06:09:01.466Z",
+              "publishedAt": "2026-09-15T06:09:01.468Z",
+              "locale": null
+            }
+          ]
+        },
+        {
+          "id": 20,
+          "title": "07 | Partner Equity Incentive Plan",
+          "subtitle": "Grow Together for the Long Term",
+          "description": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Qualified partners may be invited to participate in Gloris’s equity incentive program, sharing in the long-term value of business and market growth.",
+                  "type": "text"
+                }
+              ]
+            }
+          ],
+          "supportScope": null,
+          "ctaLabel": null,
+          "ctaLink": null,
+          "gallery": [
+            {
+              "id": 394,
+              "documentId": "ommql8n1x74pwq2zkzti21ar",
+              "name": "dealer_9_1x.webp",
+              "alternativeText": null,
+              "caption": null,
+              "width": 800,
+              "height": 445,
+              "formats": {
+                "small": {
+                  "ext": ".webp",
+                  "url": "https://assets.glorisauto.com/uploads/small_dealer_9_1x_0f671ea0d2.webp",
+                  "mime": "image/webp",
+                  "name": "small_dealer_9_1x.webp",
+                  "path": null,
+                  "size": 4.64,
+                  "width": 500,
+                  "height": 278,
+                  "sizeInBytes": 4644
+                },
+                "medium": {
+                  "ext": ".webp",
+                  "url": "https://assets.glorisauto.com/uploads/medium_dealer_9_1x_0f671ea0d2.webp",
+                  "mime": "image/webp",
+                  "name": "medium_dealer_9_1x.webp",
+                  "path": null,
+                  "size": 7.32,
+                  "width": 750,
+                  "height": 417,
+                  "sizeInBytes": 7322
+                },
+                "thumbnail": {
+                  "ext": ".webp",
+                  "url": "https://assets.glorisauto.com/uploads/thumbnail_dealer_9_1x_0f671ea0d2.webp",
+                  "mime": "image/webp",
+                  "name": "thumbnail_dealer_9_1x.webp",
+                  "path": null,
+                  "size": 2.13,
+                  "width": 245,
+                  "height": 136,
+                  "sizeInBytes": 2132
+                }
+              },
+              "ext": ".webp",
+              "mime": "image/webp",
+              "size": 10.12,
+              "url": "https://assets.glorisauto.com/uploads/dealer_9_1x_0f671ea0d2.webp",
+              "previewUrl": null,
+              "createdAt": "2026-09-15T06:08:57.732Z",
+              "updatedAt": "2026-09-16T03:37:38.521Z",
+              "publishedAt": "2026-09-15T06:08:57.734Z",
+              "locale": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "processSteps": [
+    {
+      "id": 149,
+      "title": "Submit Application",
+      "description": "Share your company information so we can understand your business background and market coverage.",
+      "stepLabel": "01",
+      "cover": {
+        "id": 276,
+        "documentId": "hbf1i8bg9ki42a5or9rbd44n",
+        "name": "how_to_start_1.webp",
+        "alternativeText": null,
+        "caption": null,
+        "width": 534,
+        "height": 214,
+        "formats": {
+          "small": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/small_how_to_start_1_900dfca6ba.webp",
+            "mime": "image/webp",
+            "name": "small_how_to_start_1.webp",
+            "path": null,
+            "size": 8.19,
+            "width": 500,
+            "height": 200,
+            "sizeInBytes": 8188
+          },
+          "thumbnail": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/thumbnail_how_to_start_1_900dfca6ba.webp",
+            "mime": "image/webp",
+            "name": "thumbnail_how_to_start_1.webp",
+            "path": null,
+            "size": 3.77,
+            "width": 245,
+            "height": 98,
+            "sizeInBytes": 3774
+          }
+        },
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 10.14,
+        "url": "https://assets.glorisauto.com/uploads/how_to_start_1_900dfca6ba.webp",
+        "previewUrl": null,
+        "createdAt": "2026-06-11T22:27:07.219Z",
+        "updatedAt": "2026-06-16T11:18:43.685Z",
+        "publishedAt": "2026-06-11T22:27:07.219Z",
+        "locale": null
+      }
+    },
+    {
+      "id": 150,
+      "title": "Market & Channel Evaluation",
+      "description": "Discuss your target market, sales channels and product categories of interest.",
+      "stepLabel": "02",
+      "cover": {
+        "id": 273,
+        "documentId": "l1xm7856yoxq7cyby9mh7y81",
+        "name": "how_to_start_2.webp",
+        "alternativeText": null,
+        "caption": null,
+        "width": 534,
+        "height": 214,
+        "formats": {
+          "small": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/small_how_to_start_2_0a7d0cd13e.webp",
+            "mime": "image/webp",
+            "name": "small_how_to_start_2.webp",
+            "path": null,
+            "size": 14.13,
+            "width": 500,
+            "height": 200,
+            "sizeInBytes": 14128
+          },
+          "thumbnail": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/thumbnail_how_to_start_2_0a7d0cd13e.webp",
+            "mime": "image/webp",
+            "name": "thumbnail_how_to_start_2.webp",
+            "path": null,
+            "size": 6.11,
+            "width": 245,
+            "height": 98,
+            "sizeInBytes": 6112
+          }
+        },
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 17.22,
+        "url": "https://assets.glorisauto.com/uploads/how_to_start_2_0a7d0cd13e.webp",
+        "previewUrl": null,
+        "createdAt": "2026-06-11T22:26:57.909Z",
+        "updatedAt": "2026-06-16T11:18:54.025Z",
+        "publishedAt": "2026-06-11T22:26:57.909Z",
+        "locale": null
+      }
+    },
+    {
+      "id": 151,
+      "title": "Product Sample Testing",
+      "description": "Receive product information and samples for local testing and market evaluation.",
+      "stepLabel": "03",
+      "cover": {
+        "id": 274,
+        "documentId": "pvq1t5srigysa2noek7qmt1z",
+        "name": "how_to_start_3.webp",
+        "alternativeText": null,
+        "caption": null,
+        "width": 534,
+        "height": 214,
+        "formats": {
+          "small": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/small_how_to_start_3_112cd2c945.webp",
+            "mime": "image/webp",
+            "name": "small_how_to_start_3.webp",
+            "path": null,
+            "size": 9.2,
+            "width": 500,
+            "height": 200,
+            "sizeInBytes": 9204
+          },
+          "thumbnail": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/thumbnail_how_to_start_3_112cd2c945.webp",
+            "mime": "image/webp",
+            "name": "thumbnail_how_to_start_3.webp",
+            "path": null,
+            "size": 4.11,
+            "width": 245,
+            "height": 98,
+            "sizeInBytes": 4112
+          }
+        },
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 11.55,
+        "url": "https://assets.glorisauto.com/uploads/how_to_start_3_112cd2c945.webp",
+        "previewUrl": null,
+        "createdAt": "2026-06-11T22:26:58.197Z",
+        "updatedAt": "2026-06-16T11:19:02.936Z",
+        "publishedAt": "2026-06-11T22:26:58.197Z",
+        "locale": null
+      }
+    },
+    {
+      "id": 152,
+      "title": "Discuss Partnership Terms & Market Plan",
+      "description": "Confirm the cooperation model, launch orders and marketing, and develop the local market together.",
+      "stepLabel": "04",
+      "cover": {
+        "id": 271,
+        "documentId": "wf9evr78aqclcwyyl9zao6b4",
+        "name": "how_to_start_4.webp",
+        "alternativeText": null,
+        "caption": null,
+        "width": 534,
+        "height": 214,
+        "formats": {
+          "small": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/small_how_to_start_4_7088a05fc7.webp",
+            "mime": "image/webp",
+            "name": "small_how_to_start_4.webp",
+            "path": null,
+            "size": 10.37,
+            "width": 500,
+            "height": 200,
+            "sizeInBytes": 10374
+          },
+          "thumbnail": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/thumbnail_how_to_start_4_7088a05fc7.webp",
+            "mime": "image/webp",
+            "name": "thumbnail_how_to_start_4.webp",
+            "path": null,
+            "size": 4.4,
+            "width": 245,
+            "height": 98,
+            "sizeInBytes": 4398
+          }
+        },
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 12.95,
+        "url": "https://assets.glorisauto.com/uploads/how_to_start_4_7088a05fc7.webp",
+        "previewUrl": null,
+        "createdAt": "2026-06-11T22:26:42.633Z",
+        "updatedAt": "2026-06-16T11:19:11.030Z",
+        "publishedAt": "2026-06-11T22:26:42.633Z",
+        "locale": null
+      }
+    }
+  ],
+  "partnerProfile": {
+    "id": 2,
+    "title": "Join Us as a Gloris Partner",
+    "description": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "We value long-term market development capabilities—not just one-time purchases.",
+            "type": "text"
+          }
+        ]
+      }
+    ],
+    "targetTitle": "Target Partners",
+    "idealTitle": "Ideal Partners",
+    "ctaLabel": "Become Gloris B2B Partner",
+    "ctaLink": "#dealer-form",
+    "targetItems": [
+      {
+        "id": 12,
+        "text": "Automotive aftermarket distributors"
+      },
+      {
+        "id": 13,
+        "text": "Automotive product wholesalers and importers"
+      },
+      {
+        "id": 14,
+        "text": "Automotive refinishing product distributors"
+      },
+      {
+        "id": 15,
+        "text": "Automotive suppliers with established customer networks"
+      },
+      {
+        "id": 16,
+        "text": "Channel partners with strong local market development capabilities"
+      }
+    ],
+    "idealItems": [
+      {
+        "id": 17,
+        "text": "Experience in automotive refinishing, detailing or related industries"
+      },
+      {
+        "id": 18,
+        "text": "Established sales channels and customer networks"
+      },
+      {
+        "id": 19,
+        "text": "Stable relationships with body shops, detailing centers or other end customers"
+      },
+      {
+        "id": 20,
+        "text": "Local sales, marketing and customer service capabilities"
+      },
+      {
+        "id": 21,
+        "text": "The ability to continuously develop new customers and sales channels"
+      },
+      {
+        "id": 22,
+        "text": "A long-term commitment to building the Gloris® brand locally"
+      }
+    ]
+  },
+  "faqItems": [
+    {
+      "id": 7,
+      "question": "Does Gloris® offer regional exclusivity?",
+      "answer": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Regional protection and distribution terms can be discussed based on market potential, partner capabilities and the joint market development plan.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "question": "Can I test the products before becoming a distributor?",
+      "answer": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Yes. Qualified business customers can request samples for local market and customer testing.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "question": "Does Gloris® provide technical support?",
+      "answer": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Yes. Gloris® provides product application and technical support to distributors and their customers.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "question": "Can I purchase multiple product lines?",
+      "answer": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Yes. Gloris® offers multiple product lines covering sandpaper, body fillers, clear coats, spray guns, polishing products, automotive window films and PPF.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "question": "Do you support OEM / Private Label?",
+      "answer": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Yes. OEM and Private Label solutions can be discussed with qualified partners based on specific market requirements.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "question": "Which countries can apply for Gloris® distribution?",
+      "answer": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Gloris® welcomes qualified distributors and channel partners worldwide, including automotive importers, wholesalers, distributors and established aftermarket businesses.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": 1824,
+      "documentId": "lu7boaq2ypgrzasdyoj6u6rk",
+      "createdAt": "2026-03-02T15:40:38.779Z",
+      "updatedAt": "2026-09-27T07:32:29.769Z",
+      "publishedAt": "2026-09-27T07:32:30.453Z",
+      "locale": "en",
+      "name": "  Fine Water Sand Sheets A430",
+      "slug": "fine-water-sand-sheets-a430",
+      "sort": null,
+      "description": "Gloris offers fine wet dry sandpaper for P2000 high-grit sanding, paint surface preparation and fine finishing in automotive refinishing.",
+      "productFeatures": "**Wet & Dry Sanding Sheets**\nSuitable for both dry and wet sanding applications, effectively reducing dust and clogging.\n\n\n\n**Waterproof & Tear-Resistant Technology**\nEnhances structural strength for improved durability and extended service life.\n\n\n**Electrostatic Coating**\nEnsures uniform grain distribution for faster cutting and consistent sanding performance.\n\n\n\n**Thickened Fiber Paper Backing**\nMade with thickened fiber paper backing for enhanced flexibility and durability.\n\n",
+      "industryPainPoints": "| Challenge | Impact |\n| :--- | :--- |\n| **Low Cutting Efficiency** | Longer sanding time and increased labor costs |\n| **Frequent Disc Replacement** | Tearing, wrinkling, and reduced productivity |\n| **Body Filler Dust Loading** | Reduced cutting performance and lower continuous sanding efficiency |\n| **Dust Accumulation on Surface** | Standard hole patterns can leave dust build-up, affecting surface finish |\n\n![Common sanding challenges including low cutting efficiency, frequent disc replacement, body filler dust loading and dust accumulation](https://assets.glorisauto.com/uploads/17_holes_film_master_sanding_disc_en_6_9bafb7c580.webp)",
+      "cover": {
+        "id": 38,
+        "documentId": "jxoq6z9tw0yqv97hdun7z50q",
+        "name": "fine-water-sand-sheets-p2000-packagingwebp",
+        "alternativeText": "fine water sand sheets p2000 for ultra fine sanding and surface finishing",
+        "caption": "P2000 ultra-fine sanding sheets ideal for polishing preparation and high-precision surface finishing.",
+        "width": 1200,
+        "height": 1200,
+        "formats": {
+          "large": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/large_2000_a1c63eb0dd.webp",
+            "mime": "image/webp",
+            "name": "large_fine-water-sand-sheets-p2000-packagingwebp",
+            "path": null,
+            "size": 22.52,
+            "width": 1000,
+            "height": 1000,
+            "sizeInBytes": 22522
+          },
+          "small": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/small_2000_a1c63eb0dd.webp",
+            "mime": "image/webp",
+            "name": "small_fine-water-sand-sheets-p2000-packagingwebp",
+            "path": null,
+            "size": 8.98,
+            "width": 500,
+            "height": 500,
+            "sizeInBytes": 8978
+          },
+          "medium": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/medium_2000_a1c63eb0dd.webp",
+            "mime": "image/webp",
+            "name": "medium_fine-water-sand-sheets-p2000-packagingwebp",
+            "path": null,
+            "size": 15.56,
+            "width": 750,
+            "height": 750,
+            "sizeInBytes": 15560
+          },
+          "thumbnail": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/thumbnail_2000_a1c63eb0dd.webp",
+            "mime": "image/webp",
+            "name": "thumbnail_fine-water-sand-sheets-p2000-packagingwebp",
+            "path": null,
+            "size": 1.89,
+            "width": 156,
+            "height": 156,
+            "sizeInBytes": 1888
+          }
+        },
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 30.23,
+        "url": "https://assets.glorisauto.com/uploads/2000_a1c63eb0dd.webp",
+        "previewUrl": null,
+        "createdAt": "2026-03-11T11:45:17.484Z",
+        "updatedAt": "2026-07-01T16:59:46.905Z",
+        "publishedAt": "2026-03-11T11:45:17.484Z",
+        "locale": null
+      },
+      "images": [
+        {
+          "id": 38,
+          "documentId": "jxoq6z9tw0yqv97hdun7z50q",
+          "name": "fine-water-sand-sheets-p2000-packagingwebp",
+          "alternativeText": "fine water sand sheets p2000 for ultra fine sanding and surface finishing",
+          "caption": "P2000 ultra-fine sanding sheets ideal for polishing preparation and high-precision surface finishing.",
+          "width": 1200,
+          "height": 1200,
+          "formats": {
+            "large": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/large_2000_a1c63eb0dd.webp",
+              "mime": "image/webp",
+              "name": "large_fine-water-sand-sheets-p2000-packagingwebp",
+              "path": null,
+              "size": 22.52,
+              "width": 1000,
+              "height": 1000,
+              "sizeInBytes": 22522
+            },
+            "small": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/small_2000_a1c63eb0dd.webp",
+              "mime": "image/webp",
+              "name": "small_fine-water-sand-sheets-p2000-packagingwebp",
+              "path": null,
+              "size": 8.98,
+              "width": 500,
+              "height": 500,
+              "sizeInBytes": 8978
+            },
+            "medium": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/medium_2000_a1c63eb0dd.webp",
+              "mime": "image/webp",
+              "name": "medium_fine-water-sand-sheets-p2000-packagingwebp",
+              "path": null,
+              "size": 15.56,
+              "width": 750,
+              "height": 750,
+              "sizeInBytes": 15560
+            },
+            "thumbnail": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/thumbnail_2000_a1c63eb0dd.webp",
+              "mime": "image/webp",
+              "name": "thumbnail_fine-water-sand-sheets-p2000-packagingwebp",
+              "path": null,
+              "size": 1.89,
+              "width": 156,
+              "height": 156,
+              "sizeInBytes": 1888
+            }
+          },
+          "ext": ".webp",
+          "mime": "image/webp",
+          "size": 30.23,
+          "url": "https://assets.glorisauto.com/uploads/2000_a1c63eb0dd.webp",
+          "previewUrl": null,
+          "createdAt": "2026-03-11T11:45:17.484Z",
+          "updatedAt": "2026-07-01T16:59:46.905Z",
+          "publishedAt": "2026-03-11T11:45:17.484Z",
+          "locale": null
+        },
+        {
+          "id": 39,
+          "documentId": "ifsa69660qe5ttjokaltvobz",
+          "name": "fine-water-sand-sheets-p1500-packaging.webp",
+          "alternativeText": "fine water sand sheets p1500 packaging for wet and dry automotive sanding",
+          "caption": "P1500 fine water sand sheets designed for smooth wet and dry sanding in automotive finishing.",
+          "width": 1200,
+          "height": 1200,
+          "formats": {
+            "large": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/large_1500_7910c610d3.webp",
+              "mime": "image/webp",
+              "name": "large_fine-water-sand-sheets-p1500-packaging.webp",
+              "path": null,
+              "size": 23.11,
+              "width": 1000,
+              "height": 1000,
+              "sizeInBytes": 23114
+            },
+            "small": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/small_1500_7910c610d3.webp",
+              "mime": "image/webp",
+              "name": "small_fine-water-sand-sheets-p1500-packaging.webp",
+              "path": null,
+              "size": 9.35,
+              "width": 500,
+              "height": 500,
+              "sizeInBytes": 9350
+            },
+            "medium": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/medium_1500_7910c610d3.webp",
+              "mime": "image/webp",
+              "name": "medium_fine-water-sand-sheets-p1500-packaging.webp",
+              "path": null,
+              "size": 16.06,
+              "width": 750,
+              "height": 750,
+              "sizeInBytes": 16058
+            },
+            "thumbnail": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/thumbnail_1500_7910c610d3.webp",
+              "mime": "image/webp",
+              "name": "thumbnail_fine-water-sand-sheets-p1500-packaging.webp",
+              "path": null,
+              "size": 1.93,
+              "width": 156,
+              "height": 156,
+              "sizeInBytes": 1928
+            }
+          },
+          "ext": ".webp",
+          "mime": "image/webp",
+          "size": 32.08,
+          "url": "https://assets.glorisauto.com/uploads/1500_7910c610d3.webp",
+          "previewUrl": null,
+          "createdAt": "2026-03-11T11:45:17.514Z",
+          "updatedAt": "2026-07-01T16:59:34.792Z",
+          "publishedAt": "2026-03-11T11:45:17.514Z",
+          "locale": null
+        },
+        {
+          "id": 438,
+          "documentId": "gjt2vb4oni4t6bf3pwdn9mc8",
+          "name": "gloris_p2000_fine_water_sand_sheets_a430_sanding_work.jpg",
+          "alternativeText": "Technician uses Gloris P2000 Fine Water Sand Sheets A430 for surface wet sanding, automotive refinish sanding operation",
+          "caption": "Gloris P2000 Fine Water Sand Sheets A430: Fine grit waterproof sand sheets for automotive refinish wet sanding.",
+          "width": 1000,
+          "height": 1000,
+          "formats": {
+            "small": {
+              "ext": ".jpg",
+              "url": "https://assets.glorisauto.com/uploads/small_1_f5f5ca344e.jpg",
+              "mime": "image/jpeg",
+              "name": "small_精磨水砂纸- 1.jpg",
+              "path": null,
+              "size": 31.47,
+              "width": 500,
+              "height": 500,
+              "sizeInBytes": 31471
+            },
+            "medium": {
+              "ext": ".jpg",
+              "url": "https://assets.glorisauto.com/uploads/medium_1_f5f5ca344e.jpg",
+              "mime": "image/jpeg",
+              "name": "medium_精磨水砂纸- 1.jpg",
+              "path": null,
+              "size": 60.33,
+              "width": 750,
+              "height": 750,
+              "sizeInBytes": 60328
+            },
+            "thumbnail": {
+              "ext": ".jpg",
+              "url": "https://assets.glorisauto.com/uploads/thumbnail_1_f5f5ca344e.jpg",
+              "mime": "image/jpeg",
+              "name": "thumbnail_精磨水砂纸- 1.jpg",
+              "path": null,
+              "size": 4.94,
+              "width": 156,
+              "height": 156,
+              "sizeInBytes": 4936
+            }
+          },
+          "ext": ".jpg",
+          "mime": "image/jpeg",
+          "size": 94.99,
+          "url": "https://assets.glorisauto.com/uploads/1_f5f5ca344e.jpg",
+          "previewUrl": null,
+          "createdAt": "2026-09-24T03:42:00.366Z",
+          "updatedAt": "2026-09-24T07:38:24.890Z",
+          "publishedAt": "2026-09-24T03:42:00.371Z",
+          "locale": null
+        }
+      ],
+      "category": {
+        "id": 619,
+        "documentId": "xpxi2v20lqdlw2iyfpkx1fuh",
+        "name": "Automotive Fine Sandpaper",
+        "createdAt": "2026-03-20T11:04:20.718Z",
+        "updatedAt": "2026-09-16T03:43:40.384Z",
+        "publishedAt": "2026-09-16T03:43:40.685Z",
+        "locale": "en",
+        "description": "Gloris offers P2000 fine wet dry sandpaper for  high-grit sanding, paint surface preparation and fine finishing in automotive refinishing.",
+        "sort": 4,
+        "slug": "fine-sanding"
+      }
+    },
+    {
+      "id": 1734,
+      "documentId": "zd1cymjk224e0ts89xzeduv5",
+      "createdAt": "2026-03-03T15:56:28.236Z",
+      "updatedAt": "2026-09-24T04:26:30.444Z",
+      "publishedAt": "2026-09-24T04:26:32.601Z",
+      "locale": "en",
+      "name": " Ceramic Automotive Window Film",
+      "slug": "ceramic-automotive-window-film",
+      "sort": null,
+      "description": "Gloris nano ceramic automotive window film blocks UV and infrared rays, signal friendly, multi VLT & color-changing options for car windshield, side and rear windows.",
+      "productFeatures": "**Technical  Details**\n\n| **TYPE**  | Features        | Applications        | Thickness | Size (m) | VLT | UVR  | IRR | TSER | VLR-In | VLR-Out | Warranty |\n|-------|----------------|---------------------|-----------|----------|-----|------|-----|------|--------|---------|----------|\n| M70   | UVR 100%       | Front Windshield    | 2 Mil     | 1.52 × 30 | 75% | 100% | 60% | 33%  | 9%     | 9%      | 5 Year   |\n| M15   | UVR 100%       | Side & Rear Windows | 2 Mil     | 1.52 × 30 | 15% | 100% | 55% | 49%  | 43%    | 9%      | —        |\n| M2    | Color-Changing | Front Windshield    | 2 Mil     | 1.52 × 30 | 60% | 99%  | 90% | 52%  | 10%    | 15%     | 8 Year   |\n| DH5090| Ultra-Clear    | Side & Rear Windows | 2 Mil     | 1.52 × 30 | 50% | 99%  | 90% | 56%  | 8%     | 9%      | 8 Year   |\n| DH3590| Ultra-Clear    | Side & Rear Windows | 2 Mil     | 1.52 × 30 | 35% | 99%  | 90% | 61%  | 8%     | 9%      | 8 Year   |\n| DH1590| Ultra-Clear    | Side & Rear Windows | 2 Mil     | 1.52 × 30 | 15% | 99%  | 90% | 66%  | 8%     | 9%      | 8 Year   |\n\n\n**Advanced Nano-Ceramic Technology**\n\nThis nano-ceramic automotive window film features precision-engineered ceramic nanoparticles, providing superior heat rejection while maintaining crystal-clear visibility.\n\n![Automotive window film with optical clarity and anti-glare performance](https://assets.glorisauto.com/uploads/ppt_en_10_1x_e9d48d1d27.webp)\n\n**Superior Heat Rejection**\n\nCompared with traditional dyed films, it effectively reduces interior temperature, enhances driving comfort, and performs reliably in all weather conditions.\n\n![Nano ceramic automotive window film with superior heat rejection performance](https://assets.glorisauto.com/uploads/ppt_en_08_1x_de1b278da5.webp)\n\n**Low Reflectivity & Clear Vision**\n\nThe high-transparency ceramic film ensures minimal glare and reflections, providing clear, natural visibility in daytime, nighttime, and adverse weather conditions.\n\n**UV & IR Protection**\n\nBlocks over 100% of harmful UV rays and a significant portion of infrared radiation, protecting passengers and interior materials from sun damage and fading.\n\n![100% UV blocking effect of ceramic car window film](https://assets.glorisauto.com/uploads/metallic_automotive_window_film_en_1_a903996517.webp)\n\n**No Signal Interference**\n\nThe advanced ceramic structure does not interfere with radio, cellular, Bluetooth, or in-vehicle Wi-Fi signals, ensuring seamless electronic connectivity inside the vehicle.\n\n**5-Year Warranty, Durable & Weather-Resistant**\n\n\nThe nano-ceramic layer offers excellent resistance to heat, moisture, and environmental wear, ensuring long-lasting protection and stable performance for your vehicle interior.",
+      "industryPainPoints": null,
+      "cover": {
+        "id": 117,
+        "documentId": "nju1tv8o0g5yfv7fpbubvv30",
+        "name": "metallic-automotive-window-film-packaging.webp",
+        "alternativeText": "metallic automotive window film packaging for car tinting heat rejection and privacy protection",
+        "caption": "Professional metallic automotive window film designed for heat rejection, glare reduction, and privacy enhancement in vehicle applications.",
+        "width": 800,
+        "height": 800,
+        "formats": {
+          "small": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/small_automotive_window_film_5_8eadb2a6d6-4ade7cf29d1b.webp",
+            "mime": "image/webp",
+            "name": "small_metallic-automotive-window-film-packaging.webp",
+            "path": null,
+            "size": 13.77,
+            "width": 500,
+            "height": 500,
+            "sizeInBytes": 13774
+          },
+          "medium": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/medium_automotive_window_film_5_8eadb2a6d6-c114aee19321.webp",
+            "mime": "image/webp",
+            "name": "medium_metallic-automotive-window-film-packaging.webp",
+            "path": null,
+            "size": 23.2,
+            "width": 750,
+            "height": 750,
+            "sizeInBytes": 23198
+          },
+          "thumbnail": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/thumbnail_automotive_window_film_5_8eadb2a6d6-03a13fab3ffb.webp",
+            "mime": "image/webp",
+            "name": "thumbnail_metallic-automotive-window-film-packaging.webp",
+            "path": null,
+            "size": 2.87,
+            "width": 156,
+            "height": 156,
+            "sizeInBytes": 2872
+          }
+        },
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 25.47,
+        "url": "https://assets.glorisauto.com/uploads/automotive_window_film_5_8eadb2a6d6-377b016177c1.webp",
+        "previewUrl": null,
+        "createdAt": "2026-04-14T17:31:16.654Z",
+        "updatedAt": "2026-10-26T02:42:26.114Z",
+        "publishedAt": "2026-04-14T17:31:16.654Z",
+        "locale": null
+      },
+      "images": [
+        {
+          "id": 160,
+          "documentId": "v2eugin9e5o6kntdi6gtbfws",
+          "name": "ceramic-automotive-window-film-packaging.webp",
+          "alternativeText": "ceramic automotive window film packaging for heat rejection and car tinting applications",
+          "caption": "Professional ceramic automotive window film designed for heat rejection, UV protection, and vehicle window tinting applications.",
+          "width": 800,
+          "height": 800,
+          "formats": {
+            "small": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/small_automotive_window_film_cover_1_dda1105d92-4ade7cf29d1b.webp",
+              "mime": "image/webp",
+              "name": "small_ceramic-automotive-window-film-packaging.webp",
+              "path": null,
+              "size": 13.77,
+              "width": 500,
+              "height": 500,
+              "sizeInBytes": 13774
+            },
+            "medium": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/medium_automotive_window_film_cover_1_dda1105d92-c114aee19321.webp",
+              "mime": "image/webp",
+              "name": "medium_ceramic-automotive-window-film-packaging.webp",
+              "path": null,
+              "size": 23.2,
+              "width": 750,
+              "height": 750,
+              "sizeInBytes": 23198
+            },
+            "thumbnail": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/thumbnail_automotive_window_film_cover_1_dda1105d92-03a13fab3ffb.webp",
+              "mime": "image/webp",
+              "name": "thumbnail_ceramic-automotive-window-film-packaging.webp",
+              "path": null,
+              "size": 2.87,
+              "width": 156,
+              "height": 156,
+              "sizeInBytes": 2872
+            }
+          },
+          "ext": ".webp",
+          "mime": "image/webp",
+          "size": 25.47,
+          "url": "https://assets.glorisauto.com/uploads/automotive_window_film_cover_1_dda1105d92-377b016177c1.webp",
+          "previewUrl": null,
+          "createdAt": "2026-04-15T16:55:15.371Z",
+          "updatedAt": "2026-10-26T02:42:26.230Z",
+          "publishedAt": "2026-04-15T16:55:15.371Z",
+          "locale": null
+        },
+        {
+          "id": 146,
+          "documentId": "pkq0tva9yqt5cuuwgc6zwmy5",
+          "name": "window-film-real-packaging.jpg.webp",
+          "alternativeText": "hybrid metal ceramic automotive window film roll real factory packaging for car tinting applications",
+          "caption": "Real factory packaging of hybrid metal ceramic automotive window film ensuring stable performance and consistent quality for professional installation.",
+          "width": 1000,
+          "height": 1000,
+          "formats": {
+            "small": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/small_photo_9_8043d997d2.webp",
+              "mime": "image/webp",
+              "name": "small_window-film-real-packaging.jpg.webp",
+              "path": null,
+              "size": 21.57,
+              "width": 500,
+              "height": 500,
+              "sizeInBytes": 21572
+            },
+            "medium": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/medium_photo_9_8043d997d2.webp",
+              "mime": "image/webp",
+              "name": "medium_window-film-real-packaging.jpg.webp",
+              "path": null,
+              "size": 32.5,
+              "width": 750,
+              "height": 750,
+              "sizeInBytes": 32498
+            },
+            "thumbnail": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/thumbnail_photo_9_8043d997d2.webp",
+              "mime": "image/webp",
+              "name": "thumbnail_window-film-real-packaging.jpg.webp",
+              "path": null,
+              "size": 3.04,
+              "width": 156,
+              "height": 156,
+              "sizeInBytes": 3042
+            }
+          },
+          "ext": ".webp",
+          "mime": "image/webp",
+          "size": 65.54,
+          "url": "https://assets.glorisauto.com/uploads/photo_9_8043d997d2.webp",
+          "previewUrl": null,
+          "createdAt": "2026-04-15T11:01:24.850Z",
+          "updatedAt": "2026-07-28T12:14:58.254Z",
+          "publishedAt": "2026-04-15T11:01:24.851Z",
+          "locale": null
+        },
+        {
+          "id": 126,
+          "documentId": "hqcrdaaf6hw52hgub5swimnw",
+          "name": "window-film-real-packaging2.webp",
+          "alternativeText": "ceramic automotive window film roll packaging real factory supply for car tinting use",
+          "caption": "Real factory packaging of ceramic automotive window film, ensuring stable quality for professional window tinting applications.",
+          "width": 1000,
+          "height": 1000,
+          "formats": {
+            "small": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/small_photo_20_027b96ba3b.webp",
+              "mime": "image/webp",
+              "name": "small_photo_20.webp",
+              "path": null,
+              "size": 23.06,
+              "width": 500,
+              "height": 500,
+              "sizeInBytes": 23058
+            },
+            "medium": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/medium_photo_20_027b96ba3b.webp",
+              "mime": "image/webp",
+              "name": "medium_photo_20.webp",
+              "path": null,
+              "size": 33.41,
+              "width": 750,
+              "height": 750,
+              "sizeInBytes": 33406
+            },
+            "thumbnail": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/thumbnail_photo_20_027b96ba3b.webp",
+              "mime": "image/webp",
+              "name": "thumbnail_photo_20.webp",
+              "path": null,
+              "size": 4.07,
+              "width": 156,
+              "height": 156,
+              "sizeInBytes": 4066
+            }
+          },
+          "ext": ".webp",
+          "mime": "image/webp",
+          "size": 57.93,
+          "url": "https://assets.glorisauto.com/uploads/photo_20_027b96ba3b.webp",
+          "previewUrl": null,
+          "createdAt": "2026-04-15T11:01:08.929Z",
+          "updatedAt": "2026-04-23T16:10:35.048Z",
+          "publishedAt": "2026-04-15T11:01:08.930Z",
+          "locale": null
+        },
+        {
+          "id": 132,
+          "documentId": "pym434i900o4eqzhnibvmqow",
+          "name": "ceramic-automotive-window-film-application.webp",
+          "alternativeText": "ceramic automotive window film installed on car windows for heat rejection UV protection and privacy",
+          "caption": "Installed ceramic window film provides excellent heat rejection, UV protection, and enhanced driving comfort with improved privacy.",
+          "width": 1000,
+          "height": 1000,
+          "formats": {
+            "small": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/small_photo_10_15d89358dd.webp",
+              "mime": "image/webp",
+              "name": "small_photo_10.webp",
+              "path": null,
+              "size": 40.3,
+              "width": 500,
+              "height": 500,
+              "sizeInBytes": 40300
+            },
+            "medium": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/medium_photo_10_15d89358dd.webp",
+              "mime": "image/webp",
+              "name": "medium_photo_10.webp",
+              "path": null,
+              "size": 65.88,
+              "width": 750,
+              "height": 750,
+              "sizeInBytes": 65876
+            },
+            "thumbnail": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/thumbnail_photo_10_15d89358dd.webp",
+              "mime": "image/webp",
+              "name": "thumbnail_photo_10.webp",
+              "path": null,
+              "size": 6.97,
+              "width": 156,
+              "height": 156,
+              "sizeInBytes": 6968
+            }
+          },
+          "ext": ".webp",
+          "mime": "image/webp",
+          "size": 107.14,
+          "url": "https://assets.glorisauto.com/uploads/photo_10_15d89358dd.webp",
+          "previewUrl": null,
+          "createdAt": "2026-04-15T11:01:10.037Z",
+          "updatedAt": "2026-04-15T16:43:10.486Z",
+          "publishedAt": "2026-04-15T11:01:10.038Z",
+          "locale": null
+        },
+        {
+          "id": 437,
+          "documentId": "mvb4vnl6jstyu19umh08yr7u",
+          "name": "gloris_hybrid_metal_ceramic_window_film_luxury_suv_showcase.jpg",
+          "alternativeText": "Luxury SUV installed with Gloris Hybrid Metal-Ceramic Automotive Window Film, finished vehicle showcase of automotive window tint",
+          "caption": "Gloris Hybrid Metal-Ceramic Automotive Window Film: High-performance automotive window tint for luxury vehicles.",
+          "width": 1000,
+          "height": 1000,
+          "formats": {
+            "small": {
+              "ext": ".jpg",
+              "url": "https://assets.glorisauto.com/uploads/small_1_5f91641b2d.jpg",
+              "mime": "image/jpeg",
+              "name": "small_窗膜- 1.jpg",
+              "path": null,
+              "size": 55.26,
+              "width": 500,
+              "height": 500,
+              "sizeInBytes": 55256
+            },
+            "medium": {
+              "ext": ".jpg",
+              "url": "https://assets.glorisauto.com/uploads/medium_1_5f91641b2d.jpg",
+              "mime": "image/jpeg",
+              "name": "medium_窗膜- 1.jpg",
+              "path": null,
+              "size": 102.98,
+              "width": 750,
+              "height": 750,
+              "sizeInBytes": 102983
+            },
+            "thumbnail": {
+              "ext": ".jpg",
+              "url": "https://assets.glorisauto.com/uploads/thumbnail_1_5f91641b2d.jpg",
+              "mime": "image/jpeg",
+              "name": "thumbnail_窗膜- 1.jpg",
+              "path": null,
+              "size": 7.64,
+              "width": 156,
+              "height": 156,
+              "sizeInBytes": 7635
+            }
+          },
+          "ext": ".jpg",
+          "mime": "image/jpeg",
+          "size": 157.03,
+          "url": "https://assets.glorisauto.com/uploads/1_5f91641b2d.jpg",
+          "previewUrl": null,
+          "createdAt": "2026-09-24T03:42:00.351Z",
+          "updatedAt": "2026-09-24T07:28:41.421Z",
+          "publishedAt": "2026-09-24T03:42:00.352Z",
+          "locale": null
+        },
+        {
+          "id": 417,
+          "documentId": "mzh6bbwy53zoy2pqc2stl011",
+          "name": "gloris_hybrid_metal_ceramic_window_film_effect_showcase.jpg",
+          "alternativeText": "Gloris Hybrid Metal-Ceramic Automotive Window Film applied on luxury SUV side windows, finished automotive window tint showcase",
+          "caption": "Gloris Hybrid Metal-Ceramic Automotive Window Film: High-performance automotive window tint for enhanced privacy and heat rejection.",
+          "width": 1000,
+          "height": 1000,
+          "formats": {
+            "small": {
+              "ext": ".jpg",
+              "url": "https://assets.glorisauto.com/uploads/small_2_1643ae6e35.jpg",
+              "mime": "image/jpeg",
+              "name": "small_窗膜- 2.jpg",
+              "path": null,
+              "size": 38.07,
+              "width": 500,
+              "height": 500,
+              "sizeInBytes": 38071
+            },
+            "medium": {
+              "ext": ".jpg",
+              "url": "https://assets.glorisauto.com/uploads/medium_2_1643ae6e35.jpg",
+              "mime": "image/jpeg",
+              "name": "medium_窗膜- 2.jpg",
+              "path": null,
+              "size": 67.55,
+              "width": 750,
+              "height": 750,
+              "sizeInBytes": 67545
+            },
+            "thumbnail": {
+              "ext": ".jpg",
+              "url": "https://assets.glorisauto.com/uploads/thumbnail_2_1643ae6e35.jpg",
+              "mime": "image/jpeg",
+              "name": "thumbnail_窗膜- 2.jpg",
+              "path": null,
+              "size": 6.49,
+              "width": 156,
+              "height": 156,
+              "sizeInBytes": 6492
+            }
+          },
+          "ext": ".jpg",
+          "mime": "image/jpeg",
+          "size": 99.86,
+          "url": "https://assets.glorisauto.com/uploads/2_1643ae6e35.jpg",
+          "previewUrl": null,
+          "createdAt": "2026-09-24T03:41:44.489Z",
+          "updatedAt": "2026-09-24T07:30:09.064Z",
+          "publishedAt": "2026-09-24T03:41:44.490Z",
+          "locale": null
+        },
+        {
+          "id": 424,
+          "documentId": "bj55bodqfxvnvjzp8achotco",
+          "name": "gloris_ultra_hd_metallic_windshield_window_film_installation_work.jpg",
+          "alternativeText": "Technician installs Gloris Ultra HD Metallic Windshield Window Film on car windshield, automotive front window film construction",
+          "caption": "Gloris Ultra HD Metallic Windshield Window Film: Ultra HD metallic automotive windshield film installation for front windscreen.",
+          "width": 1000,
+          "height": 1000,
+          "formats": {
+            "small": {
+              "ext": ".jpg",
+              "url": "https://assets.glorisauto.com/uploads/small_3_4cb01bc0b6.jpg",
+              "mime": "image/jpeg",
+              "name": "small_窗膜- 3.jpg",
+              "path": null,
+              "size": 42.08,
+              "width": 500,
+              "height": 500,
+              "sizeInBytes": 42075
+            },
+            "medium": {
+              "ext": ".jpg",
+              "url": "https://assets.glorisauto.com/uploads/medium_3_4cb01bc0b6.jpg",
+              "mime": "image/jpeg",
+              "name": "medium_窗膜- 3.jpg",
+              "path": null,
+              "size": 76.79,
+              "width": 750,
+              "height": 750,
+              "sizeInBytes": 76786
+            },
+            "thumbnail": {
+              "ext": ".jpg",
+              "url": "https://assets.glorisauto.com/uploads/thumbnail_3_4cb01bc0b6.jpg",
+              "mime": "image/jpeg",
+              "name": "thumbnail_窗膜- 3.jpg",
+              "path": null,
+              "size": 6.77,
+              "width": 156,
+              "height": 156,
+              "sizeInBytes": 6768
+            }
+          },
+          "ext": ".jpg",
+          "mime": "image/jpeg",
+          "size": 116.34,
+          "url": "https://assets.glorisauto.com/uploads/3_4cb01bc0b6.jpg",
+          "previewUrl": null,
+          "createdAt": "2026-09-24T03:41:50.692Z",
+          "updatedAt": "2026-09-24T07:32:03.670Z",
+          "publishedAt": "2026-09-24T03:41:50.693Z",
+          "locale": null
+        },
+        {
+          "id": 422,
+          "documentId": "kx6w1pczn0h7fnt2p2m36kqe",
+          "name": "gloris_shatterproof_auto_window_film_installation_work.jpg",
+          "alternativeText": "Technician installs Gloris Shatterproof Auto Window Film on car glass, construction process of automotive safety window film",
+          "caption": "Gloris Shatterproof Auto Window Film: Safety shatter-resistant auto window film installation for car glass protection.",
+          "width": 1000,
+          "height": 1000,
+          "formats": {
+            "small": {
+              "ext": ".jpg",
+              "url": "https://assets.glorisauto.com/uploads/small_4_545b4104f2.jpg",
+              "mime": "image/jpeg",
+              "name": "small_窗膜- 4.jpg",
+              "path": null,
+              "size": 40.58,
+              "width": 500,
+              "height": 500,
+              "sizeInBytes": 40581
+            },
+            "medium": {
+              "ext": ".jpg",
+              "url": "https://assets.glorisauto.com/uploads/medium_4_545b4104f2.jpg",
+              "mime": "image/jpeg",
+              "name": "medium_窗膜- 4.jpg",
+              "path": null,
+              "size": 71.65,
+              "width": 750,
+              "height": 750,
+              "sizeInBytes": 71651
+            },
+            "thumbnail": {
+              "ext": ".jpg",
+              "url": "https://assets.glorisauto.com/uploads/thumbnail_4_545b4104f2.jpg",
+              "mime": "image/jpeg",
+              "name": "thumbnail_窗膜- 4.jpg",
+              "path": null,
+              "size": 6.83,
+              "width": 156,
+              "height": 156,
+              "sizeInBytes": 6830
+            }
+          },
+          "ext": ".jpg",
+          "mime": "image/jpeg",
+          "size": 105.65,
+          "url": "https://assets.glorisauto.com/uploads/4_545b4104f2.jpg",
+          "previewUrl": null,
+          "createdAt": "2026-09-24T03:41:49.285Z",
+          "updatedAt": "2026-09-24T07:31:08.550Z",
+          "publishedAt": "2026-09-24T03:41:49.288Z",
+          "locale": null
+        },
+        {
+          "id": 425,
+          "documentId": "u6hs9duxrbdmsqqrvnj8umsw",
+          "name": "gloris_ultra_hd_metallic_rear_window_film_installation_work.jpg",
+          "alternativeText": "Technician installs Gloris Ultra HD Metallic Window Film on car rear windshield, automotive rear window film construction",
+          "caption": "Gloris Ultra HD Metallic Window Film: Installation on car rear windshield for heat rejection and clear vision.",
+          "width": 1000,
+          "height": 1000,
+          "formats": {
+            "small": {
+              "ext": ".jpg",
+              "url": "https://assets.glorisauto.com/uploads/small_5_5efef7d5dd.jpg",
+              "mime": "image/jpeg",
+              "name": "small_窗膜- 5.jpg",
+              "path": null,
+              "size": 43.84,
+              "width": 500,
+              "height": 500,
+              "sizeInBytes": 43841
+            },
+            "medium": {
+              "ext": ".jpg",
+              "url": "https://assets.glorisauto.com/uploads/medium_5_5efef7d5dd.jpg",
+              "mime": "image/jpeg",
+              "name": "medium_窗膜- 5.jpg",
+              "path": null,
+              "size": 79.56,
+              "width": 750,
+              "height": 750,
+              "sizeInBytes": 79562
+            },
+            "thumbnail": {
+              "ext": ".jpg",
+              "url": "https://assets.glorisauto.com/uploads/thumbnail_5_5efef7d5dd.jpg",
+              "mime": "image/jpeg",
+              "name": "thumbnail_窗膜- 5.jpg",
+              "path": null,
+              "size": 6.44,
+              "width": 156,
+              "height": 156,
+              "sizeInBytes": 6438
+            }
+          },
+          "ext": ".jpg",
+          "mime": "image/jpeg",
+          "size": 117.15,
+          "url": "https://assets.glorisauto.com/uploads/5_5efef7d5dd.jpg",
+          "previewUrl": null,
+          "createdAt": "2026-09-24T03:41:54.145Z",
+          "updatedAt": "2026-09-24T07:33:06.126Z",
+          "publishedAt": "2026-09-24T03:41:54.146Z",
+          "locale": null
+        }
+      ],
+      "category": {
+        "id": 630,
+        "documentId": "cricyr4sw353nzldylfd8wm8",
+        "name": "Automotive Window Film",
+        "createdAt": "2026-03-02T15:25:18.452Z",
+        "updatedAt": "2026-09-16T06:36:36.906Z",
+        "publishedAt": "2026-09-16T06:36:37.238Z",
+        "locale": "en",
+        "description": "Gloris automotive window film includes magnetron-sputtered metal, metal-ceramic hybrid and nano-ceramic films for windshields, rear and side windows, meeting different heat insulation and light transmission needs.",
+        "sort": 4,
+        "slug": "automotive-window-film"
+      }
+    },
+    {
+      "id": 1736,
+      "documentId": "gtkm8fvbpbhezim2b3qswefz",
+      "createdAt": "2026-04-13T15:21:35.008Z",
+      "updatedAt": "2026-09-24T04:26:31.663Z",
+      "publishedAt": "2026-09-24T04:26:33.765Z",
+      "locale": "en",
+      "name": "17 Holes Film Master Sanding Disc",
+      "slug": "17holes-film-master-sanding-disc",
+      "sort": 1,
+      "description": "17-hole film sanding disc ，P80-P2000 sandpaper with ceramic hybrid abrasive, PET film backing and anti-clogging coating for body filler, primer and automotive refinishing.",
+      "productFeatures": "### Multi-Layer Construction\n\n![17_holes_film_master_sanding_disc_en_1.webp](https://assets.glorisauto.com/uploads/17_holes_film_master_sanding_disc_en_1_87ef985655.webp)\n\n\n**· Ceramic Hybrid Abrasive** — Fast, consistent cutting \n**· Double-Layer Resin Bond**— Stable grain retention \n**·  Polyester Film Backing** — Flexible and tear-resistant \n**·  Hook & Loop Backing** — Quick attachment and removal\n\n\n### Ceramic & Zirconia Blend Abrasives\nDelivers stronger cutting performance with up to 2× faster stock removal than conventional abrasives, while providing extended service life.\n![17_holes_film_master_sanding_disc_en_2.webp](https://assets.glorisauto.com/uploads/17_holes_film_master_sanding_disc_en_2_0543996345.webp)\n\n### Polyester Film Backing\nConstructed with a high-strength polyester film backing that offers superior flatness and durability compared with traditional paper backing. Excellent tear resistance makes it suitable for both dry and wet sanding applications.\n\n### Anti-Loading Coating\nHelps minimize dust accumulation and extends effective sanding life, especially for body filler and primer surfacer sanding applications.\n![17_holes_film_master_sanding_disc_en_3.webp](https://assets.glorisauto.com/uploads/17_holes_film_master_sanding_disc_en_3_e2e7f022aa.webp)\n\n### Electrostatic Grain Distribution\nManufactured using electrostatic coating technology to ensure a more uniform and sharper abrasive grain orientation, improving cutting consistency and surface finish quality.\n![17_holes_film_master_sanding_disc_en_4.webp](https://assets.glorisauto.com/uploads/17_holes_film_master_sanding_disc_en_4_02878a79ff.webp)\n\n### Hook & Loop Design\nProvides secure attachment for stable operation while allowing quick installation and replacement, making it ideal for continuous sanding processes.\n\n\n### Wide Range of Applications\nSuitable not only for automotive refinishing but also for metalworking, woodworking, stone processing, and electronics (3C) surface finishing applications.\n![17_holes_film_master_sanding_disc_en_5.webp](https://assets.glorisauto.com/uploads/17_holes_film_master_sanding_disc_en_5_ee66a4bcb3.webp)\n\n\n\n### Distributor Support from Gloris\nGloris provides overseas distributors with product samples, technical documentation, product images, application videos, catalogs, packaging consultation, and stable wholesale supply support. For qualified partners, further market cooperation opportunities can be discussed based on order volume and regional market requirements.\n\n[Become a Distributor](https://www.glorisauto.com/en/about/dealer/) ",
+      "industryPainPoints": "\n| Challenge | Impact |\n| :--- | :--- |\n| **Low Cutting Efficiency** | Longer sanding time and increased labor costs |\n| **Frequent Disc Replacement** | Tearing, wrinkling, and reduced productivity |\n| **Body Filler Dust Loading** | Reduced cutting performance and lower continuous sanding efficiency |\n| **Dust Accumulation on Surface** | Standard hole patterns can leave dust build-up, affecting surface finish |\n\n![Common sanding challenges including low cutting efficiency, frequent disc replacement, body filler dust loading and dust accumulation](https://assets.glorisauto.com/uploads/17_holes_film_master_sanding_disc_en_6_9bafb7c580.webp)\n\n",
+      "cover": {
+        "id": 149,
+        "documentId": "gtbke2az0z0v5rbuhwxzm48f",
+        "name": "Front view of 17-hole film  sandpaper disc.webp",
+        "alternativeText": "17 holes film backing sanding disc with uniform hole pattern for dust extraction",
+        "caption": "Precision 17-hole design ensures efficient dust extraction and consistent sanding performance.",
+        "width": 1000,
+        "height": 1000,
+        "formats": {
+          "small": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/small_photo_31_a32750b19a.webp",
+            "mime": "image/webp",
+            "name": "small_Front view of 17-hole film  sandpaper disc.webp",
+            "path": null,
+            "size": 10.56,
+            "width": 500,
+            "height": 500,
+            "sizeInBytes": 10556
+          },
+          "medium": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/medium_photo_31_a32750b19a.webp",
+            "mime": "image/webp",
+            "name": "medium_Front view of 17-hole film  sandpaper disc.webp",
+            "path": null,
+            "size": 18.86,
+            "width": 750,
+            "height": 750,
+            "sizeInBytes": 18858
+          },
+          "thumbnail": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/thumbnail_photo_31_a32750b19a.webp",
+            "mime": "image/webp",
+            "name": "thumbnail_Front view of 17-hole film  sandpaper disc.webp",
+            "path": null,
+            "size": 3.28,
+            "width": 156,
+            "height": 156,
+            "sizeInBytes": 3284
+          }
+        },
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 37.31,
+        "url": "https://assets.glorisauto.com/uploads/photo_31_a32750b19a.webp",
+        "previewUrl": null,
+        "createdAt": "2026-04-15T14:29:02.008Z",
+        "updatedAt": "2026-04-22T14:08:52.629Z",
+        "publishedAt": "2026-04-15T14:29:02.008Z",
+        "locale": null
+      },
+      "images": [
+        {
+          "id": 107,
+          "documentId": "es4lhtlchdhlnebmq5s8omcn",
+          "name": "film-sanding-disc-demo.mp4",
+          "alternativeText": " Film Sanding Disc for Automotive Refinishing | Dust-Free Sanding Demo",
+          "caption": "This video demonstrates the  film sanding disc used in automotive refinishing and industrial surface preparation.  Featuring a durable film backing and optimized hole pattern, it ensures efficient dust extraction and consistent sanding performance.  Ideal for body shops, paint sanding, and fine surface finishing applications.",
+          "width": null,
+          "height": null,
+          "formats": null,
+          "ext": ".mp4",
+          "mime": "video/mp4",
+          "size": 4771.12,
+          "url": "https://assets.glorisauto.com/uploads/20260209154258_d50f82b2c0.mp4",
+          "previewUrl": null,
+          "createdAt": "2026-04-10T14:24:02.995Z",
+          "updatedAt": "2026-04-15T14:48:47.910Z",
+          "publishedAt": "2026-04-10T14:24:02.995Z",
+          "locale": null
+        },
+        {
+          "id": 123,
+          "documentId": "ifef7uq8pi5takendn42yi94",
+          "name": "17 holes film sanding disc packaging image.webp",
+          "alternativeText": "17 holes film sanding disc packaging for wholesale automotive refinishing supplies",
+          "caption": "Bulk packaging of 17 holes film sanding discs for automotive refinishing and industrial supply.",
+          "width": 1000,
+          "height": 1000,
+          "formats": {
+            "small": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/small_photo_3_61df0d0266.webp",
+              "mime": "image/webp",
+              "name": "small_17 holes film sanding disc packaging image.webp",
+              "path": null,
+              "size": 16.14,
+              "width": 500,
+              "height": 500,
+              "sizeInBytes": 16144
+            },
+            "medium": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/medium_photo_3_61df0d0266.webp",
+              "mime": "image/webp",
+              "name": "medium_17 holes film sanding disc packaging image.webp",
+              "path": null,
+              "size": 26,
+              "width": 750,
+              "height": 750,
+              "sizeInBytes": 25998
+            },
+            "thumbnail": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/thumbnail_photo_3_61df0d0266.webp",
+              "mime": "image/webp",
+              "name": "thumbnail_17 holes film sanding disc packaging image.webp",
+              "path": null,
+              "size": 3.95,
+              "width": 156,
+              "height": 156,
+              "sizeInBytes": 3954
+            }
+          },
+          "ext": ".webp",
+          "mime": "image/webp",
+          "size": 38.62,
+          "url": "https://assets.glorisauto.com/uploads/photo_3_61df0d0266.webp",
+          "previewUrl": null,
+          "createdAt": "2026-04-15T11:01:03.130Z",
+          "updatedAt": "2026-05-09T10:01:15.087Z",
+          "publishedAt": "2026-04-15T11:01:03.130Z",
+          "locale": null
+        },
+        {
+          "id": 149,
+          "documentId": "gtbke2az0z0v5rbuhwxzm48f",
+          "name": "Front view of 17-hole film  sandpaper disc.webp",
+          "alternativeText": "17 holes film backing sanding disc with uniform hole pattern for dust extraction",
+          "caption": "Precision 17-hole design ensures efficient dust extraction and consistent sanding performance.",
+          "width": 1000,
+          "height": 1000,
+          "formats": {
+            "small": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/small_photo_31_a32750b19a.webp",
+              "mime": "image/webp",
+              "name": "small_Front view of 17-hole film  sandpaper disc.webp",
+              "path": null,
+              "size": 10.56,
+              "width": 500,
+              "height": 500,
+              "sizeInBytes": 10556
+            },
+            "medium": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/medium_photo_31_a32750b19a.webp",
+              "mime": "image/webp",
+              "name": "medium_Front view of 17-hole film  sandpaper disc.webp",
+              "path": null,
+              "size": 18.86,
+              "width": 750,
+              "height": 750,
+              "sizeInBytes": 18858
+            },
+            "thumbnail": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/thumbnail_photo_31_a32750b19a.webp",
+              "mime": "image/webp",
+              "name": "thumbnail_Front view of 17-hole film  sandpaper disc.webp",
+              "path": null,
+              "size": 3.28,
+              "width": 156,
+              "height": 156,
+              "sizeInBytes": 3284
+            }
+          },
+          "ext": ".webp",
+          "mime": "image/webp",
+          "size": 37.31,
+          "url": "https://assets.glorisauto.com/uploads/photo_31_a32750b19a.webp",
+          "previewUrl": null,
+          "createdAt": "2026-04-15T14:29:02.008Z",
+          "updatedAt": "2026-04-22T14:08:52.629Z",
+          "publishedAt": "2026-04-15T14:29:02.008Z",
+          "locale": null
+        },
+        {
+          "id": 113,
+          "documentId": "x3l9jmrjz1hb7hkgizcg92v6",
+          "name": "17 Back view of the perforated film abrasive paper disc.webp",
+          "alternativeText": "film backing sanding disc with durable surface for fine automotive sanding",
+          "caption": "Durable film backing provides flexibility and longer lifespan for automotive surface sanding.",
+          "width": 1200,
+          "height": 1200,
+          "formats": {
+            "large": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/large_17_holes_film_master_sanding_disc_a3bc950997.webp",
+              "mime": "image/webp",
+              "name": "large_17 Back view of the perforated film abrasive paper disc.webp",
+              "path": null,
+              "size": 51.15,
+              "width": 1000,
+              "height": 1000,
+              "sizeInBytes": 51150
+            },
+            "small": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/small_17_holes_film_master_sanding_disc_a3bc950997.webp",
+              "mime": "image/webp",
+              "name": "small_17 Back view of the perforated film abrasive paper disc.webp",
+              "path": null,
+              "size": 15.52,
+              "width": 500,
+              "height": 500,
+              "sizeInBytes": 15518
+            },
+            "medium": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/medium_17_holes_film_master_sanding_disc_a3bc950997.webp",
+              "mime": "image/webp",
+              "name": "medium_17 Back view of the perforated film abrasive paper disc.webp",
+              "path": null,
+              "size": 30.92,
+              "width": 750,
+              "height": 750,
+              "sizeInBytes": 30916
+            },
+            "thumbnail": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/thumbnail_17_holes_film_master_sanding_disc_a3bc950997.webp",
+              "mime": "image/webp",
+              "name": "thumbnail_17 Back view of the perforated film abrasive paper disc.webp",
+              "path": null,
+              "size": 3.96,
+              "width": 156,
+              "height": 156,
+              "sizeInBytes": 3956
+            }
+          },
+          "ext": ".webp",
+          "mime": "image/webp",
+          "size": 82.87,
+          "url": "https://assets.glorisauto.com/uploads/17_holes_film_master_sanding_disc_a3bc950997.webp",
+          "previewUrl": null,
+          "createdAt": "2026-04-13T17:47:08.618Z",
+          "updatedAt": "2026-04-21T10:15:18.223Z",
+          "publishedAt": "2026-04-13T17:47:08.619Z",
+          "locale": null
+        },
+        {
+          "id": 92,
+          "documentId": "txavy6hkwi7ig8xvzbn6r6ee",
+          "name": "automotive-sanding-application.webp",
+          "alternativeText": "automotive sanding disc in use for car paint surface refinishing",
+          "caption": "Ideal for automotive paint sanding and surface preparation in body shop applications.",
+          "width": 1200,
+          "height": 1200,
+          "formats": {
+            "large": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/large_film_master_sanding_disc_3_dbec4927c9.webp",
+              "mime": "image/webp",
+              "name": "large_film_master_sanding_disc_3.webp",
+              "path": null,
+              "size": 40.51,
+              "width": 1000,
+              "height": 1000,
+              "sizeInBytes": 40514
+            },
+            "small": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/small_film_master_sanding_disc_3_dbec4927c9.webp",
+              "mime": "image/webp",
+              "name": "small_film_master_sanding_disc_3.webp",
+              "path": null,
+              "size": 17.72,
+              "width": 500,
+              "height": 500,
+              "sizeInBytes": 17720
+            },
+            "medium": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/medium_film_master_sanding_disc_3_dbec4927c9.webp",
+              "mime": "image/webp",
+              "name": "medium_film_master_sanding_disc_3.webp",
+              "path": null,
+              "size": 29.86,
+              "width": 750,
+              "height": 750,
+              "sizeInBytes": 29856
+            },
+            "thumbnail": {
+              "ext": ".webp",
+              "url": "https://assets.glorisauto.com/uploads/thumbnail_film_master_sanding_disc_3_dbec4927c9.webp",
+              "mime": "image/webp",
+              "name": "thumbnail_film_master_sanding_disc_3.webp",
+              "path": null,
+              "size": 4.3,
+              "width": 156,
+              "height": 156,
+              "sizeInBytes": 4298
+            }
+          },
+          "ext": ".webp",
+          "mime": "image/webp",
+          "size": 65.56,
+          "url": "https://assets.glorisauto.com/uploads/film_master_sanding_disc_3_dbec4927c9.webp",
+          "previewUrl": null,
+          "createdAt": "2026-04-07T11:01:21.615Z",
+          "updatedAt": "2026-04-15T14:41:55.349Z",
+          "publishedAt": "2026-04-07T11:01:21.615Z",
+          "locale": null
+        }
+      ],
+      "category": {
+        "id": 614,
+        "documentId": "un8qm7lqbp42rb1fpxvw7q26",
+        "name": "PET Film Sanding Discs ",
+        "createdAt": "2026-02-28T17:31:10.455Z",
+        "updatedAt": "2026-09-16T03:25:24.835Z",
+        "publishedAt": "2026-09-16T03:25:25.140Z",
+        "locale": "en",
+        "description": "Gloris PET film sanding discs feature ceramic hybrid abrasive and polyester film backing, multiple sizes for auto body filler, primer and full vehicle refinishing",
+        "sort": 1,
+        "slug": "film-sanding-disc"
+      }
+    }
+  ],
+  "articles": [
+    {
+      "id": 775,
+      "documentId": "l5gaclqs0ywgqlgoqn3masf7",
+      "createdAt": "2026-04-30T14:35:47.759Z",
+      "updatedAt": "2026-10-26T02:23:34.564Z",
+      "publishedAt": "2026-04-30T16:20:38.375Z",
+      "locale": "en",
+      "title": "Aluminum Oxide vs. Ceramic Blend Abrasives: Choosing the Right Sandpaper for Each Stage",
+      "description": "This article compares aluminum oxide and ceramic blend abrasives, explaining how each performs in different stages of automotive sanding. It helps B2B buyers and professionals choose the right sandpaper to balance efficiency, cost, and surface quality in real production applications.",
+      "slug": "aluminum-oxide-vs-ceramic-blend-abrasives",
+      "sort": 250,
+      "coverAlt": null,
+      "cover": {
+        "id": 243,
+        "documentId": "ct3xflgv37yafb3s5wtc4a2v",
+        "name": "Aluminum Oxide vs Ceramic Blend Abrasives image.webp",
+        "alternativeText": "Aluminum oxide vs ceramic abrasive sandpaper comparison for automotive sanding applications",
+        "caption": "Comparing aluminum oxide and ceramic abrasives to choose the right sandpaper for each stage of automotive surface repair",
+        "width": 800,
+        "height": 450,
+        "formats": {
+          "small": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/small_ddbb5f7cecaffa8ac59c12383be6882e_1_517f9a0a88.webp",
+            "mime": "image/webp",
+            "name": "small_Aluminum Oxide vs Ceramic Blend Abrasives image.webp",
+            "path": null,
+            "size": 12.05,
+            "width": 500,
+            "height": 281,
+            "sizeInBytes": 12054
+          },
+          "medium": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/medium_ddbb5f7cecaffa8ac59c12383be6882e_1_517f9a0a88.webp",
+            "mime": "image/webp",
+            "name": "medium_Aluminum Oxide vs Ceramic Blend Abrasives image.webp",
+            "path": null,
+            "size": 19.82,
+            "width": 750,
+            "height": 422,
+            "sizeInBytes": 19820
+          },
+          "thumbnail": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/thumbnail_ddbb5f7cecaffa8ac59c12383be6882e_1_517f9a0a88.webp",
+            "mime": "image/webp",
+            "name": "thumbnail_Aluminum Oxide vs Ceramic Blend Abrasives image.webp",
+            "path": null,
+            "size": 4.51,
+            "width": 245,
+            "height": 138,
+            "sizeInBytes": 4512
+          }
+        },
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 25.62,
+        "url": "https://assets.glorisauto.com/uploads/ddbb5f7cecaffa8ac59c12383be6882e_1_517f9a0a88.webp",
+        "previewUrl": null,
+        "createdAt": "2026-04-30T15:04:14.782Z",
+        "updatedAt": "2026-05-29T15:33:01.766Z",
+        "publishedAt": "2026-04-30T15:04:14.783Z",
+        "locale": null
+      },
+      "insight_category": {
+        "id": 70,
+        "documentId": "refue6cgx7wam0d0nz3eeyqi",
+        "createdAt": "2026-02-09T23:47:57.419Z",
+        "updatedAt": "2026-04-17T14:47:51.759Z",
+        "publishedAt": "2026-04-17T14:47:51.792Z",
+        "locale": "en",
+        "name": "Application Cases",
+        "description": "Application Cases in Automotive Surface Repair & Film Solutions",
+        "sort": 1,
+        "slug": "application-cases"
+      }
+    },
+    {
+      "id": 776,
+      "documentId": "g5pk1gpcyrdv9fv9k28zshde",
+      "createdAt": "2026-04-06T10:46:03.339Z",
+      "updatedAt": "2026-08-18T10:55:00.498Z",
+      "publishedAt": "2026-04-06T11:02:23.194Z",
+      "locale": "en",
+      "title": "From Heat Rejection to Style and Privacy: Why Automotive Window Film Is Entering an Upgrade Cycle",
+      "description": "Consumers are evaluating window film through a broader lens, including style, privacy, signal performance, and long-term service assurance.",
+      "slug": "auto-window-film-demand-is-upgrading",
+      "sort": 300,
+      "coverAlt": null,
+      "cover": {
+        "id": 86,
+        "documentId": "urs3jfqvslmwjhihokwovq2t",
+        "name": "blog_0406_5.webp",
+        "alternativeText": null,
+        "caption": null,
+        "width": 800,
+        "height": 440,
+        "formats": {
+          "small": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/small_blog_0406_5_630a46a55d.webp",
+            "mime": "image/webp",
+            "name": "small_blog_0406_5.webp",
+            "path": null,
+            "size": 11.85,
+            "width": 500,
+            "height": 275,
+            "sizeInBytes": 11852
+          },
+          "medium": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/medium_blog_0406_5_630a46a55d.webp",
+            "mime": "image/webp",
+            "name": "medium_blog_0406_5.webp",
+            "path": null,
+            "size": 19.05,
+            "width": 750,
+            "height": 412,
+            "sizeInBytes": 19054
+          },
+          "thumbnail": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/thumbnail_blog_0406_5_630a46a55d.webp",
+            "mime": "image/webp",
+            "name": "thumbnail_blog_0406_5.webp",
+            "path": null,
+            "size": 5.1,
+            "width": 245,
+            "height": 135,
+            "sizeInBytes": 5098
+          }
+        },
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 24.35,
+        "url": "https://assets.glorisauto.com/uploads/blog_0406_5_630a46a55d.webp",
+        "previewUrl": null,
+        "createdAt": "2026-04-06T10:39:27.159Z",
+        "updatedAt": "2026-04-16T10:16:44.600Z",
+        "publishedAt": "2026-04-06T10:39:27.159Z",
+        "locale": null
+      },
+      "insight_category": {
+        "id": 21,
+        "documentId": "z61gqpdm00p8vxkl14shekq3",
+        "createdAt": "2026-02-09T23:48:13.565Z",
+        "updatedAt": "2026-04-05T11:16:19.489Z",
+        "publishedAt": "2026-04-05T11:16:19.499Z",
+        "locale": "en",
+        "name": "Market Trends",
+        "description": null,
+        "sort": 2,
+        "slug": "market-trends"
+      }
+    },
+    {
+      "id": 786,
+      "documentId": "etefhowyrqa5f4fpyzrdto8o",
+      "createdAt": "2026-06-05T14:27:46.289Z",
+      "updatedAt": "2026-10-26T02:23:34.870Z",
+      "publishedAt": "2026-06-05T16:09:26.650Z",
+      "locale": "en",
+      "title": " How to Choose  Parrot 2K Alloy Putty and Imported Body Filler for Automotive Repair Applications",
+      "description": "This article compares,鹦鹉®(In English “Parrot”)  2K Alloy Putty with imported body filler from an automotive repair application perspective, covering product positioning, application performance, internal test data, and key selection factors for distributors, refinishing centers, and body shops.",
+      "slug": "how-to-choose-parrot-2k-alloy-putty-and-Imported-body-filler-for-automotive-repair",
+      "sort": 230,
+      "coverAlt": null,
+      "cover": {
+        "id": 264,
+        "documentId": "j0klml9l5r0k185bvp5u7mls",
+        "name": " parrot-2k-alloy-putty-vs-imported-body-filler-cover.webp",
+        "alternativeText": "Parrot 2K alloy putty and imported body filler comparison for automotive repair applications",
+        "caption": "A practical comparison of Parrot 2K Alloy Putty and imported body filler for automotive surface repair, sanding efficiency and refinishing preparation.",
+        "width": 400,
+        "height": 220,
+        "formats": {
+          "thumbnail": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/thumbnail_20260605_800_f828c4e269.webp",
+            "mime": "image/webp",
+            "name": "thumbnail_20260605博客-800尺寸.webp",
+            "path": null,
+            "size": 9.07,
+            "width": 245,
+            "height": 135,
+            "sizeInBytes": 9068
+          }
+        },
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 18.29,
+        "url": "https://assets.glorisauto.com/uploads/20260605_800_f828c4e269.webp",
+        "previewUrl": null,
+        "createdAt": "2026-06-05T15:31:24.562Z",
+        "updatedAt": "2026-06-05T15:33:44.800Z",
+        "publishedAt": "2026-06-05T15:31:24.562Z",
+        "locale": null
+      },
+      "insight_category": {
+        "id": 70,
+        "documentId": "refue6cgx7wam0d0nz3eeyqi",
+        "createdAt": "2026-02-09T23:47:57.419Z",
+        "updatedAt": "2026-04-17T14:47:51.759Z",
+        "publishedAt": "2026-04-17T14:47:51.792Z",
+        "locale": "en",
+        "name": "Application Cases",
+        "description": "Application Cases in Automotive Surface Repair & Film Solutions",
+        "sort": 1,
+        "slug": "application-cases"
+      }
+    }
+  ],
+  "heroMedia": {
+    "id": 36,
+    "documentId": "vam3xgdb4r3xuojfv58f78cq",
+    "name": "contact_bg.webp",
+    "alternativeText": null,
+    "caption": null,
+    "width": 2720,
+    "height": 1120,
+    "formats": {
+      "large": {
+        "ext": ".webp",
+        "url": "https://assets.glorisauto.com/uploads/large_contact_bg_dbaa20ba6a.webp",
+        "mime": "image/webp",
+        "name": "large_contact_bg.webp",
+        "path": null,
+        "size": 31.51,
+        "width": 1000,
+        "height": 412,
+        "sizeInBytes": 31514
+      },
+      "small": {
+        "ext": ".webp",
+        "url": "https://assets.glorisauto.com/uploads/small_contact_bg_dbaa20ba6a.webp",
+        "mime": "image/webp",
+        "name": "small_contact_bg.webp",
+        "path": null,
+        "size": 13.02,
+        "width": 500,
+        "height": 206,
+        "sizeInBytes": 13022
+      },
+      "medium": {
+        "ext": ".webp",
+        "url": "https://assets.glorisauto.com/uploads/medium_contact_bg_dbaa20ba6a.webp",
+        "mime": "image/webp",
+        "name": "medium_contact_bg.webp",
+        "path": null,
+        "size": 22.32,
+        "width": 750,
+        "height": 309,
+        "sizeInBytes": 22322
+      },
+      "thumbnail": {
+        "ext": ".webp",
+        "url": "https://assets.glorisauto.com/uploads/thumbnail_contact_bg_dbaa20ba6a.webp",
+        "mime": "image/webp",
+        "name": "thumbnail_contact_bg.webp",
+        "path": null,
+        "size": 5.23,
+        "width": 245,
+        "height": 101,
+        "sizeInBytes": 5226
+      }
+    },
+    "ext": ".webp",
+    "mime": "image/webp",
+    "size": 110.8,
+    "url": "https://assets.glorisauto.com/uploads/contact_bg_dbaa20ba6a.webp",
+    "previewUrl": null,
+    "createdAt": "2026-02-20T14:50:44.138Z",
+    "updatedAt": "2026-02-20T14:50:44.138Z",
+    "publishedAt": "2026-02-20T14:50:44.139Z",
+    "locale": null
+  },
+  "seo": {
+    "id": 6329,
+    "metaDescription": "What Gloris Brings to Our Partner Dealers",
+    "metaRobots": null,
+    "canonicalURL": null,
+    "metaViewport": null,
+    "metaKeywords": "become our dealer",
+    "metaTitle": "Become Our Dealer",
+    "ogTitle": "Become Our Dealer",
+    "ogDescription": "What Gloris Brings to Our Partner Dealers",
+    "twitterTitle": "Become Our Dealer",
+    "twitterDescription": "What Gloris Brings to Our Partner Dealers",
+    "twitterCard": "summary_large_image",
+    "hideFromSearch": false,
+    "focusKeyword": "Become Our Dealer",
+    "schemaType": "about-page",
+    "metaImage": null,
+    "ogImage": null,
+    "twitterImage": null
+  }
+}

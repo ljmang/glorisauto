@@ -1,135 +1,73 @@
 /**
- * Strapi API 请求封装
- * 仅服务端/构建时使用（Astro getStaticPaths、页面顶层 await）
+ * Local Git-backed CMS data layer (replaces runtime Strapi REST API calls).
+ * Reads structured JSON exported into `src/data/cms/<collection>/<locale>.json`
+ * and supports Strapi-compatible locale, filters, sort, and pagination options.
  */
 
-/** 前端 locale → Strapi 后台 locale，须与 Settings → Internationalization 中一致 */
+const DEFAULT_LOCALE = 'en';
+const R2_PUBLIC_BASE = 'https://assets.glorisauto.com';
+
 const STRAPI_LOCALE_MAP: Record<string, string> = {
-  'en': 'en',
+  en: 'en',
   'zh-cn': 'zh-cn',
-  'ja': 'ja',
-  'ar': 'ar',
-  'es': 'es',
-  'vi': 'vi',
+  ja: 'ja',
+  ar: 'ar',
+  es: 'es',
+  vi: 'vi',
 };
 
-type CacheEntry = {
-  expiresAt: number;
-  value: unknown;
-};
+const fileCache = new Map<string, unknown>();
 
-const responseCache = new Map<string, CacheEntry>();
-const inFlightRequests = new Map<string, Promise<unknown>>();
-
-function sleep(ms: number): Promise<void> {
-  return new Promise((resolve) => setTimeout(resolve, ms));
+function toCmsLocale(locale: string | undefined): string {
+  if (!locale) return DEFAULT_LOCALE;
+  return STRAPI_LOCALE_MAP[locale.toLowerCase()] ?? locale;
 }
 
-function toStrapiLocale(locale: string | undefined): string | undefined {
-  if (!locale) return undefined;
-  return STRAPI_LOCALE_MAP[locale] ?? locale;
-}
-
-const getBase = (): string => {
-  if (
-    import.meta.env.SSR &&
-    typeof process !== 'undefined' &&
-    typeof process.env.STRAPI_INTERNAL_URL === 'string' &&
-    process.env.STRAPI_INTERNAL_URL
-  ) {
-    return process.env.STRAPI_INTERNAL_URL.replace(/\/$/, '');
+async function loadCollectionData(collection: string, locale: string): Promise<unknown> {
+  const cacheKey = `${collection}::${locale}`;
+  if (fileCache.has(cacheKey)) {
+    return fileCache.get(cacheKey);
   }
 
-  if (
-    import.meta.env.SSR &&
-    typeof process !== 'undefined' &&
-    typeof process.env.STRAPI_BUILD_URL === 'string' &&
-    process.env.STRAPI_BUILD_URL
-  ) {
-    return process.env.STRAPI_BUILD_URL.replace(/\/$/, '');
-  }
-
-  const url = import.meta.env.PUBLIC_STRAPI_URL;
-  if (!url || typeof url !== 'string') {
-    throw new Error(
-      'PUBLIC_STRAPI_URL is not set. Create .env from .env.example and set PUBLIC_STRAPI_URL to your Strapi origin.'
-    );
-  }
-  return url.replace(/\/$/, '');
-};
-
-const getFetchTimeoutMs = (): number => {
-  const raw = import.meta.env.STRAPI_FETCH_TIMEOUT_MS;
-  const value = Number(raw);
-  if (Number.isFinite(value) && value > 0) return value;
-  return 30000;
-};
-
-const getRetryCount = (): number => {
-  if (
-    import.meta.env.SSR &&
-    typeof process !== 'undefined' &&
-    typeof process.env.STRAPI_FETCH_RETRIES === 'string'
-  ) {
-    const runtimeValue = Number(process.env.STRAPI_FETCH_RETRIES);
-    if (Number.isFinite(runtimeValue) && runtimeValue >= 0) return runtimeValue;
-  }
-
-  const raw = import.meta.env.STRAPI_FETCH_RETRIES;
-  const value = Number(raw);
-  if (Number.isFinite(value) && value >= 0) return value;
-  return import.meta.env.PROD ? 3 : 1;
-};
-
-const getCacheTtlMs = (): number => {
-  if (
-    import.meta.env.SSR &&
-    typeof process !== 'undefined' &&
-    typeof process.env.STRAPI_CACHE_TTL_MS === 'string'
-  ) {
-    const runtimeValue = Number(process.env.STRAPI_CACHE_TTL_MS);
-    if (Number.isFinite(runtimeValue) && runtimeValue >= 0) return runtimeValue;
-  }
-
-  const raw = import.meta.env.STRAPI_CACHE_TTL_MS;
-  const value = Number(raw);
-  if (Number.isFinite(value) && value >= 0) return value;
-  return import.meta.env.PROD ? 60000 : 0;
-};
-
-function getCachedValue<T>(key: string): T | null {
-  const entry = responseCache.get(key);
-  if (!entry) return null;
-  if (entry.expiresAt <= Date.now()) {
-    responseCache.delete(key);
+  if (typeof window !== 'undefined') {
     return null;
   }
-  return entry.value as T;
+
+  const [{ default: fs }, { default: path }] = await Promise.all([
+    import('node:fs'),
+    import('node:path'),
+  ]);
+  const cmsRoot = path.resolve(process.cwd(), 'src/data/cms');
+  const filePath = path.join(cmsRoot, collection, `${locale}.json`);
+  if (!fs.existsSync(filePath)) {
+    fileCache.set(cacheKey, null);
+    return null;
+  }
+
+  try {
+    const raw = fs.readFileSync(filePath, 'utf8');
+    const parsed = JSON.parse(raw);
+    fileCache.set(cacheKey, parsed);
+    return parsed;
+  } catch (err) {
+    console.error(`[local-cms] Failed to parse ${filePath}:`, err);
+    fileCache.set(cacheKey, null);
+    return null;
+  }
 }
 
-function setCachedValue<T>(key: string, value: T): void {
-  const ttl = getCacheTtlMs();
-  if (ttl <= 0) return;
-  responseCache.set(key, {
-    expiresAt: Date.now() + ttl,
-    value,
-  });
-}
-
-/** API 根地址，例如 https://admin.glorisauto.com/api */
+/** Form / client API base path (handled by Cloudflare Pages Functions under /functions/api/*) */
 export function getStrapiUrl(): string {
-  return `${getBase()}/api`;
+  return '/api';
 }
 
-/** 媒体文件完整 URL：若已是完整 URL 则返回，否则拼上 R2 域名 */
+/** 媒体文件完整 URL：若已是完整 URL 则返回，否则拼上 Cloudflare R2 公开域名 */
 export function getMediaUrl(url: string | null | undefined): string {
   if (!url) return '';
-  if (url.startsWith('http://') || url.startsWith('https://')) return url;
-  const configuredBase = import.meta.env.PUBLIC_STRAPI_URL;
-  const base =
-    typeof configuredBase === 'string' && configuredBase.length > 0
-      ? configuredBase.replace(/\/$/, '')
-      : 'https://admin.glorisauto.com';
+  if (url.startsWith('http://') || url.startsWith('https://')) {
+    return url.replace(/^https?:\/\/admin\.glorisauto\.com\/uploads\//i, `${R2_PUBLIC_BASE}/uploads/`);
+  }
+  const base = (import.meta.env.PUBLIC_MEDIA_URL || R2_PUBLIC_BASE).replace(/\/$/, '');
   return url.startsWith('/') ? `${base}${url}` : `${base}/${url}`;
 }
 
@@ -144,185 +82,208 @@ export interface FetchApiOptions {
   headers?: Record<string, string>;
 }
 
+function matchesOperator(actual: unknown, operator: string, expected: unknown): boolean {
+  switch (operator) {
+    case '$eq':
+      return actual === expected || String(actual ?? '') === String(expected ?? '');
+    case '$eqi':
+      return String(actual ?? '').toLowerCase() === String(expected ?? '').toLowerCase();
+    case '$ne':
+      return actual !== expected && String(actual ?? '') !== String(expected ?? '');
+    case '$in':
+      return Array.isArray(expected) && expected.some((v) => actual === v || String(actual ?? '') === String(v));
+    case '$notIn':
+      return !Array.isArray(expected) || !expected.some((v) => actual === v || String(actual ?? '') === String(v));
+    case '$contains':
+      return typeof actual === 'string' && actual.includes(String(expected ?? ''));
+    case '$containsi':
+      return typeof actual === 'string' && actual.toLowerCase().includes(String(expected ?? '').toLowerCase());
+    case '$startsWith':
+      return typeof actual === 'string' && actual.startsWith(String(expected ?? ''));
+    case '$endsWith':
+      return typeof actual === 'string' && actual.endsWith(String(expected ?? ''));
+    case '$gt':
+      return Number(actual) > Number(expected) || String(actual ?? '') > String(expected ?? '');
+    case '$gte':
+      return Number(actual) >= Number(expected) || String(actual ?? '') >= String(expected ?? '');
+    case '$lt':
+      return Number(actual) < Number(expected) || String(actual ?? '') < String(expected ?? '');
+    case '$lte':
+      return Number(actual) <= Number(expected) || String(actual ?? '') <= String(expected ?? '');
+    case '$null':
+      return expected ? actual == null : actual != null;
+    case '$notNull':
+      return expected ? actual != null : actual == null;
+    default:
+      return true;
+  }
+}
+
+function matchesFilterObject(item: unknown, filterObj: Record<string, unknown>): boolean {
+  if (item == null || typeof item !== 'object') return false;
+
+  for (const [key, condition] of Object.entries(filterObj)) {
+    if (key === '$or' && Array.isArray(condition)) {
+      if (!condition.some((sub) => matchesFilterObject(item, sub as Record<string, unknown>))) {
+        return false;
+      }
+      continue;
+    }
+    if (key === '$and' && Array.isArray(condition)) {
+      if (!condition.every((sub) => matchesFilterObject(item, sub as Record<string, unknown>))) {
+        return false;
+      }
+      continue;
+    }
+    if (key === '$not' && condition && typeof condition === 'object') {
+      if (matchesFilterObject(item, condition as Record<string, unknown>)) {
+        return false;
+      }
+      continue;
+    }
+
+    const value = (item as Record<string, unknown>)[key];
+
+    if (condition !== null && typeof condition === 'object' && !Array.isArray(condition)) {
+      const condEntries = Object.entries(condition as Record<string, unknown>);
+      const isOpMap = condEntries.every(([k]) => k.startsWith('$'));
+
+      if (isOpMap) {
+        if (Array.isArray(value)) {
+          const ok = value.some((v) => condEntries.every(([op, exp]) => matchesOperator(v, op, exp)));
+          if (!ok) return false;
+        } else {
+          const ok = condEntries.every(([op, exp]) => matchesOperator(value, op, exp));
+          if (!ok) return false;
+        }
+      } else {
+        // Nested relation / component filter
+        if (Array.isArray(value)) {
+          const ok = value.some((v) => matchesFilterObject(v, condition as Record<string, unknown>));
+          if (!ok) return false;
+        } else if (!matchesFilterObject(value, condition as Record<string, unknown>)) {
+          return false;
+        }
+      }
+    } else {
+      if (!matchesOperator(value, '$eq', condition)) {
+        return false;
+      }
+    }
+  }
+
+  return true;
+}
+
+function getNestedValue(item: Record<string, unknown>, fieldPath: string): unknown {
+  const parts = fieldPath.split('.');
+  let cur: unknown = item;
+  for (const part of parts) {
+    if (cur == null || typeof cur !== 'object') return undefined;
+    cur = (cur as Record<string, unknown>)[part];
+  }
+  return cur;
+}
+
+function compareValues(a: unknown, b: unknown, dir: 'asc' | 'desc'): number {
+  const aNil = a == null || a === '';
+  const bNil = b == null || b === '';
+  if (aNil && bNil) return 0;
+  if (aNil) return 1; // nulls last
+  if (bNil) return -1;
+
+  let cmp = 0;
+  if (typeof a === 'number' && typeof b === 'number') {
+    cmp = a - b;
+  } else {
+    const aStr = String(a);
+    const bStr = String(b);
+    cmp = aStr.localeCompare(bStr, undefined, { numeric: true, sensitivity: 'base' });
+  }
+  return dir === 'desc' ? -cmp : cmp;
+}
+
+function applySort<T extends Record<string, unknown>>(items: T[], sort?: string | string[]): T[] {
+  if (!sort) return items;
+  const specs = (Array.isArray(sort) ? sort : [sort])
+    .filter(Boolean)
+    .map((s) => {
+      const [field, rawDir] = s.split(':');
+      return {
+        field: field.trim(),
+        dir: (rawDir?.toLowerCase() === 'desc' ? 'desc' : 'asc') as 'asc' | 'desc',
+      };
+    });
+
+  if (specs.length === 0) return items;
+
+  return [...items].sort((a, b) => {
+    for (const { field, dir } of specs) {
+      const cmp = compareValues(getNestedValue(a, field), getNestedValue(b, field), dir);
+      if (cmp !== 0) return cmp;
+    }
+    return 0;
+  });
+}
+
 /**
- * 请求 Strapi REST API
- * 404 时不抛错，返回 { data: null }，由调用方做回退或空状态。
+ * Local CMS query entry point (drop-in replacement for Strapi REST fetchApi).
  */
 export async function fetchApi<T = unknown>(
-  path: string,
+  apiPath: string,
   options: FetchApiOptions = {}
 ): Promise<T> {
-  const { locale, fields, populate, filters, pagination, sort, headers: customHeaders = {} } = options;
-  const base = getStrapiUrl();
-  const pathClean = path.replace(/^\//, '');
-  const url = new URL(`${base}/${pathClean}`);
+  const { locale, filters, pagination, sort } = options;
+  const cmsLocale = toCmsLocale(locale);
+  const pathClean = apiPath.replace(/^\/+|\/+$/g, '');
+  const segments = pathClean.split('/');
+  const collection = segments[0];
+  const itemId = segments[1];
 
-  const strapiLocale = toStrapiLocale(locale);
-  if (strapiLocale) url.searchParams.set('locale', strapiLocale);
-  fields?.forEach((field, index) => url.searchParams.set(`fields[${index}]`, field));
-  if (pagination?.pageSize != null) url.searchParams.set('pagination[pageSize]', String(pagination.pageSize));
-  if (pagination?.page != null) url.searchParams.set('pagination[page]', String(pagination.page));
-  if (sort) {
-    if (Array.isArray(sort)) {
-      sort.forEach((value, index) => {
-        url.searchParams.set(`sort[${index}]`, value);
-      });
-    } else {
-      url.searchParams.set('sort', sort);
+  const rawData = await loadCollectionData(collection, cmsLocale);
+
+  // Single-item lookup by id / documentId (e.g. `products/123`)
+  if (itemId) {
+    if (Array.isArray(rawData)) {
+      const found = rawData.find(
+        (row) =>
+          row &&
+          typeof row === 'object' &&
+          (String((row as Record<string, unknown>).id) === itemId ||
+            String((row as Record<string, unknown>).documentId) === itemId)
+      );
+      return { data: found ?? null } as T;
     }
-  }
-  if (populate) {
-    if (typeof populate === 'string') {
-      url.searchParams.set('populate', populate);
-    } else {
-      // 递归处理嵌套的 populate 对象
-      // Strapi v5 使用 qs 库解析嵌套对象
-      // 对于组件：populate[componentName][on][componentType][populate][field]=true
-      function setPopulateParams(obj: Record<string, unknown>, prefix: string = 'populate'): void {
-        Object.entries(obj).forEach(([key, value]) => {
-          if (value === true) {
-            // true 表示 populate 该字段
-            url.searchParams.set(`${prefix}[${key}]`, 'true');
-          } else if (value === '*') {
-            // * 表示 populate 所有关联
-            url.searchParams.set(`${prefix}[${key}]`, '*');
-          } else if (typeof value === 'object' && value !== null && !Array.isArray(value)) {
-            // 检查是否是 'on' 结构（用于组件类型）
-            if ('on' in value) {
-              // 处理组件类型：{ on: { 'component.type': { populate: {...} } } }
-              const onObj = (value as { on: Record<string, unknown> }).on;
-              Object.entries(onObj).forEach(([componentType, componentPopulate]) => {
-                if (typeof componentPopulate === 'object' && componentPopulate !== null) {
-                  setPopulateParams(
-                    componentPopulate as Record<string, unknown>,
-                    `${prefix}[${key}][on][${componentType}]`
-                  );
-                }
-              });
-            } else if ('populate' in value) {
-              // 嵌套的 populate 对象：{ populate: '*' } 或 { populate: {...} }
-              const populateValue = (value as { populate: unknown }).populate;
-              if (populateValue === '*') {
-                url.searchParams.set(`${prefix}[${key}][populate]`, '*');
-              } else if (typeof populateValue === 'object' && populateValue !== null) {
-                setPopulateParams(populateValue as Record<string, unknown>, `${prefix}[${key}][populate]`);
-              }
-            } else {
-              // 普通的嵌套对象，递归处理
-              setPopulateParams(value as Record<string, unknown>, `${prefix}[${key}]`);
-            }
-          } else {
-            url.searchParams.set(`${prefix}[${key}]`, String(value));
-          }
-        });
-      }
-      setPopulateParams(populate);
-    }
-  }
-  if (filters && Object.keys(filters).length > 0) {
-    function setFilterParams(obj: Record<string, unknown>, prefix: string): void {
-      Object.entries(obj).forEach(([key, value]) => {
-        const paramKey = `${prefix}[${key}]`;
-        if (Array.isArray(value)) {
-          value.forEach((v, i) => {
-            if (v !== null && typeof v === 'object' && !Array.isArray(v)) {
-              setFilterParams(v as Record<string, unknown>, `${paramKey}[${i}]`);
-            } else {
-              url.searchParams.set(`${paramKey}[${i}]`, String(v));
-            }
-          });
-        } else if (value !== null && typeof value === 'object') {
-          setFilterParams(value as Record<string, unknown>, paramKey);
-        } else {
-          url.searchParams.set(paramKey, String(value));
-        }
-      });
-    }
-    setFilterParams(filters as Record<string, unknown>, 'filters');
+    return { data: rawData ?? null } as T;
   }
 
-  const requestKey = url.toString();
-  const cached = getCachedValue<T>(requestKey);
-  if (cached !== null) {
-    return cached;
-  }
+  // Collection type
+  if (Array.isArray(rawData)) {
+    let rows = rawData as Record<string, unknown>[];
 
-  const existingRequest = inFlightRequests.get(requestKey);
-  if (existingRequest) {
-    return existingRequest as Promise<T>;
-  }
-
-  const requestPromise = (async (): Promise<T> => {
-    const timeoutMs = getFetchTimeoutMs();
-    const maxRetries = getRetryCount();
-    let lastError: Error | null = null;
-
-    for (let attempt = 0; attempt <= maxRetries; attempt += 1) {
-      const controller = new AbortController();
-      const timer = setTimeout(() => controller.abort(), timeoutMs);
-
-      try {
-        const res = await fetch(requestKey, {
-          headers: { Accept: 'application/json', ...customHeaders },
-          signal: controller.signal,
-        });
-
-        const contentType = res.headers.get('content-type') || '';
-        let body: T;
-
-        if (!contentType.includes('application/json')) {
-          const text = await res.text();
-          throw new Error(`Strapi API ${res.status}: Expected JSON but got ${contentType}. Response: ${text.substring(0, 200)}`);
-        }
-
-        try {
-          body = (await res.json()) as T;
-        } catch (err) {
-          const text = await res.text();
-          throw new Error(`Strapi API ${res.status}: Failed to parse JSON response. Response: ${text.substring(0, 200)}`);
-        }
-
-        if (!res.ok) {
-          if (res.status === 404) {
-            setCachedValue(requestKey, body);
-            return body;
-          }
-
-          if (res.status >= 500 && attempt < maxRetries) {
-            await sleep(500 * (attempt + 1));
-            continue;
-          }
-
-          throw new Error(`Strapi API ${res.status}: ${res.statusText} - ${JSON.stringify(body)}`);
-        }
-
-        setCachedValue(requestKey, body);
-        return body;
-      } catch (err) {
-        if (err instanceof Error && err.name === 'AbortError') {
-          lastError = new Error(`Strapi API timeout after ${timeoutMs}ms: ${requestKey}`);
-        } else {
-          lastError = err instanceof Error ? err : new Error(String(err));
-        }
-
-        if (attempt >= maxRetries) {
-          throw lastError;
-        }
-
-        await sleep(500 * (attempt + 1));
-      } finally {
-        clearTimeout(timer);
-      }
+    if (filters && Object.keys(filters).length > 0) {
+      rows = rows.filter((row) => matchesFilterObject(row, filters));
     }
 
-    throw lastError ?? new Error(`Strapi API request failed: ${requestKey}`);
-  })();
+    if (sort) {
+      rows = applySort(rows, sort);
+    }
 
-  inFlightRequests.set(requestKey, requestPromise);
+    const total = rows.length;
+    const pageSize = pagination?.pageSize ?? total;
+    const page = Math.max(1, pagination?.page ?? 1);
+    const start = (page - 1) * pageSize;
+    const sliced = pageSize > 0 ? rows.slice(start, start + pageSize) : rows;
+    const pageCount = pageSize > 0 ? Math.max(1, Math.ceil(total / pageSize)) : 1;
 
-  try {
-    return await requestPromise;
-  } finally {
-    inFlightRequests.delete(requestKey);
+    return {
+      data: sliced,
+      meta: {
+        pagination: { page, pageSize, pageCount, total },
+      },
+    } as T;
   }
+
+  // Single type
+  return { data: rawData ?? null } as T;
 }

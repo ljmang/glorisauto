@@ -1,0 +1,146 @@
+{
+  "id": 7,
+  "documentId": "nmn94k1ha2txu7zyk6fco4aq",
+  "title": "Support",
+  "slug": "support",
+  "createdAt": "2026-02-11T11:22:00.687Z",
+  "updatedAt": "2026-04-08T10:39:34.636Z",
+  "publishedAt": "2026-04-08T10:39:34.674Z",
+  "locale": "en",
+  "module": [
+    {
+      "id": 20,
+      "title": "Download",
+      "slug": "download",
+      "sort": 0,
+      "url": "/support/download",
+      "cover": {
+        "id": 27,
+        "documentId": "p1o2zrpj9e8yav8rqqt6mkly",
+        "name": "download.webp",
+        "alternativeText": null,
+        "caption": null,
+        "width": 400,
+        "height": 300,
+        "formats": {
+          "thumbnail": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/thumbnail_download_aa670faa5a.webp",
+            "mime": "image/webp",
+            "name": "thumbnail_download.webp",
+            "path": null,
+            "size": 0.59,
+            "width": 208,
+            "height": 156,
+            "sizeInBytes": 592
+          }
+        },
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 1.12,
+        "url": "https://assets.glorisauto.com/uploads/download_aa670faa5a.webp",
+        "previewUrl": null,
+        "createdAt": "2026-02-11T11:29:27.597Z",
+        "updatedAt": "2026-02-11T12:00:00.611Z",
+        "publishedAt": "2026-02-11T11:29:27.597Z",
+        "locale": null
+      }
+    },
+    {
+      "id": 21,
+      "title": "Help center",
+      "slug": "help-center",
+      "sort": 1,
+      "url": "/support/help",
+      "cover": {
+        "id": 25,
+        "documentId": "rboieao5ds1pcy6tr1cyq42b",
+        "name": "help_center.webp",
+        "alternativeText": null,
+        "caption": null,
+        "width": 400,
+        "height": 300,
+        "formats": {
+          "thumbnail": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/thumbnail_help_center_8096187e79.webp",
+            "mime": "image/webp",
+            "name": "thumbnail_help_center.webp",
+            "path": null,
+            "size": 2.83,
+            "width": 208,
+            "height": 156,
+            "sizeInBytes": 2834
+          }
+        },
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 6.77,
+        "url": "https://assets.glorisauto.com/uploads/help_center_8096187e79.webp",
+        "previewUrl": null,
+        "createdAt": "2026-02-11T11:29:27.096Z",
+        "updatedAt": "2026-02-11T11:59:37.166Z",
+        "publishedAt": "2026-02-11T11:29:27.096Z",
+        "locale": null
+      }
+    },
+    {
+      "id": 22,
+      "title": "Training",
+      "slug": "training",
+      "sort": 2,
+      "url": "/support/training",
+      "cover": {
+        "id": 26,
+        "documentId": "znl04lu6oq76mweg313tckcl",
+        "name": "training.webp",
+        "alternativeText": null,
+        "caption": null,
+        "width": 400,
+        "height": 300,
+        "formats": {
+          "thumbnail": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/thumbnail_training_8fa636655e.webp",
+            "mime": "image/webp",
+            "name": "thumbnail_training.webp",
+            "path": null,
+            "size": 5.08,
+            "width": 208,
+            "height": 156,
+            "sizeInBytes": 5082
+          }
+        },
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 12.05,
+        "url": "https://assets.glorisauto.com/uploads/training_8fa636655e.webp",
+        "previewUrl": null,
+        "createdAt": "2026-02-11T11:29:27.112Z",
+        "updatedAt": "2026-02-11T11:59:49.632Z",
+        "publishedAt": "2026-02-11T11:29:27.113Z",
+        "locale": null
+      }
+    }
+  ],
+  "seo": {
+    "id": 404,
+    "metaDescription": "Access product datasheets, application guides, and case studies. Our support page helps global B2B customers choose and use automotive surface treatment products effectively.",
+    "metaRobots": null,
+    "canonicalURL": null,
+    "metaViewport": null,
+    "metaKeywords": "customer service，application guides，customer support",
+    "metaTitle": "Support & Resources | Automotive Surface Treatment Guides & Downloads",
+    "ogTitle": "Support & Resources | Automotive Surface Treatment Guides & Downloads",
+    "ogDescription": "Access product datasheets, application guides, and case studies. Our support page helps global B2B customers choose and use automotive surface treatment products effectively.",
+    "twitterTitle": "Support & Resources | Automotive Surface Treatment Guides & Downloads",
+    "twitterDescription": "Access product datasheets, application guides, and case studies. Our support page helps global B2B customers choose and use automotive surface treatment products effectively.",
+    "twitterCard": "summary_large_image",
+    "hideFromSearch": false,
+    "focusKeyword": "Automotive Surface Treatment，customer service，application guides，customer support",
+    "schemaType": "collection-page",
+    "metaImage": null,
+    "ogImage": null,
+    "twitterImage": null
+  }
+}

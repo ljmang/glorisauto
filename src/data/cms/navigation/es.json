@@ -1,0 +1,488 @@
+{
+  "id": 415,
+  "documentId": "yl5adtyf154wsbnvh5ilxy6c",
+  "createdAt": "2026-08-17T17:32:39.349Z",
+  "updatedAt": "2026-12-29T05:47:33.532Z",
+  "publishedAt": "2026-12-29T05:47:34.087Z",
+  "locale": "es",
+  "key": "main_header",
+  "title": "Navegación principal",
+  "description": "Navegación principal del encabezado del sitio",
+  "isActive": true,
+  "version": 2,
+  "maxDepth": 3,
+  "cacheTtlSeconds": 300,
+  "items": [
+    {
+      "order": 1,
+      "id": 503,
+      "label": "Productos",
+      "linkType": "internal",
+      "internalPath": "/products",
+      "externalUrl": null,
+      "openInNewTab": false,
+      "visible": true,
+      "children": [
+        {
+          "order": 1,
+          "id": 1695,
+          "label": "Sand Paper",
+          "linkType": "internal",
+          "internalPath": "/products/sand-paper",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 1,
+              "id": 2565,
+              "label": "Film Sanding Disc",
+              "linkType": "internal",
+              "internalPath": "/products/film-sanding-disc",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 2,
+              "id": 2566,
+              "label": "Sanding Mesh",
+              "linkType": "internal",
+              "internalPath": "products/sanding-mesh/sanding-mesh-sheets/",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 3,
+              "id": 2567,
+              "label": "Sanding Sponges ",
+              "linkType": "internal",
+              "internalPath": "/products/sanding-sponges",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 4,
+              "id": 2568,
+              "label": "Fine Sanding ",
+              "linkType": "internal",
+              "internalPath": "/products/fine-sanding/fine-water-sand-sheets-a430",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 2,
+          "id": 1696,
+          "label": "Body Fillers",
+          "linkType": "internal",
+          "internalPath": "/products/body-fillers",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 0,
+              "id": 2569,
+              "label": "2K PUTTY BASE",
+              "linkType": "internal",
+              "internalPath": "/products/body-fillers/2k-putty-base",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 3,
+          "id": 1697,
+          "label": "Polishing Compound",
+          "linkType": "internal",
+          "internalPath": "/products/polishing-compound",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 0,
+              "id": 2570,
+              "label": "Rubbing Compound 10A",
+              "linkType": "internal",
+              "internalPath": "/products/polishing-compound/rubbing-compound-10a",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 0,
+              "id": 2571,
+              "label": "Finish Polish  10C",
+              "linkType": "internal",
+              "internalPath": "/products/polishing-compound/mirror-glaze-wax-10C",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 4,
+          "id": 1698,
+          "label": "Automotive Window Film",
+          "linkType": "internal",
+          "internalPath": "/products/automotive-window-film",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 1,
+              "id": 2572,
+              "label": "Ceramic Window Film",
+              "linkType": "internal",
+              "internalPath": "/products/automotive-window-film/ceramic-automotive-window-film",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 2,
+              "id": 2573,
+              "label": "Hybrid (Metal + Ceramic)  Window Film",
+              "linkType": "internal",
+              "internalPath": "/products/automotive-window-film/hybrid-automotive-Window-film",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 3,
+              "id": 2574,
+              "label": "Metallic Window Film ",
+              "linkType": "internal",
+              "internalPath": "/products/automotive-window-film/metallic-automotive-window-film",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 5,
+          "id": 1699,
+          "label": "Paint Protection Film",
+          "linkType": "internal",
+          "internalPath": "/products/paint-protection-film",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 1,
+              "id": 2575,
+              "label": "TPU PPF",
+              "linkType": "internal",
+              "internalPath": "/products/paint-protection-film/tpu-paint-protection-film",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 6,
+          "id": 1700,
+          "label": "Clear Coat",
+          "linkType": "internal",
+          "internalPath": "/products/clear-coat/",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 0,
+              "id": 2576,
+              "label": "2K Medium Solid Clear Coat 5L",
+              "linkType": "internal",
+              "internalPath": "/products/clear-coat/2k-ms-clear-coat",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 0,
+              "id": 2577,
+              "label": "2K Medium Solid Clear Coat 1L",
+              "linkType": "internal",
+              "internalPath": "/products/clear-coat/2k-ms-clear-coat-1l",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 3,
+              "id": 2578,
+              "label": "High-Performance Thinner",
+              "linkType": "internal",
+              "internalPath": "/products/clear-coat/high-performance-thinner",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 4,
+              "id": 2579,
+              "label": "Barniz transparente automotriz 2K de secado ultrarrápido 1190",
+              "linkType": "internal",
+              "internalPath": "/products/clear-coat/barniz-transparente-automotriz-2k-secado-ultrarrapido-1190",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "id": 502,
+      "label": "Soluciones",
+      "linkType": "internal",
+      "internalPath": "/solutions",
+      "externalUrl": null,
+      "openInNewTab": false,
+      "visible": true,
+      "children": []
+    },
+    {
+      "order": 3,
+      "id": 504,
+      "label": "Soporte",
+      "linkType": "internal",
+      "internalPath": "/support",
+      "externalUrl": null,
+      "openInNewTab": false,
+      "visible": true,
+      "children": [
+        {
+          "order": 1,
+          "id": 1701,
+          "label": "Descargas",
+          "linkType": "internal",
+          "internalPath": "/support/download",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 0,
+              "id": 2580,
+              "label": "Technical Documents",
+              "linkType": "internal",
+              "internalPath": "/support/download/technical-documents",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 0,
+              "id": 2581,
+              "label": "Brochures",
+              "linkType": "internal",
+              "internalPath": "/support/download/brochures",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 2,
+          "id": 1702,
+          "label": "Centro de ayuda",
+          "linkType": "internal",
+          "internalPath": "/help",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 1,
+              "id": 2582,
+              "label": "Selection Guide",
+              "linkType": "internal",
+              "internalPath": "/help/selection-guide",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 2,
+              "id": 2583,
+              "label": "Application & Installation",
+              "linkType": "internal",
+              "internalPath": "/help/application-process",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 3,
+              "id": 2584,
+              "label": "Troubleshooting & Care",
+              "linkType": "internal",
+              "internalPath": "/help/troubleshooting-care",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 3,
+          "id": 1691,
+          "label": "Solutions",
+          "linkType": "internal",
+          "internalPath": "/solutions",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": []
+        },
+        {
+          "order": 4,
+          "id": 1692,
+          "label": "Atención al cliente",
+          "linkType": "internal",
+          "internalPath": "/support/customer-service",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "id": 505,
+      "label": "Quiénes somos",
+      "linkType": "internal",
+      "internalPath": "/about",
+      "externalUrl": null,
+      "openInNewTab": false,
+      "visible": true,
+      "children": [
+        {
+          "order": 1,
+          "id": 1703,
+          "label": "Quiénes somos",
+          "linkType": "internal",
+          "internalPath": "/about",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 0,
+              "id": 2585,
+              "label": "Historia de la marca",
+              "linkType": "internal",
+              "internalPath": "/about/insights/news/brand-story",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 0,
+              "id": 2586,
+              "label": "Production Base",
+              "linkType": "internal",
+              "internalPath": "/about/insights/news/production-base",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 0,
+              "id": 2587,
+              "label": "Conviértete en distribuidor",
+              "linkType": "internal",
+              "internalPath": "/about/dealer",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 2,
+          "id": 1704,
+          "label": "Perspectivas",
+          "linkType": "internal",
+          "internalPath": "/about/insights",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 0,
+              "id": 2588,
+              "label": "News",
+              "linkType": "internal",
+              "internalPath": "/about/insights/news",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 0,
+              "id": 2589,
+              "label": "Application Cases",
+              "linkType": "internal",
+              "internalPath": "/about/insights/application-cases",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 0,
+              "id": 2590,
+              "label": "Market Trends",
+              "linkType": "internal",
+              "internalPath": "/about/insights/market-trends",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 3,
+          "id": 1693,
+          "label": "video",
+          "linkType": "internal",
+          "internalPath": "/about/videos",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": []
+        },
+        {
+          "order": 4,
+          "id": 1694,
+          "label": "Contáctenos",
+          "linkType": "internal",
+          "internalPath": "/support/customer-service",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": []
+        }
+      ]
+    }
+  ]
+}

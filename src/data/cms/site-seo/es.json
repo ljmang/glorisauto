@@ -1,0 +1,71 @@
+{
+  "id": 37,
+  "documentId": "sj6uyiiz72vwtvyqozan00m0",
+  "siteName": "Gloris Auto",
+  "siteUrl": "https://www.glorisauto.com",
+  "defaultTitle": "Gloris Auto",
+  "titleTemplate": "%s | Gloris Auto",
+  "defaultDescription": "Gloris Auto ofrece soluciones de reparación y acabado automotriz, abrasivos, soporte técnico y recursos de producto.",
+  "defaultRobots": "index,follow",
+  "companyName": "Gloris Auto",
+  "contactEmail": "sales@glorisauto.com",
+  "contactPhone": "+86 19128973352",
+  "address": null,
+  "defaultLocale": "en",
+  "supportedLocales": [
+    "en",
+    "zh-cn",
+    "ja",
+    "ar",
+    "es"
+  ],
+  "googleVerification": null,
+  "bingVerification": null,
+  "createdAt": "2026-08-17T17:31:38.261Z",
+  "updatedAt": "2026-08-17T17:34:17.903Z",
+  "publishedAt": "2026-08-17T17:34:26.834Z",
+  "locale": "es",
+  "contactWhatsapp": null,
+  "contactWhatsappLabel": null,
+  "contactChatLabel": null,
+  "addressTitle": null,
+  "googleMaps": "https://www.google.com/maps?q=23.1463,113.2057",
+  "mapLinkLabel": null,
+  "mapEmbedTitle": null,
+  "defaultShareImage": null,
+  "companyLogo": null,
+  "sameAsLinks": [
+    {
+      "id": 259,
+      "label": "Facebook",
+      "url": "https://www.facebook.com/share/1B1sp6u6gY/"
+    },
+    {
+      "id": 260,
+      "label": "YouTube",
+      "url": "https://www.youtube.com/@haoyuanwang-v7f"
+    }
+  ],
+  "productsCollectionPage": {
+    "id": 154,
+    "heading": "Productos de reparación y acabado automotriz",
+    "seoTitle": "Productos de reparación automotriz | Abrasivos, masillas, películas y PPF",
+    "seoDescription": "Descubre los productos de Gloris para reparación y acabado automotriz: abrasivos, masillas, compuestos de pulido, películas para lunas y películas de protección de pintura.",
+    "intro": "Explora la gama de Gloris para reparación de automóviles, preparación de superficies, pulido, tintado de lunas y protección de pintura, pensada para distribuidores, talleres y profesionales del aftermarket."
+  },
+  "helpCenterCollectionPage": {
+    "id": 155,
+    "heading": "Centro de ayuda",
+    "seoTitle": "Centro de ayuda para reparación automotriz | Preguntas frecuentes y guías",
+    "seoDescription": "Encuentra respuestas prácticas sobre abrasivos, masillas, pulido, películas para lunas y cuidado de PPF en el centro de ayuda de Gloris.",
+    "intro": "Utiliza este centro de ayuda para comparar productos, resolver problemas de acabado y avanzar más rápido desde la selección hasta la aplicación."
+  },
+  "insightsCollectionPage": {
+    "id": 156,
+    "heading": "Perspectivas",
+    "seoTitle": "Perspectivas sobre reparación automotriz | Tecnología y tendencias",
+    "seoDescription": "Lee las últimas perspectivas de Gloris sobre tecnología de reparación automotriz, tendencias de mercado, optimización de procesos y soluciones de protección.",
+    "intro": "Aquí encontrarás artículos sobre mejora de procesos, selección de materiales, tendencias del mercado y cuidado de superficies para apoyar tus decisiones profesionales."
+  },
+  "solutionsCollectionPage": null
+}

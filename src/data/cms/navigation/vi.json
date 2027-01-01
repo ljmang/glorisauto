@@ -1,0 +1,73 @@
+{
+  "id": 416,
+  "documentId": "yl5adtyf154wsbnvh5ilxy6c",
+  "createdAt": "2026-09-22T08:05:41.883Z",
+  "updatedAt": "2026-12-29T05:47:35.389Z",
+  "publishedAt": "2026-12-29T05:47:35.574Z",
+  "locale": "vi",
+  "key": "main_header",
+  "title": "Điều hướng chính",
+  "description": "Điều hướng chính của website",
+  "isActive": true,
+  "version": 2,
+  "maxDepth": 3,
+  "cacheTtlSeconds": 300,
+  "items": [
+    {
+      "order": 1,
+      "id": 513,
+      "label": "Sản phẩm",
+      "linkType": "internal",
+      "internalPath": "/products",
+      "externalUrl": null,
+      "openInNewTab": false,
+      "visible": true,
+      "children": [
+        {
+          "order": 1,
+          "id": 1706,
+          "label": "Sơn bóng ô tô 2K khô siêu nhanh 1190",
+          "linkType": "internal",
+          "internalPath": "/products/clear-coat/son-bong-o-to-2k-kho-sieu-nhanh-1190",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "id": 510,
+      "label": "Giải pháp",
+      "linkType": "internal",
+      "internalPath": "/solutions",
+      "externalUrl": null,
+      "openInNewTab": false,
+      "visible": true,
+      "children": []
+    },
+    {
+      "order": 3,
+      "id": 511,
+      "label": "Hỗ trợ",
+      "linkType": "internal",
+      "internalPath": "/support",
+      "externalUrl": null,
+      "openInNewTab": false,
+      "visible": true,
+      "children": []
+    },
+    {
+      "order": 4,
+      "id": 512,
+      "label": "Giới thiệu",
+      "linkType": "internal",
+      "internalPath": "/about",
+      "externalUrl": null,
+      "openInNewTab": false,
+      "visible": true,
+      "children": []
+    }
+  ]
+}

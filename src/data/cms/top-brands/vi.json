@@ -1,0 +1,1241 @@
+[
+  {
+    "id": 142,
+    "documentId": "khr5e8n8gnbk3txvf4192kjh",
+    "createdAt": "2026-09-22T08:05:12.136Z",
+    "updatedAt": "2026-09-23T14:24:19.584Z",
+    "publishedAt": "2026-09-23T14:41:42.888Z",
+    "locale": "vi",
+    "heroTitle": "Vật liệu mài Gloris®",
+    "heroSubtitle": "Cắt nhanh · Bền bỉ · Chống bít nhám",
+    "heroButton": "Trở thành nhà phân phối",
+    "heroButtonUrl": "Gloris Film Master Sanding Disc",
+    "aboutTItle": "Đĩa nhám Film Master Gloris®",
+    "aboutSubtitle": "Dành cho sơn ô tô và sửa chữa thân vỏ",
+    "aboutContent": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "Trong công việc chà nhám hiện nay, người làm nghề cần vật liệu mài vừa có hiệu suất cao vừa cho kết quả hoàn thiện đồng đều. Với nhiều năm kinh nghiệm sản xuất vật liệu mài, chúng tôi phát triển Đĩa nhám Film Master — giải pháp đáng tin cậy giúp cải thiện hiệu suất và năng suất chà nhám.",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "Đĩa nhám Film Master có nền phim bền chắc và hạt mài lai gốm, cho lực cắt nhanh và tuổi thọ dài. Lớp phủ chống bít nhám giúp giảm tích tụ bụi và duy trì độ sắc của bề mặt mài lâu hơn. Sản phẩm tương thích với hầu hết máy chà nhám quỹ đạo và dụng cụ chà nhám, được sử dụng rộng rãi trong sửa chữa sơn ô tô, hoàn thiện kim loại, chà nhám gỗ và chuẩn bị bề mặt công nghiệp, giúp người làm nghề đạt bề mặt mịn hơn và kết quả đồng đều hơn.",
+            "type": "text"
+          }
+        ]
+      }
+    ],
+    "aboutButton": "Nhận mẫu thử",
+    "aboutButtonUrl": null,
+    "slug": "film-master-sanding-disc",
+    "heroMedia": [
+      {
+        "id": 29,
+        "documentId": "dy9slzu7na5mddun8yjlqh76",
+        "name": "topbrand-banner.webp",
+        "alternativeText": null,
+        "caption": null,
+        "width": 2880,
+        "height": 1106,
+        "formats": {
+          "large": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/large_topbrand_banner_2f7107c435.webp",
+            "mime": "image/webp",
+            "name": "large_topbrand-banner.webp",
+            "path": null,
+            "size": 25.66,
+            "width": 1000,
+            "height": 384,
+            "sizeInBytes": 25658
+          },
+          "small": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/small_topbrand_banner_2f7107c435.webp",
+            "mime": "image/webp",
+            "name": "small_topbrand-banner.webp",
+            "path": null,
+            "size": 9.95,
+            "width": 500,
+            "height": 192,
+            "sizeInBytes": 9950
+          },
+          "medium": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/medium_topbrand_banner_2f7107c435.webp",
+            "mime": "image/webp",
+            "name": "medium_topbrand-banner.webp",
+            "path": null,
+            "size": 17.59,
+            "width": 750,
+            "height": 288,
+            "sizeInBytes": 17586
+          },
+          "thumbnail": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/thumbnail_topbrand_banner_2f7107c435.webp",
+            "mime": "image/webp",
+            "name": "thumbnail_topbrand-banner.webp",
+            "path": null,
+            "size": 3.83,
+            "width": 245,
+            "height": 94,
+            "sizeInBytes": 3830
+          }
+        },
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 137.22,
+        "url": "https://assets.glorisauto.com/uploads/topbrand_banner_2f7107c435.webp",
+        "previewUrl": null,
+        "createdAt": "2026-02-15T13:54:45.922Z",
+        "updatedAt": "2026-02-15T13:54:45.922Z",
+        "publishedAt": "2026-02-15T13:54:45.923Z",
+        "locale": null
+      }
+    ],
+    "aboutCover": {
+      "id": 28,
+      "documentId": "pzdnyq41mma40o3nt0s8uin1",
+      "name": "topbrand_cover.webp",
+      "alternativeText": null,
+      "caption": null,
+      "width": 1120,
+      "height": 720,
+      "formats": {
+        "large": {
+          "ext": ".webp",
+          "url": "https://assets.glorisauto.com/uploads/large_topbrand_cover_9ea6d64d57.webp",
+          "mime": "image/webp",
+          "name": "large_topbrand_cover.webp",
+          "path": null,
+          "size": 36.3,
+          "width": 1000,
+          "height": 643,
+          "sizeInBytes": 36304
+        },
+        "small": {
+          "ext": ".webp",
+          "url": "https://assets.glorisauto.com/uploads/small_topbrand_cover_9ea6d64d57.webp",
+          "mime": "image/webp",
+          "name": "small_topbrand_cover.webp",
+          "path": null,
+          "size": 16.74,
+          "width": 500,
+          "height": 321,
+          "sizeInBytes": 16736
+        },
+        "medium": {
+          "ext": ".webp",
+          "url": "https://assets.glorisauto.com/uploads/medium_topbrand_cover_9ea6d64d57.webp",
+          "mime": "image/webp",
+          "name": "medium_topbrand_cover.webp",
+          "path": null,
+          "size": 26.64,
+          "width": 750,
+          "height": 482,
+          "sizeInBytes": 26644
+        },
+        "thumbnail": {
+          "ext": ".webp",
+          "url": "https://assets.glorisauto.com/uploads/thumbnail_topbrand_cover_9ea6d64d57.webp",
+          "mime": "image/webp",
+          "name": "thumbnail_topbrand_cover.webp",
+          "path": null,
+          "size": 6.75,
+          "width": 243,
+          "height": 156,
+          "sizeInBytes": 6752
+        }
+      },
+      "ext": ".webp",
+      "mime": "image/webp",
+      "size": 50.83,
+      "url": "https://assets.glorisauto.com/uploads/topbrand_cover_9ea6d64d57.webp",
+      "previewUrl": null,
+      "createdAt": "2026-02-15T13:47:06.379Z",
+      "updatedAt": "2026-02-15T13:47:06.379Z",
+      "publishedAt": "2026-02-15T13:47:06.380Z",
+      "locale": null
+    },
+    "products": [],
+    "advantages": [
+      {
+        "id": 1349,
+        "title": "Vật liệu mài ceramic hybrid cao cấp – lực cắt mạnh hơn",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Đĩa nhám được chế tạo từ vật liệu mài ceramic hybrid cao cấp, giúp tăng đáng kể hiệu suất cắt.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "So với vật liệu mài thông thường, sản phẩm có tốc độ cắt nhanh hơn đến 2 lần và tuổi thọ sử dụng dài hơn đáng kể.",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "url": null,
+        "cover": null
+      },
+      {
+        "id": 1350,
+        "title": "Đế phim polyester – chống rách, bền lâu",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Đế phim polyester bền chắc giúp đĩa nhám Film có bề mặt phẳng và ổn định hơn giấy nhám đế giấy truyền thống, lý tưởng cho chà nhám khô và ướt.",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "url": null,
+        "cover": null
+      },
+      {
+        "id": 1351,
+        "title": "Lớp phủ siêu chống bít – giảm bám bụi",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Bề mặt chống bám bụi hiệu năng cao hạn chế bụi tích tụ và bong mất hạt mài, tăng độ bền và kéo dài tuổi thọ sử dụng.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "url": null,
+        "cover": null
+      },
+      {
+        "id": 1352,
+        "title": "Phủ hạt tĩnh điện – cắt nhanh hơn, ít tốn sức",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Nhờ định hướng hạt mài tĩnh điện tiên tiến, đĩa nhám máy mài góc có bề mặt hạt sắc và đồng đều hơn. Đây là lựa chọn phù hợp cho công việc nặng như mài mối hàn, tạo mép vát và xử lý biên dạng bề mặt cong.",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "url": null,
+        "cover": null
+      },
+      {
+        "id": 1353,
+        "title": "Đế gai dính – Thay đĩa nhanh",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Đế gai dính cao cấp giúp đĩa nhám bám chắc, đồng thời cho phép tháo lắp nhanh và dễ dàng, cải thiện đáng kể hiệu suất công việc.",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "url": null,
+        "cover": null
+      },
+      {
+        "id": 1354,
+        "title": "Nhiều kiểu lỗ – giảm nhiệt, hút bụi hiệu quả hơn",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Các kiểu lỗ được cấp bằng sáng chế gồm 17 lỗ và 48 lỗ; ngoài ra có thể tùy chỉnh cấu hình 6, 7, 9 và 15 lỗ. Thiết kế này giảm đáng kể nhiệt độ tại vùng mài, góp phần bảo vệ phôi.",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "url": null,
+        "cover": null
+      },
+      {
+        "id": 1355,
+        "title": "Nhiều cấp hạt và kích thước – linh hoạt khi chà nhám",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Có các cấp hạt từ 80 đến 600 để đáp ứng nhiều yêu cầu chà nhám. Kích thước tiêu chuẩn gồm 3, 5 và 6 inch, tương thích với hầu hết máy chà nhám trên thị trường.",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "url": null,
+        "cover": null
+      },
+      {
+        "id": 1356,
+        "title": "Hiệu năng đẳng cấp thế giới, giá trị vượt trội",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Chất lượng mài cao cấp có thể cạnh tranh với các thương hiệu hàng đầu toàn cầu, với mức giá hợp lý và cạnh tranh hơn.",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "url": null,
+        "cover": null
+      }
+    ],
+    "help_centers": [],
+    "seo": {
+      "id": 7332,
+      "metaDescription": "Đĩa nhám Film Master Gloris® với nền phim bền chắc, hạt mài lai gốm và lớp phủ chống bít nhám, cho lực cắt nhanh và kết quả ổn định.",
+      "metaRobots": null,
+      "canonicalURL": null,
+      "metaViewport": null,
+      "metaKeywords": "đĩa nhám Film Master, đĩa nhám ô tô, nhám nền phim, vật liệu mài Gloris, nhám lai gốm",
+      "metaTitle": "Đĩa nhám Film Master Gloris® | Chà nhám ô tô",
+      "ogTitle": "Đĩa nhám Film Master Gloris®",
+      "ogDescription": "Giải pháp chà nhám bền bỉ, cắt nhanh cho sửa chữa sơn ô tô và xử lý bề mặt.",
+      "twitterTitle": "Đĩa nhám Film Master Gloris®",
+      "twitterDescription": "Nâng cao hiệu suất chà nhám với nền phim bền chắc và hạt mài lai gốm.",
+      "twitterCard": "summary_large_image",
+      "hideFromSearch": false,
+      "focusKeyword": "đĩa nhám Film Master",
+      "schemaType": "collection-page",
+      "metaImage": null,
+      "ogImage": null,
+      "twitterImage": null
+    }
+  },
+  {
+    "id": 143,
+    "documentId": "bxuh5qx686ustibwjy8u1c4v",
+    "createdAt": "2026-09-22T08:05:12.733Z",
+    "updatedAt": "2026-09-23T14:13:20.783Z",
+    "publishedAt": "2026-09-23T14:41:43.440Z",
+    "locale": "vi",
+    "heroTitle": "Nhám lưới Gloris®",
+    "heroSubtitle": "Cắt nhanh · Bền bỉ · Chống bít nhám",
+    "heroButton": "Trở thành nhà phân phối",
+    "heroButtonUrl": "Gloris Sanding Mesh Sheet",
+    "aboutTItle": "Tấm nhám lưới Gloris®",
+    "aboutSubtitle": "Chà nhám hiệu quả trên nhiều loại vật liệu",
+    "aboutContent": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "Trong công việc chà nhám hiện đại, người dùng chuyên nghiệp cần giải pháp chuẩn bị bề mặt hiệu quả và đáng tin cậy. Dựa trên nhiều năm nghiên cứu và phát triển vật liệu mài, chúng tôi giới thiệu đĩa nhám lưới với hạt mài oxit nhôm và lớp phủ nhựa cải tiến, cho khả năng cắt sắc bén, bền bỉ và hạn chế bong hạt mài.",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "Lớp nền lưới hỗ trợ hút bụi kết hợp với đế dán gai cường lực giúp hút bụi hiệu quả, chống bít nhám và thay đĩa nhanh chóng, đồng thời kéo dài tuổi thọ sản phẩm.",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "Đĩa nhám lưới có nhiều lựa chọn độ hạt, dạng tròn và vuông, tương thích với máy chà nhám quỹ đạo ngẫu nhiên và dụng cụ chà nhám thủ công. Sản phẩm phù hợp để chà sơn lót và matit thân xe, cũng như gia công vật liệu composite, kim loại, gỗ và bề mặt tường, mang đến giải pháp chà nhám ổn định và hiệu quả.",
+            "type": "text"
+          }
+        ]
+      }
+    ],
+    "aboutButton": null,
+    "aboutButtonUrl": null,
+    "slug": null,
+    "heroMedia": null,
+    "aboutCover": null,
+    "products": [],
+    "advantages": [
+      {
+        "id": 1357,
+        "title": "Hạt mài oxit nhôm – tăng hiệu quả cắt",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "So với giấy nhám thông thường, các cạnh cắt sắc hơn giúp giảm lực thao tác và cải thiện đáng kể hiệu quả cắt. Độ dai và khả năng chống mài mòn cao hơn cũng giúp kéo dài tuổi thọ sản phẩm.",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "url": null,
+        "cover": null
+      },
+      {
+        "id": 1358,
+        "title": "Lớp phủ nhựa và stearate – bền chắc, giữ hạt mài",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Lớp phủ nhựa và stearate cải tiến liên kết chắc các hạt mài oxit nhôm đã qua xử lý đặc biệt với đế vải polyamide, tăng khả năng chống mài mòn và hạn chế bong mất hạt.",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "url": null,
+        "cover": null
+      },
+      {
+        "id": 1359,
+        "title": "Đế lưới cải tiến – chống bít, gần như không bụi",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Khác với giấy nhám truyền thống chỉ có một số lỗ hút bụi cố định, vật liệu mài dạng lưới này có cấu trúc đế lưới cải tiến với hàng nghìn khe thoáng khí siêu nhỏ.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Thiết kế này giúp hạn chế bụi tích tụ, tăng khả năng chống bít và tạo môi trường làm việc gần như không bụi, lành mạnh hơn, đồng thời kéo dài độ bền của đĩa nhám.",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "url": null,
+        "cover": null
+      },
+      {
+        "id": 1360,
+        "title": "Đế gai dính – bám chắc, thay nhanh",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Được trang bị đế gai dính cường lực, vật liệu mài dạng lưới bám ổn định, không xê dịch khi vận hành ở tốc độ cao. Thiết kế thay nhanh giúp đổi đĩa nhám thuận tiện, nâng cao hiệu suất chà nhám tổng thể.",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "url": null,
+        "cover": null
+      },
+      {
+        "id": 1361,
+        "title": "Dải độ hạt rộng – tối ưu cho bóc vật liệu",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Có nhiều cấp độ hạt từ 80 đến 400, các đĩa nhám lưới này đáp ứng nhiều yêu cầu quy trình, từ bóc vật liệu mạnh đến chuẩn bị bề mặt có kiểm soát.",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "url": null,
+        "cover": null
+      },
+      {
+        "id": 1362,
+        "title": "Vật liệu mài dạng lưới tròn và vuông – tương thích với máy và dụng cụ cầm tay",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Có cả dạng đĩa lưới tròn và vuông, phù hợp với máy chà nhám quỹ đạo ngẫu nhiên cũng như dụng cụ chà nhám thủ công, linh hoạt cho nhiều ứng dụng khác nhau.",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "url": null,
+        "cover": null
+      }
+    ],
+    "help_centers": [],
+    "seo": {
+      "id": 7333,
+      "metaDescription": "Đĩa nhám lưới Gloris® với hạt oxit nhôm, khả năng hút bụi hiệu quả, chống bít nhám và nhiều lựa chọn độ hạt cho ô tô, kim loại, gỗ và tường.",
+      "metaRobots": null,
+      "canonicalURL": null,
+      "metaViewport": null,
+      "metaKeywords": "nhám lưới Gloris, đĩa nhám lưới, chà nhám hút bụi, nhám ô tô",
+      "metaTitle": "Nhám lưới Gloris® | Chà nhám hút bụi đa bề mặt",
+      "ogTitle": "Đĩa nhám lưới Gloris®",
+      "ogDescription": "Giải pháp chà nhám lưới hút bụi, chống bít nhám cho nhiều bề mặt và ứng dụng.",
+      "twitterTitle": "Đĩa nhám lưới Gloris®",
+      "twitterDescription": "Khám phá đĩa nhám lưới Gloris® với lực cắt ổn định và khả năng hút bụi hiệu quả.",
+      "twitterCard": "summary_large_image",
+      "hideFromSearch": false,
+      "focusKeyword": "đĩa nhám lưới",
+      "schemaType": "collection-page",
+      "metaImage": null,
+      "ogImage": null,
+      "twitterImage": null
+    }
+  },
+  {
+    "id": 144,
+    "documentId": "f7ycqsoih77ejxnq7cercjgu",
+    "createdAt": "2026-09-22T08:05:13.239Z",
+    "updatedAt": "2026-09-23T14:24:18.162Z",
+    "publishedAt": "2026-09-23T14:41:43.817Z",
+    "locale": "vi",
+    "heroTitle": "Matit sửa chữa thân xe Gloris®",
+    "heroSubtitle": "Bám dính tốt · Dễ chà nhám · Chống nứt",
+    "heroButton": null,
+    "heroButtonUrl": "2k putty base",
+    "aboutTItle": "Matit nền 2K Gloris®",
+    "aboutSubtitle": "Dùng sửa vết lõm, gỉ sét và trầy xước trên bề mặt kim loại và nhựa",
+    "aboutContent": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "Trong sửa chữa thân vỏ ô tô, kỹ thuật viên cần loại matit đáng tin cậy, đồng thời dễ thi công và chà nhám mịn. Dựa trên nhiều năm kinh nghiệm về vật liệu sửa chữa ô tô, chúng tôi giới thiệu Matit nền 2K, giải pháp ổn định và đáng tin cậy để sửa vết lõm, gỉ sét và trầy xước.",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "Với độ bám dính cao, không co ngót, dễ miết, chà nhám mịn và khả năng chống bít nhám, sản phẩm phù hợp với nền kim loại và một số bề mặt nhựa. Sản phẩm được sử dụng rộng rãi để sửa thân xe, trám vết lõm, phục hồi khu vực gỉ sét và làm phẳng bề mặt, giúp nâng cao hiệu quả sửa chữa và tạo bề mặt hoàn thiện mịn hơn.",
+            "type": "text"
+          }
+        ]
+      }
+    ],
+    "aboutButton": null,
+    "aboutButtonUrl": null,
+    "slug": "2k-putty-base",
+    "heroMedia": null,
+    "aboutCover": null,
+    "products": [],
+    "advantages": [
+      {
+        "id": 1363,
+        "title": "Thi công mượt · Dễ chà nhám",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Matit nhẹ, kết cấu mịn, tương thích với hầu hết hệ sơn. Dễ thi công và chà nhám, cho bề mặt không rỗ kim ở nhiều cấp độ hạt.",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "url": null,
+        "cover": null
+      },
+      {
+        "id": 1364,
+        "title": "Độ bám dính cao – Không co ngót",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Matit thân xe này bám chắc trên bề mặt nền và không co ngót. Hạn chế bong tróc hoặc tách lớp, duy trì độ ổn định trong quá trình chà nhám, sơn và sử dụng xe lâu dài.",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "url": null,
+        "cover": null
+      },
+      {
+        "id": 1365,
+        "title": "Đóng rắn nhanh, linh hoạt về thời điểm chà nhám",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Có thể tạo hình sau 15 phút và chà nhám sau 30 phút, giúp rút ngắn thời gian lao động; vẫn giữ kết cấu mềm, dễ chà nhám ngay cả khi để chậm 2–4 giờ.",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "url": null,
+        "cover": null
+      },
+      {
+        "id": 1366,
+        "title": "Độ bền tối đa – Chống nứt và cong vênh",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Được thiết kế để sử dụng bền lâu, loại matit này cho kết quả sửa chữa ổn định và có khả năng chống nứt, cong vênh theo thời gian.",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "url": null,
+        "cover": null
+      },
+      {
+        "id": 1367,
+        "title": "Chống bít giấy nhám – Tiết kiệm chi phí",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Được thiết kế để hạn chế giấy nhám bị bít do bụi matit, giúp kéo dài tuổi thọ vật liệu mài và giảm tổng chi phí vật tư.",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "url": null,
+        "cover": null
+      }
+    ],
+    "help_centers": [],
+    "seo": {
+      "id": 7334,
+      "metaDescription": "Matit nền 2K Gloris® có độ bám dính cao, dễ miết, chà nhám mịn và khô nhanh, phù hợp sửa vết lõm, gỉ sét và trầy xước trên kim loại và một số bề mặt nhựa.",
+      "metaRobots": null,
+      "canonicalURL": null,
+      "metaViewport": null,
+      "metaKeywords": "matit nền 2K, matit sửa chữa ô tô, matit thân xe Gloris, matit trám vết lõm",
+      "metaTitle": "Matit nền 2K Gloris® | Sửa chữa thân xe",
+      "ogTitle": "Matit nền 2K Gloris®",
+      "ogDescription": "Giải pháp matit 2K ổn định cho sửa chữa thân vỏ, trám vết lõm và làm phẳng bề mặt.",
+      "twitterTitle": "Matit nền 2K Gloris®",
+      "twitterDescription": "Tìm hiểu matit nền 2K Gloris® cho sửa chữa thân xe và chuẩn bị bề mặt.",
+      "twitterCard": "summary_large_image",
+      "hideFromSearch": false,
+      "focusKeyword": "matit nền 2K",
+      "schemaType": "collection-page",
+      "metaImage": null,
+      "ogImage": null,
+      "twitterImage": null
+    }
+  },
+  {
+    "id": 145,
+    "documentId": "rkdv2g5v2gexsvu6780yy2gx",
+    "createdAt": "2026-09-22T08:05:13.744Z",
+    "updatedAt": "2026-09-23T14:24:19.948Z",
+    "publishedAt": "2026-09-23T14:41:44.187Z",
+    "locale": "vi",
+    "heroTitle": "Hợp chất đánh bóng Gloris®",
+    "heroSubtitle": "Cắt hiệu quả · Làm sạch và phục hồi 5 trong 1 · Làm mịn bề mặt sơn",
+    "heroButton": null,
+    "heroButtonUrl": null,
+    "aboutTItle": "Hợp chất đánh bóng Gloris® 10A",
+    "aboutSubtitle": "Dành cho sơn ánh kim ô tô – chà nhám, sửa chữa và khôi phục độ bóng",
+    "aboutContent": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "Trong chăm sóc sơn ô tô, cả chuyên gia chăm sóc xe lẫn chủ xe đều muốn xử lý khuyết điểm nhanh chóng, đồng thời tăng độ bóng và bảo vệ bề mặt. Dựa trên nhiều năm kinh nghiệm đánh bóng ô tô, chúng tôi giới thiệu Hợp chất đánh bóng Gloris® 10A, được thiết kế để mài, phục hồi và đánh bóng bề mặt sơn ánh kim, tạo lớp hoàn thiện sáng và bóng.",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "Với công thức cắt nhanh và công nghệ làm sạch, phục hồi 5 trong 1, sản phẩm loại bỏ ôxy hóa, vết bẩn, vết xước nhỏ, khuyết điểm bề mặt và sáp cũ chỉ trong một bước, giúp rút ngắn thời gian thao tác và nâng cao hiệu quả quy trình. Trong quá trình đánh bóng, sản phẩm tạo lớp bảo vệ có đặc tính kỵ dầu và kỵ nước tốt, giúp duy trì độ bóng lâu hơn. Tương thích với nhiều loại lớp phủ, có thể sử dụng bằng tay hoặc máy, Hợp chất đánh bóng Gloris® 10A tạo bề mặt bóng mịn, đồng đều và bền lâu, phù hợp cho cả dịch vụ chăm sóc xe chuyên nghiệp lẫn sử dụng tại nhà.",
+            "type": "text"
+          }
+        ]
+      }
+    ],
+    "aboutButton": null,
+    "aboutButtonUrl": null,
+    "slug": "rubbing-compound-10a",
+    "heroMedia": null,
+    "aboutCover": null,
+    "products": [],
+    "advantages": [
+      {
+        "id": 1368,
+        "title": "Đánh bóng nhanh và hiệu quả",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Với công thức cắt nhanh, xi đánh bóng cắt nhanh này giúp xử lý an toàn và hiệu quả các khuyết điểm nhỏ trên sơn ô tô. Sản phẩm thực hiện nhanh các bước chà xóa, đánh bóng và hoàn thiện, rút ngắn đáng kể thời gian thao tác và nâng cao hiệu quả quy trình.",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "url": null,
+        "cover": null
+      },
+      {
+        "id": 1369,
+        "title": "Làm sạch và phục hồi 5 trong 1",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Xi đánh bóng ô tô này kết hợp khả năng xử lý của sản phẩm xóa vết xước và vết xoáy, giúp loại bỏ trong một bước tình trạng oxy hóa, vết bẩn cứng đầu, vết xước nhỏ, khuyết điểm bề mặt và sáp cũ còn sót lại. Bề mặt sơn trở nên sạch, mịn và trở về trạng thái ban đầu.",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "url": null,
+        "cover": null
+      },
+      {
+        "id": 1370,
+        "title": "Độ bóng bền lâu với đặc tính kỵ dầu và kỵ nước",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Trong quá trình đánh bóng, một lớp bảo vệ hình thành trên bề mặt, tạo đặc tính kỵ dầu và kỵ nước hiệu quả. Lớp này tăng độ bóng, duy trì vẻ sáng lâu dài và kéo dài độ bền của lớp sơn đã xử lý.",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "url": null,
+        "cover": null
+      },
+      {
+        "id": 1371,
+        "title": "Tương thích với nhiều loại sơn",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Phù hợp với nhiều loại lớp phủ ô tô, bao gồm sơn bóng, sơn mài và sơn men. Tương thích với nhiều dòng xe và tình trạng bề mặt sơn, thuận tiện cho cả thợ chuyên nghiệp lẫn người dùng cá nhân.",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "url": null,
+        "cover": null
+      },
+      {
+        "id": 1372,
+        "title": "Linh hoạt khi dùng bằng tay hoặc máy",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Có thể sử dụng bằng tay hoặc máy đánh bóng, thao tác êm, dễ kiểm soát và thích ứng với nhiều môi trường làm việc.",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "url": null,
+        "cover": null
+      },
+      {
+        "id": 1373,
+        "title": "Bề mặt mịn và bóng đẹp",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Sau khi đánh bóng, bề mặt sơn mượt như lụa và có độ bóng tự nhiên, sâu. Kết quả là diện mạo tươi mới như xe trưng bày, phù hợp cho dịch vụ chăm sóc xe chuyên nghiệp hoặc bảo dưỡng tại nhà bằng sáp ô tô.",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "url": null,
+        "cover": null
+      }
+    ],
+    "help_centers": [],
+    "seo": {
+      "id": 7335,
+      "metaDescription": "Hợp chất đánh bóng Gloris® 10A xử lý ôxy hóa, vết bẩn, xước nhỏ và sáp cũ, đồng thời tạo lớp bảo vệ giúp duy trì độ bóng cho sơn ánh kim ô tô.",
+      "metaRobots": null,
+      "canonicalURL": null,
+      "metaViewport": null,
+      "metaKeywords": "hợp chất đánh bóng 10A, đánh bóng sơn ô tô, xóa vết xước sơn xe, đánh bóng sơn ánh kim",
+      "metaTitle": "Hợp chất đánh bóng Gloris® 10A | Làm sạch 5 trong 1",
+      "ogTitle": "Hợp chất đánh bóng Gloris® 10A",
+      "ogDescription": "Giải pháp cắt nhanh, làm sạch và phục hồi sơn ánh kim ô tô trong một bước.",
+      "twitterTitle": "Hợp chất đánh bóng Gloris® 10A",
+      "twitterDescription": "Làm sạch và phục hồi bề mặt sơn ô tô với công thức đánh bóng 5 trong 1.",
+      "twitterCard": "summary_large_image",
+      "hideFromSearch": null,
+      "focusKeyword": "hợp chất đánh bóng 10A",
+      "schemaType": "collection-page",
+      "metaImage": null,
+      "ogImage": null,
+      "twitterImage": null
+    }
+  },
+  {
+    "id": 147,
+    "documentId": "hsoqdas5boj27j01r4kdqhyt",
+    "createdAt": "2026-09-22T08:05:14.895Z",
+    "updatedAt": "2026-09-23T14:24:19.112Z",
+    "publishedAt": "2026-09-23T14:41:44.911Z",
+    "locale": "vi",
+    "heroTitle": "Phim cách nhiệt ô tô lai gốm-kim loại",
+    "heroSubtitle": "Độ trong cao · Hỗ trợ giữ kính · Cản nhiệt",
+    "heroButton": null,
+    "heroButtonUrl": null,
+    "aboutTItle": "Phim cách nhiệt ô tô lai gốm-kim loại",
+    "aboutSubtitle": "结合陶瓷高效散热与金属强力太阳能阻隔技术",
+    "aboutContent": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "Phim cách nhiệt ô tô lai gốm-kim loại kết hợp hạt nano gốm với các lớp kim loại chính xác bằng công nghệ phún xạ magnetron tiên tiến. Phim kiểm soát năng lượng mặt trời hiệu năng cao này có khả năng cản nhiệt tốt, chống tia UV trên 99% và giữ tầm nhìn trong rõ mà không gây nhiễu tín hiệu. Được thiết kế để bền bỉ và tạo sự thoải mái khi lái xe, phim giúp khoang xe mát hơn, đồng thời tăng cường an toàn, riêng tư và khả năng bảo vệ lâu dài.",
+            "type": "text"
+          }
+        ]
+      }
+    ],
+    "aboutButton": null,
+    "aboutButtonUrl": null,
+    "slug": null,
+    "heroMedia": null,
+    "aboutCover": null,
+    "products": [],
+    "advantages": [
+      {
+        "id": 1381,
+        "title": "Công nghệ quang học composite gốm và kim loại tiên tiến",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Phim cách nhiệt ô tô lai gốm-kim loại của chúng tôi kết hợp hạt nano gốm với các lớp vi kim loại quý được chế tạo chính xác bằng công nghệ phún xạ magnetron tiên tiến. Cấu trúc cải tiến này kết hợp khả năng tản nhiệt tốt của vật liệu gốm với khả năng ngăn năng lượng mặt trời mạnh của kim loại, giúp kiểm soát nhiệt hiệu quả và duy trì hiệu năng lâu dài cho xe hiện đại.",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "url": null,
+        "cover": null
+      },
+      {
+        "id": 1382,
+        "title": "Độ trong quang học vượt trội",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Được thiết kế để lái xe an toàn trong nhiều điều kiện, phim cách nhiệt có độ trong cao này duy trì tầm nhìn tốt khi trời mưa, nắng gắt, tuyết phản chiếu ánh sáng và lúc chạng vạng. Ngay cả với màu phim tối hơn, tầm nhìn vẫn rõ và tự nhiên, không ảnh hưởng đến khả năng quan sát ban đêm.",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "url": null,
+        "cover": null
+      },
+      {
+        "id": 1383,
+        "title": "Khả năng cản nhiệt hiệu quả",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "So với phim nhuộm màu truyền thống, phim cách nhiệt này có thể đạt tỷ lệ cản tổng năng lượng mặt trời (TSER) lên đến 63%. Bằng cách phản xạ và ngăn nhiệt mặt trời, phim giúp giảm nhiệt độ trong khoang xe và cải thiện sự thoải mái khi lái.",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "url": null,
+        "cover": null
+      },
+      {
+        "id": 1384,
+        "title": "Bảo vệ khỏi tia hồng ngoại và tia UV",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Phim cách nhiệt ô tô này ngăn hơn 99% tia UV có hại, giúp bảo vệ người ngồi trong xe khỏi tác động của ánh nắng, đồng thời hạn chế nội thất bạc màu và lão hóa.",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "url": null,
+        "cover": null
+      },
+      {
+        "id": 1385,
+        "title": "Không gây nhiễu tín hiệu",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Cấu trúc phim tiên tiến tương thích với các thiết bị điện tử trên xe hiện đại, không gây nhiễu tín hiệu radio, di động, Bluetooth hoặc Wi-Fi trong xe, giúp kết nối luôn ổn định và liền mạch.",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "url": null,
+        "cover": null
+      },
+      {
+        "id": 1386,
+        "title": "Tăng cường sự riêng tư",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Thiết kế phim màu giảm tầm nhìn từ bên ngoài nhưng vẫn giữ tầm nhìn rõ ràng từ trong xe, tăng sự riêng tư cho người lái và hành khách.",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "url": null,
+        "cover": null
+      },
+      {
+        "id": 1387,
+        "title": "An toàn, giữ mảnh kính khi vỡ",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Phim giúp gia cố bề mặt kính và giữ các mảnh vỡ kết dính với nhau khi xảy ra va đập, giảm nguy cơ chấn thương do kính vỡ.",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "url": null,
+        "cover": null
+      },
+      {
+        "id": 1388,
+        "title": "Lắp đặt dễ dàng với công nghệ co nhiệt 4 chiều",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Công nghệ co nhiệt bốn chiều tiên tiến giúp phim dễ dàng ôm theo các bề mặt kính ô tô cong. Điều này giảm đáng kể độ khó khi lắp đặt và lượng vật liệu hao hụt, phù hợp với thợ lắp đặt chuyên nghiệp.",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "url": null,
+        "cover": null
+      },
+      {
+        "id": 1389,
+        "title": "Độ bền lâu dài",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Được thiết kế cho hiệu năng ô tô lâu dài, phim có độ ổn định kết cấu và độ bền màu cao. Sản phẩm được bảo hành 8 năm để mang lại khả năng bảo vệ đáng tin cậy.",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "url": null,
+        "cover": null
+      }
+    ],
+    "help_centers": [],
+    "seo": {
+      "id": 7337,
+      "metaDescription": "Phim lai gốm-kim loại Gloris® ứng dụng công nghệ phún xạ magnetron, cản nhiệt hiệu quả, chống tia UV trên 99% và giữ tín hiệu liên lạc ổn định.",
+      "metaRobots": null,
+      "canonicalURL": null,
+      "metaViewport": null,
+      "metaKeywords": "phim cách nhiệt lai gốm kim loại, phim cách nhiệt ô tô, phim cản nhiệt, phim chống tia UV",
+      "metaTitle": "Phim cách nhiệt ô tô lai gốm-kim loại | Gloris",
+      "ogTitle": "Phim cách nhiệt ô tô lai gốm-kim loại Gloris®",
+      "ogDescription": "Tăng sự thoải mái khi lái xe với phim cách nhiệt ô tô lai gốm-kim loại có độ trong cao và khả năng cản nhiệt.",
+      "twitterTitle": "Phim cách nhiệt lai gốm-kim loại Gloris®",
+      "twitterDescription": "Phim cách nhiệt ô tô lai gốm-kim loại giúp cản nhiệt, chống UV và duy trì độ trong.",
+      "twitterCard": "summary_large_image",
+      "hideFromSearch": false,
+      "focusKeyword": "phim cách nhiệt ô tô lai gốm kim loại",
+      "schemaType": "collection-page",
+      "metaImage": null,
+      "ogImage": null,
+      "twitterImage": null
+    }
+  },
+  {
+    "id": 148,
+    "documentId": "fdjy6yvs3kna1znmcj24y293",
+    "createdAt": "2026-09-22T08:05:14.276Z",
+    "updatedAt": "2026-09-24T00:16:11.624Z",
+    "publishedAt": "2026-09-24T00:16:12.039Z",
+    "locale": "vi",
+    "heroTitle": "Hợp chất đánh bóng Gloris®",
+    "heroSubtitle": "Cắt nhanh · Sửa chữa hiệu quả · Khôi phục độ bóng như gương",
+    "heroButton": null,
+    "heroButtonUrl": null,
+    "aboutTItle": "Sáp đánh bóng Mirror Glaze 10C Gloris®",
+    "aboutSubtitle": "Dành cho sơn ô tô – xử lý vết xước xoáy và vệt hologram, tạo bề mặt bóng như gương",
+    "aboutContent": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "Trong chăm sóc sơn ô tô, cả chuyên gia chăm sóc xe lẫn chủ xe đều muốn loại bỏ khuyết điểm, khôi phục độ trong và độ bóng như gương. Dựa trên nhiều năm kinh nghiệm đánh bóng ô tô, chúng tôi giới thiệu Sáp đánh bóng Mirror Glaze 10C, được thiết kế để hoàn thiện chính xác bề mặt sơn xe.",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "Được pha chế với hạt mài tinh, sản phẩm nhanh chóng loại bỏ vết xước xoáy, vệt hologram và vết xước chà nhám mịn, đồng thời tinh chỉnh bề mặt sơn để tạo nền lý tưởng trước khi phủ sáp hoặc lớp bảo vệ. Công thức không chứa silicone và sáp giúp bề mặt sạch, tương thích với nhiều loại lớp phủ. Trong quá trình đánh bóng, sản phẩm tạo lớp bảo vệ có đặc tính kỵ dầu và kỵ nước tốt, giúp duy trì độ bóng lâu hơn. Có thể sử dụng bằng tay hoặc máy, Mirror Glaze 10C tạo bề mặt bóng như gương, mịn đều và bền lâu.",
+            "type": "text"
+          }
+        ]
+      }
+    ],
+    "aboutButton": null,
+    "aboutButtonUrl": null,
+    "slug": null,
+    "heroMedia": null,
+    "aboutCover": null,
+    "products": [],
+    "advantages": [
+      {
+        "id": 1390,
+        "title": "Xi đánh bóng hoàn thiện chính xác – bề mặt sáng như gương",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Khác với sản phẩm đánh bóng thông thường chỉ làm tăng độ bóng bề mặt, xi hoàn thiện này sử dụng hạt mài tinh để nhanh chóng xử lý các vết xoáy nhỏ hoặc vệt hologram mà không để lại màn mờ trên sơn ô tô. Sản phẩm tạo độ bóng trong, sâu và như gương.",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "url": null,
+        "cover": null
+      },
+      {
+        "id": 1391,
+        "title": "Loại bỏ hiệu quả vết chà nhám mịn",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Được thiết kế để loại bỏ vết chà nhám từ cấp hạt 1000 trở lên, sản phẩm làm mịn bề mặt sơn, tạo vẻ ngoài đồng đều; phù hợp làm bước cuối trong quy trình dùng xi đánh bóng tinh và glaze hoàn thiện.",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "url": null,
+        "cover": null
+      },
+      {
+        "id": 1392,
+        "title": "Công thức an toàn, không silicone và sáp",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Không chứa dầu silicone hoặc sáp, giúp bề mặt sơn sạch và tương thích hoàn toàn với các công đoạn tiếp theo như phủ coating, chất bảo vệ bề mặt hoặc sáp.",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "url": null,
+        "cover": null
+      },
+      {
+        "id": 1393,
+        "title": "Độ bóng bền lâu với đặc tính kỵ dầu và kỵ nước",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Trong quá trình đánh bóng, một lớp bảo vệ hình thành trên bề mặt, tạo đặc tính kỵ dầu và kỵ nước hiệu quả. Lớp này tăng độ bóng, duy trì vẻ sáng lâu dài và kéo dài độ bền của lớp sơn đã xử lý.",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "url": null,
+        "cover": null
+      },
+      {
+        "id": 1394,
+        "title": "Tương thích với nhiều loại sơn",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Phù hợp với nhiều loại lớp phủ ô tô, bao gồm sơn bóng, sơn mài và sơn men. Tương thích với nhiều dòng xe và tình trạng bề mặt sơn, thuận tiện cho cả thợ chuyên nghiệp lẫn người dùng cá nhân.",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "url": null,
+        "cover": null
+      },
+      {
+        "id": 1395,
+        "title": "Dễ sử dụng – linh hoạt khi đánh bóng bằng tay hoặc máy",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Có thể sử dụng bằng tay hoặc máy đánh bóng, thao tác êm, dễ kiểm soát và thích ứng với nhiều môi trường làm việc.",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "url": null,
+        "cover": null
+      },
+      {
+        "id": 1396,
+        "title": "Làm mới bề mặt – mịn màng, bóng đẹp",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Sau khi đánh bóng, bề mặt sơn mượt như lụa và có độ bóng tự nhiên, sâu. Kết quả là diện mạo tươi mới như xe trưng bày, phù hợp cho dịch vụ chăm sóc xe chuyên nghiệp hoặc bảo dưỡng tại nhà bằng sáp ô tô.",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "url": null,
+        "cover": null
+      }
+    ],
+    "help_centers": [],
+    "seo": {
+      "id": 7371,
+      "metaDescription": "Mirror Glaze 10C giúp xử lý vết xước xoáy, hologram và vết chà nhám mịn, đồng thời tạo lớp bảo vệ kỵ dầu, kỵ nước và bề mặt bóng như gương.",
+      "metaRobots": null,
+      "canonicalURL": null,
+      "metaViewport": null,
+      "metaKeywords": "Mirror Glaze 10C, sáp đánh bóng ô tô, xử lý hologram, xóa vết xước xoáy, đánh bóng sơn xe",
+      "metaTitle": "Sáp đánh bóng Mirror Glaze 10C Gloris®",
+      "ogTitle": "Mirror Glaze 10C | Sáp đánh bóng ô tô Gloris®",
+      "ogDescription": "Giải pháp hoàn thiện sơn ô tô giúp loại bỏ vết xước mịn và khôi phục độ bóng như gương.",
+      "twitterTitle": "Xi đánh bóng hoàn thiện 10C | Gloris®",
+      "twitterDescription": "Xử lý vết xước xoáy và khôi phục bề mặt sơn ô tô sáng bóng với Mirror Glaze 10C.",
+      "twitterCard": "summary_large_image",
+      "hideFromSearch": false,
+      "focusKeyword": "sáp đánh bóng ô tô",
+      "schemaType": "collection-page",
+      "metaImage": null,
+      "ogImage": null,
+      "twitterImage": null
+    }
+  }
+]

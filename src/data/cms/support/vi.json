@@ -1,0 +1,56 @@
+{
+  "id": 40,
+  "documentId": "nmn94k1ha2txu7zyk6fco4aq",
+  "title": "Trung Tâm Hỗ Trợ Kỹ Thuật & Dịch Vụ Khách Hàng",
+  "slug": "support",
+  "createdAt": "2026-09-22T08:05:41.418Z",
+  "updatedAt": "2026-09-24T00:16:12.644Z",
+  "publishedAt": "2026-09-24T00:16:12.980Z",
+  "locale": "vi",
+  "module": [
+    {
+      "id": 175,
+      "title": "Tài liệu tải xuống",
+      "slug": "download",
+      "sort": 0,
+      "url": "/support/download",
+      "cover": null
+    },
+    {
+      "id": 176,
+      "title": "Trung tâm trợ giúp",
+      "slug": "help-center",
+      "sort": 1,
+      "url": "/support/help",
+      "cover": null
+    },
+    {
+      "id": 177,
+      "title": "Đào tạo",
+      "slug": "training",
+      "sort": 2,
+      "url": "/support/training",
+      "cover": null
+    }
+  ],
+  "seo": {
+    "id": 7372,
+    "metaDescription": "Truy cập bảng dữ liệu sản phẩm, hướng dẫn ứng dụng và câu chuyện thực tế. Trang hỗ trợ giúp khách hàng B2B toàn cầu lựa chọn và sử dụng hiệu quả các sản phẩm xử lý bề mặt ô tô.",
+    "metaRobots": null,
+    "canonicalURL": null,
+    "metaViewport": null,
+    "metaKeywords": "dịch vụ khách hàng，hướng dẫn ứng dụng，hỗ trợ khách hàng",
+    "metaTitle": "Hỗ trợ và tài nguyên | Hướng dẫn xử lý bề mặt ô tô và tài liệu tải xuống",
+    "ogTitle": "Hỗ trợ và tài nguyên | Hướng dẫn xử lý bề mặt ô tô và tài liệu tải xuống",
+    "ogDescription": "Truy cập bảng dữ liệu sản phẩm, hướng dẫn ứng dụng và câu chuyện thực tế. Trang hỗ trợ giúp khách hàng B2B toàn cầu lựa chọn và sử dụng hiệu quả các sản phẩm xử lý bề mặt ô tô.",
+    "twitterTitle": "Hỗ trợ và tài nguyên | Hướng dẫn xử lý bề mặt ô tô và tài liệu tải xuống",
+    "twitterDescription": "Truy cập bảng dữ liệu sản phẩm, hướng dẫn ứng dụng và câu chuyện thực tế. Trang hỗ trợ giúp khách hàng B2B toàn cầu lựa chọn và sử dụng hiệu quả các sản phẩm xử lý bề mặt ô tô.",
+    "twitterCard": "summary_large_image",
+    "hideFromSearch": false,
+    "focusKeyword": "xử lý bề mặt ô tô，dịch vụ khách hàng，hướng dẫn ứng dụng，hỗ trợ khách hàng",
+    "schemaType": "collection-page",
+    "metaImage": null,
+    "ogImage": null,
+    "twitterImage": null
+  }
+}

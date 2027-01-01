@@ -1,0 +1,479 @@
+{
+  "id": 413,
+  "documentId": "yl5adtyf154wsbnvh5ilxy6c",
+  "createdAt": "2026-04-19T00:21:47.372Z",
+  "updatedAt": "2026-12-29T05:47:27.860Z",
+  "publishedAt": "2026-12-29T05:47:28.388Z",
+  "locale": "ja",
+  "key": "main_header",
+  "title": "メインヘッダーナビゲーション",
+  "description": "サイトヘッダーの主要ナビゲーション",
+  "isActive": true,
+  "version": 2,
+  "maxDepth": 3,
+  "cacheTtlSeconds": 300,
+  "items": [
+    {
+      "order": 1,
+      "id": 487,
+      "label": "製品",
+      "linkType": "internal",
+      "internalPath": "/products",
+      "externalUrl": null,
+      "openInNewTab": false,
+      "visible": true,
+      "children": [
+        {
+          "order": 1,
+          "id": 1637,
+          "label": "研磨紙",
+          "linkType": "internal",
+          "internalPath": "/products/sand-paper",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 1,
+              "id": 2467,
+              "label": "フィルムサンディングディスク",
+              "linkType": "internal",
+              "internalPath": "/products/film-sanding-disc",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 2,
+              "id": 2468,
+              "label": "サンディングメッシュ",
+              "linkType": "internal",
+              "internalPath": "products/sanding-mesh/sanding-mesh-sheets/",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 3,
+              "id": 2469,
+              "label": "サンディングスポンジ",
+              "linkType": "internal",
+              "internalPath": "/products/sanding-sponges",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 4,
+              "id": 2470,
+              "label": "ファインサンディング",
+              "linkType": "internal",
+              "internalPath": "/products/fine-sanding/fine-water-sand-sheets-a430",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 2,
+          "id": 1638,
+          "label": "ボディパテ",
+          "linkType": "internal",
+          "internalPath": "/products/body-fillers",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 0,
+              "id": 2471,
+              "label": "2K パテベース",
+              "linkType": "internal",
+              "internalPath": "/products/body-fillers/2k-putty-base",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 3,
+          "id": 1639,
+          "label": "ポリッシングコンパウンド",
+          "linkType": "internal",
+          "internalPath": "/products/polishing-compound",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 0,
+              "id": 2472,
+              "label": "ラビングコンパウンド 10A",
+              "linkType": "internal",
+              "internalPath": "/products/polishing-compound/rubbing-compound-10a",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 0,
+              "id": 2473,
+              "label": "フィニッシュポリッシュ 10C",
+              "linkType": "internal",
+              "internalPath": "/products/polishing-compound/mirror-glaze-wax-10C",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 4,
+          "id": 1640,
+          "label": "自動車用ウィンドウフィルム",
+          "linkType": "internal",
+          "internalPath": "/products/automotive-window-film",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 1,
+              "id": 2474,
+              "label": "セラミックウィンドウフィルム",
+              "linkType": "internal",
+              "internalPath": "/products/automotive-window-film/ceramic-automotive-window-film",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 2,
+              "id": 2475,
+              "label": "ハイブリッド（メタル＋セラミック）ウィンドウフィルム",
+              "linkType": "internal",
+              "internalPath": "/products/automotive-window-film/hybrid-automotive-Window-film",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 3,
+              "id": 2476,
+              "label": "メタリックウィンドウフィルム",
+              "linkType": "internal",
+              "internalPath": "/products/automotive-window-film/metallic-automotive-window-film",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 5,
+          "id": 1641,
+          "label": "ペイントプロテクションフィルム",
+          "linkType": "internal",
+          "internalPath": "/products/paint-protection-film",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 1,
+              "id": 2477,
+              "label": "TPU PPF",
+              "linkType": "internal",
+              "internalPath": "/products/paint-protection-film/tpu-paint-protection-film",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 6,
+          "id": 1632,
+          "label": "主要ブランド",
+          "linkType": "internal",
+          "internalPath": "/top-brands",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": false,
+          "children": []
+        },
+        {
+          "order": 6,
+          "id": 1642,
+          "label": "クリアコート",
+          "linkType": "internal",
+          "internalPath": "/products/clear-coat",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 3,
+              "id": 2478,
+              "label": "高性能シンナー",
+              "linkType": "internal",
+              "internalPath": "/products/clear-coat/high-performance-thinner",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 2,
+              "id": 2479,
+              "label": "超速乾2液型自動車用クリヤーコート 1190",
+              "linkType": "internal",
+              "internalPath": "/products/clear-coat/cho-sokkan-2k-jidosha-clear-coat-1190",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "id": 486,
+      "label": "ソリューション",
+      "linkType": "internal",
+      "internalPath": "/solutions",
+      "externalUrl": null,
+      "openInNewTab": false,
+      "visible": true,
+      "children": []
+    },
+    {
+      "order": 3,
+      "id": 488,
+      "label": "サポート",
+      "linkType": "internal",
+      "internalPath": "/support",
+      "externalUrl": null,
+      "openInNewTab": false,
+      "visible": true,
+      "children": [
+        {
+          "order": 1,
+          "id": 1643,
+          "label": "ダウンロード",
+          "linkType": "internal",
+          "internalPath": "/support/download",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 0,
+              "id": 2480,
+              "label": "技術資料",
+              "linkType": "internal",
+              "internalPath": "/support/download/technical-documents",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 0,
+              "id": 2481,
+              "label": "パンフレット",
+              "linkType": "internal",
+              "internalPath": "/support/download/brochures",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 2,
+          "id": 1644,
+          "label": "ヘルプセンター",
+          "linkType": "internal",
+          "internalPath": "/help",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 1,
+              "id": 2482,
+              "label": "選定ガイド",
+              "linkType": "internal",
+              "internalPath": "/help/selection-guide",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 2,
+              "id": 2483,
+              "label": "施工・取り付け",
+              "linkType": "internal",
+              "internalPath": "/help/application-process",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 3,
+              "id": 2484,
+              "label": "トラブルシューティング・メンテナンス",
+              "linkType": "internal",
+              "internalPath": "/help/troubleshooting-care",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 3,
+          "id": 1633,
+          "label": "ソリューション",
+          "linkType": "internal",
+          "internalPath": "/solutions",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": []
+        },
+        {
+          "order": 4,
+          "id": 1634,
+          "label": "カスタマーサービス",
+          "linkType": "internal",
+          "internalPath": "/support/customer-service",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "id": 489,
+      "label": "会社情報",
+      "linkType": "internal",
+      "internalPath": "/about",
+      "externalUrl": null,
+      "openInNewTab": false,
+      "visible": true,
+      "children": [
+        {
+          "order": 1,
+          "id": 1645,
+          "label": "会社情報",
+          "linkType": "internal",
+          "internalPath": "/about",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 0,
+              "id": 2485,
+              "label": "ブランドストーリー",
+              "linkType": "internal",
+              "internalPath": "/about/insights/news/brand-story",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 0,
+              "id": 2486,
+              "label": "生産拠点",
+              "linkType": "internal",
+              "internalPath": "/about/insights/news/our-factory",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 0,
+              "id": 2487,
+              "label": "販売代理店募集",
+              "linkType": "internal",
+              "internalPath": "/about/dealer",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 2,
+          "id": 1646,
+          "label": "インサイト",
+          "linkType": "internal",
+          "internalPath": "/about/insights",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 0,
+              "id": 2488,
+              "label": "ニュース",
+              "linkType": "internal",
+              "internalPath": "/about/insights/news",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 0,
+              "id": 2489,
+              "label": "導入事例",
+              "linkType": "internal",
+              "internalPath": "/about/insights/application-cases",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 0,
+              "id": 2490,
+              "label": "市場トレンド",
+              "linkType": "internal",
+              "internalPath": "/about/insights/market-trends",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 3,
+          "id": 1635,
+          "label": "動画",
+          "linkType": "internal",
+          "internalPath": "/about/videos",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": []
+        },
+        {
+          "order": 4,
+          "id": 1636,
+          "label": "お問い合わせ",
+          "linkType": "internal",
+          "internalPath": "/support/customer-service",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": []
+        }
+      ]
+    }
+  ]
+}

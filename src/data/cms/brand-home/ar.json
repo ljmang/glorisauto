@@ -1,0 +1,40 @@
+{
+  "id": 7,
+  "documentId": "b849py8ckelinc53zxo0wg3s",
+  "title": "Top Brands",
+  "slug": "top-brands",
+  "createdAt": "2026-02-15T14:24:55.771Z",
+  "updatedAt": "2026-04-21T16:20:09.244Z",
+  "publishedAt": "2026-04-21T16:20:09.271Z",
+  "locale": null,
+  "module": [
+    {
+      "id": 138,
+      "title": "Film Master",
+      "slug": "film-master",
+      "sort": 0,
+      "url": "top-brands/film-master",
+      "cover": null
+    }
+  ],
+  "seo": {
+    "id": 3687,
+    "metaDescription": "Top Brands",
+    "metaRobots": null,
+    "canonicalURL": null,
+    "metaViewport": null,
+    "metaKeywords": "top brands",
+    "metaTitle": "Top Brands",
+    "ogTitle": "Top Brands",
+    "ogDescription": "Top Brands",
+    "twitterTitle": "Top Brands",
+    "twitterDescription": "Top Brands",
+    "twitterCard": "summary_large_image",
+    "hideFromSearch": false,
+    "focusKeyword": "Top Brands",
+    "schemaType": "collection-page",
+    "metaImage": null,
+    "ogImage": null,
+    "twitterImage": null
+  }
+}

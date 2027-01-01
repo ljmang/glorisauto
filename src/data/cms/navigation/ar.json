@@ -1,0 +1,479 @@
+{
+  "id": 414,
+  "documentId": "yl5adtyf154wsbnvh5ilxy6c",
+  "createdAt": "2026-04-21T13:49:12.424Z",
+  "updatedAt": "2026-12-29T05:47:30.854Z",
+  "publishedAt": "2026-12-29T05:47:31.336Z",
+  "locale": "ar",
+  "key": "main_header",
+  "title": "التنقل الرئيسي للرأس",
+  "description": "التنقل الأساسي لموقع الويب للرأس",
+  "isActive": true,
+  "version": 2,
+  "maxDepth": 3,
+  "cacheTtlSeconds": 300,
+  "items": [
+    {
+      "order": 1,
+      "id": 495,
+      "label": "منتجات",
+      "linkType": "internal",
+      "internalPath": "/products",
+      "externalUrl": null,
+      "openInNewTab": false,
+      "visible": true,
+      "children": [
+        {
+          "order": 1,
+          "id": 1667,
+          "label": "ورق الصنفرة",
+          "linkType": "internal",
+          "internalPath": "/products/sand-paper",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 1,
+              "id": 2515,
+              "label": "أقراص صنفرة الفيلم",
+              "linkType": "internal",
+              "internalPath": "/products/film-sanding-disc",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 2,
+              "id": 2516,
+              "label": "شبكة الصنفرة",
+              "linkType": "internal",
+              "internalPath": "products/sanding-mesh/sanding-mesh-sheets/",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 3,
+              "id": 2517,
+              "label": "إسفنج الصنفرة",
+              "linkType": "internal",
+              "internalPath": "/products/sanding-sponges",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 4,
+              "id": 2518,
+              "label": "الصنفرة الدقيقة",
+              "linkType": "internal",
+              "internalPath": "/products/fine-sanding/fine-water-sand-sheets-a430",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 2,
+          "id": 1668,
+          "label": "معجون الهيكل",
+          "linkType": "internal",
+          "internalPath": "/products/body-fillers",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 0,
+              "id": 2519,
+              "label": "قاعدة معجون 2K",
+              "linkType": "internal",
+              "internalPath": "/products/body-fillers/2k-putty-base",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 3,
+          "id": 1669,
+          "label": "مركبات التلميع",
+          "linkType": "internal",
+          "internalPath": "/products/polishing-compound",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 0,
+              "id": 2520,
+              "label": "مركب الفرك 10A",
+              "linkType": "internal",
+              "internalPath": "/products/polishing-compound/rubbing-compound-10a",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 0,
+              "id": 2521,
+              "label": "ملمع نهائي 10C",
+              "linkType": "internal",
+              "internalPath": "/products/polishing-compound/mirror-glaze-wax-10C",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 4,
+          "id": 1670,
+          "label": "أفلام نوافذ السيارات",
+          "linkType": "internal",
+          "internalPath": "/products/automotive-window-film",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 1,
+              "id": 2522,
+              "label": "فيلم نوافذ سيراميكي",
+              "linkType": "internal",
+              "internalPath": "/products/automotive-window-film/ceramic-automotive-window-film",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 2,
+              "id": 2523,
+              "label": "فيلم نوافذ هجين (معدن + سيراميك)",
+              "linkType": "internal",
+              "internalPath": "/products/automotive-window-film/hybrid-automotive-Window-film",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 3,
+              "id": 2524,
+              "label": "فيلم نوافذ معدني",
+              "linkType": "internal",
+              "internalPath": "/products/automotive-window-film/metallic-automotive-window-film",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 5,
+          "id": 1671,
+          "label": "أفلام حماية الطلاء",
+          "linkType": "internal",
+          "internalPath": "/products/paint-protection-film",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 1,
+              "id": 2525,
+              "label": "TPU PPF",
+              "linkType": "internal",
+              "internalPath": "/products/paint-protection-film/tpu-paint-protection-film",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 6,
+          "id": 1662,
+          "label": "Top Brands",
+          "linkType": "internal",
+          "internalPath": "/top-brands",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": false,
+          "children": []
+        },
+        {
+          "order": 6,
+          "id": 1672,
+          "label": "الطلاء الشفاف",
+          "linkType": "internal",
+          "internalPath": "/products/clear-coat",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 3,
+              "id": 2526,
+              "label": "مخفف عالي الأداء",
+              "linkType": "internal",
+              "internalPath": "/products/clear-coat/high-performance-thinner",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 2,
+              "id": 2527,
+              "label": "ورنيش سيارات ثنائي المكوّن سريع الجفاف 1190",
+              "linkType": "internal",
+              "internalPath": "/products/clear-coat/varnish-automotive-2k-ultra-fast-dry-1190",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "id": 494,
+      "label": "الحلول",
+      "linkType": "internal",
+      "internalPath": "/solutions",
+      "externalUrl": null,
+      "openInNewTab": false,
+      "visible": true,
+      "children": []
+    },
+    {
+      "order": 3,
+      "id": 496,
+      "label": "يدعم",
+      "linkType": "internal",
+      "internalPath": "/support",
+      "externalUrl": null,
+      "openInNewTab": false,
+      "visible": true,
+      "children": [
+        {
+          "order": 1,
+          "id": 1673,
+          "label": "تنزيل الملفات",
+          "linkType": "internal",
+          "internalPath": "/support/download",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 0,
+              "id": 2528,
+              "label": "المستندات الفنية",
+              "linkType": "internal",
+              "internalPath": "/support/download/technical-documents",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 0,
+              "id": 2529,
+              "label": "الكتيبات",
+              "linkType": "internal",
+              "internalPath": "/support/download/brochures",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 2,
+          "id": 1674,
+          "label": "مركز المساعدة",
+          "linkType": "internal",
+          "internalPath": "/help",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 1,
+              "id": 2530,
+              "label": "دليل الاختيار",
+              "linkType": "internal",
+              "internalPath": "/help/selection-guide",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 2,
+              "id": 2531,
+              "label": "عملية التطبيق",
+              "linkType": "internal",
+              "internalPath": "/help/application-process",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 3,
+              "id": 2532,
+              "label": "استكشاف الأخطاء والعناية",
+              "linkType": "internal",
+              "internalPath": "/help/troubleshooting-care",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 3,
+          "id": 1663,
+          "label": "الحلول",
+          "linkType": "internal",
+          "internalPath": "/solutions",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": []
+        },
+        {
+          "order": 4,
+          "id": 1664,
+          "label": "خدمة العملاء",
+          "linkType": "internal",
+          "internalPath": "/support/customer-service",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "id": 497,
+      "label": "عن",
+      "linkType": "internal",
+      "internalPath": "/about",
+      "externalUrl": null,
+      "openInNewTab": false,
+      "visible": true,
+      "children": [
+        {
+          "order": 1,
+          "id": 1675,
+          "label": "عن",
+          "linkType": "internal",
+          "internalPath": "/about",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 0,
+              "id": 2533,
+              "label": "قصة العلامة التجارية",
+              "linkType": "internal",
+              "internalPath": "/about/insights/news/brand-story",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 0,
+              "id": 2534,
+              "label": "قاعدة الإنتاج",
+              "linkType": "internal",
+              "internalPath": "/about/insights/news/our-factory",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 0,
+              "id": 2535,
+              "label": "كن وكيلنا",
+              "linkType": "internal",
+              "internalPath": "/about/dealer",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 2,
+          "id": 1676,
+          "label": "الرؤى",
+          "linkType": "internal",
+          "internalPath": "/about/insights",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 0,
+              "id": 2536,
+              "label": "أخبار",
+              "linkType": "internal",
+              "internalPath": "/about/insights/news",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 0,
+              "id": 2537,
+              "label": "حالات التطبيق",
+              "linkType": "internal",
+              "internalPath": "/about/insights/application-cases",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 0,
+              "id": 2538,
+              "label": "اتجاهات السوق",
+              "linkType": "internal",
+              "internalPath": "/about/insights/market-trends",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 3,
+          "id": 1665,
+          "label": "فيديو",
+          "linkType": "internal",
+          "internalPath": "/about/videos",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": []
+        },
+        {
+          "order": 4,
+          "id": 1666,
+          "label": "اتصل بنا",
+          "linkType": "internal",
+          "internalPath": "/support/customer-service",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": []
+        }
+      ]
+    }
+  ]
+}

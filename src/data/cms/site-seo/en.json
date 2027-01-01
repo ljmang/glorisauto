@@ -1,0 +1,71 @@
+{
+  "id": 39,
+  "documentId": "sj6uyiiz72vwtvyqozan00m0",
+  "siteName": "Gloris Auto",
+  "siteUrl": "https://www.glorisauto.com",
+  "defaultTitle": "Gloris Auto",
+  "titleTemplate": "%s | Gloris Auto",
+  "defaultDescription": "Gloris Auto provides automotive refinishing solutions, abrasives, technical support, and product resources.",
+  "defaultRobots": "index,follow",
+  "companyName": "Gloris Auto",
+  "contactEmail": "sales@glorisauto.com",
+  "contactPhone": "+86 19128973352",
+  "address": "46W5+G8 Baiyun, Guangzhou, Guangdong Province, China, 510168",
+  "defaultLocale": "en",
+  "supportedLocales": [
+    "en",
+    "zh-cn",
+    "ja",
+    "ar",
+    "es"
+  ],
+  "googleVerification": null,
+  "bingVerification": null,
+  "createdAt": "2026-04-04T18:06:13.281Z",
+  "updatedAt": "2026-09-15T07:49:32.187Z",
+  "publishedAt": "2026-09-15T07:49:32.659Z",
+  "locale": "en",
+  "contactWhatsapp": null,
+  "contactWhatsappLabel": "WhatsApp",
+  "contactChatLabel": "Chat Now",
+  "addressTitle": "Address",
+  "googleMaps": "https://www.google.com/maps?q=23.1463,113.2057",
+  "mapLinkLabel": "View on Google Map",
+  "mapEmbedTitle": "Gloris location map",
+  "defaultShareImage": null,
+  "companyLogo": null,
+  "sameAsLinks": [
+    {
+      "id": 263,
+      "label": "Facebook",
+      "url": "https://www.facebook.com/share/1B1sp6u6gY/"
+    },
+    {
+      "id": 264,
+      "label": "YouTube",
+      "url": "https://www.youtube.com/@haoyuanwang-v7f"
+    }
+  ],
+  "productsCollectionPage": {
+    "id": 160,
+    "heading": "Automotive Refinishing Products",
+    "seoTitle": "Automotive Refinishing Products | Gloris",
+    "seoDescription": "Explore Gloris automotive refinishing products, including sandpaper, body fillers, clear coats, polishing products, window films and PPF for various repair needs.",
+    "intro": "Gloris offers a complete range of automotive refinishing products for surface preparation, body repair, painting, polishing and paint protection."
+  },
+  "helpCenterCollectionPage": {
+    "id": 161,
+    "heading": "Help Center",
+    "seoTitle": "Automotive Refinishing Help Center | FAQs & Application Guides",
+    "seoDescription": "Find practical answers on abrasive selection, putty sanding windows, polishing steps, window film performance, and PPF care with Gloris help articles and support guides.",
+    "intro": "Use this help center to compare products, troubleshoot finish problems, and move faster from selection to application. Browse by topic or jump in from the product that matches your workflow."
+  },
+  "insightsCollectionPage": {
+    "id": 162,
+    "heading": "Insights",
+    "seoTitle": "Automotive Refinish Insights | Tech Talk & Market Trends",
+    "seoDescription": "Read the latest Gloris insights on automotive refinishing technology, market trends, repair workflow optimization, window film, and paint protection solutions.",
+    "intro": "Insights brings together current articles on repair process improvement, material selection, market direction, and surface care trends. It is the content hub for distributors, body shops, and aftermarket operators who want practical context beyond product specs."
+  },
+  "solutionsCollectionPage": null
+}

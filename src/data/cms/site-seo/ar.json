@@ -1,0 +1,80 @@
+{
+  "id": 33,
+  "documentId": "sj6uyiiz72vwtvyqozan00m0",
+  "siteName": "جلوريس أوتو",
+  "siteUrl": "https://www.glorisauto.com",
+  "defaultTitle": "جلوريس أوتو",
+  "titleTemplate": "%s | جلوريس أوتو",
+  "defaultDescription": "توفر Gloris Auto حلول إعادة طلاء السيارات والمواد الكاشطة والدعم الفني وموارد المنتج.",
+  "defaultRobots": "index,follow",
+  "companyName": "جلوريس أوتو",
+  "contactEmail": "Sales@glorisauto.com",
+  "contactPhone": "+86 19128973352",
+  "address": "46W5+G8 باييون، قوانغتشو، مقاطعة قوانغدونغ، الصين، 510168",
+  "defaultLocale": "en",
+  "supportedLocales": [
+    "en",
+    "zh-cn",
+    "ja",
+    "ar"
+  ],
+  "googleVerification": null,
+  "bingVerification": null,
+  "createdAt": "2026-04-21T13:50:52.224Z",
+  "updatedAt": "2026-04-29T13:27:20.181Z",
+  "publishedAt": "2026-04-29T13:27:20.236Z",
+  "locale": "ar",
+  "contactWhatsapp": null,
+  "contactWhatsappLabel": "واتساب",
+  "contactChatLabel": "الدردشة الآن",
+  "addressTitle": "عنوان",
+  "googleMaps": "https://www.google.com/maps?q=23.1463,113.2057",
+  "mapLinkLabel": "عرض على خريطة جوجل",
+  "mapEmbedTitle": "خريطة موقع جلوريس",
+  "defaultShareImage": null,
+  "companyLogo": null,
+  "sameAsLinks": [
+    {
+      "id": 225,
+      "label": "ينكدين",
+      "url": "https://www.linkedin.com/company/gloris"
+    },
+    {
+      "id": 226,
+      "label": "انستغرام",
+      "url": "https://www.instagram.com/gloris"
+    },
+    {
+      "id": 227,
+      "label": "فيسبوك",
+      "url": "https://www.facebook.com/gloris"
+    },
+    {
+      "id": 228,
+      "label": "يوتيوب",
+      "url": "https://www.youtube.com/@gloris"
+    }
+  ],
+  "productsCollectionPage": {
+    "id": 139,
+    "heading": "منتجات إعادة طلاء السيارات",
+    "seoTitle": "منتجات إعادة طلاء السيارات | المواد الكاشطة والحشو والأفلام وPPF",
+    "seoDescription": "استكشف منتجات Gloris لإعادة طلاء السيارات، بما في ذلك المواد الكاشطة وحشوات الهيكل ومركبات التلميع وأفلام النوافذ وأفلام حماية الطلاء للموزعين ومحلات هياكل السيارات وشركات التفاصيل.",
+    "intro": "تصفح مجموعة Gloris الكاملة لإصلاح السيارات، وإعداد الأسطح، والتلميع، وتلوين النوافذ، وحماية الطلاء. تم تنظيم هذه المجموعة للموزعين ومحلات هياكل السيارات وشركاء خدمات ما بعد البيع الذين يحتاجون إلى جودة متسقة ودعم فني عملي وإمدادات قابلة للتطوير."
+  },
+  "helpCenterCollectionPage": {
+    "id": 140,
+    "heading": "مركز المساعدة",
+    "seoTitle": "مركز مساعدة إعادة طلاء السيارات | الأسئلة الشائعة وأدلة التطبيق",
+    "seoDescription": "اعثر على إجابات عملية حول اختيار المواد الكاشطة، وصقل النوافذ المعجون، وخطوات التلميع، وأداء أفلام النوافذ، والعناية بـ PPF من خلال مقالات مساعدة Gloris وأدلة الدعم.",
+    "intro": "استخدم مركز المساعدة هذا لمقارنة المنتجات واستكشاف مشكلات الإنهاء وإصلاحها والانتقال بشكل أسرع من التحديد إلى التطبيق. تصفح حسب الموضوع أو انتقل من المنتج الذي يتوافق مع سير عملك."
+  },
+  "insightsCollectionPage": {
+    "id": 141,
+    "heading": "رؤى",
+    "seoTitle": "رؤى إعادة طلاء السيارات | الحديث عن التكنولوجيا واتجاهات السوق",
+    "seoDescription": "اقرأ أحدث رؤى Gloris حول تكنولوجيا إعادة طلاء السيارات، واتجاهات السوق، وتحسين سير عمل الإصلاح، وأغشية النوافذ، وحلول حماية الطلاء.",
+    "intro": "تجمع Insights المقالات الحالية حول تحسين عملية الإصلاح واختيار المواد واتجاه السوق واتجاهات العناية بالأسطح. إنه مركز المحتوى للموزعين ومحلات هياكل السيارات ومشغلي خدمات ما بعد البيع الذين يريدون سياقًا عمليًا يتجاوز مواصفات المنتج."
+  },
+  "solutionsCollectionPage": null
+}

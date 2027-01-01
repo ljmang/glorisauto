@@ -1,0 +1,80 @@
+{
+  "id": 32,
+  "documentId": "sj6uyiiz72vwtvyqozan00m0",
+  "siteName": "Gloris Auto",
+  "siteUrl": "https://www.glorisauto.com",
+  "defaultTitle": "Gloris Auto",
+  "titleTemplate": "%s | Gloris Auto",
+  "defaultDescription": "Gloris Auto は、自動車補修ソリューション、研磨材、技術サポート、製品資料を提供します。",
+  "defaultRobots": "index,follow",
+  "companyName": "Gloris Auto",
+  "contactEmail": "Sales@glorisauto.com",
+  "contactPhone": "+86 19128973352",
+  "address": "中国広東省広州市白雲区 46W5+G8, 510168",
+  "defaultLocale": "en",
+  "supportedLocales": [
+    "en",
+    "zh-cn",
+    "ja",
+    "ar"
+  ],
+  "googleVerification": null,
+  "bingVerification": null,
+  "createdAt": "2026-04-19T00:18:46.555Z",
+  "updatedAt": "2026-04-29T13:27:20.069Z",
+  "publishedAt": "2026-04-29T13:27:20.120Z",
+  "locale": "ja",
+  "contactWhatsapp": null,
+  "contactWhatsappLabel": "WhatsApp",
+  "contactChatLabel": "今すぐチャット",
+  "addressTitle": "住所",
+  "googleMaps": "https://www.google.com/maps?q=23.1463,113.2057",
+  "mapLinkLabel": "Googleマップで見る",
+  "mapEmbedTitle": "Gloris 所在地マップ",
+  "defaultShareImage": null,
+  "companyLogo": null,
+  "sameAsLinks": [
+    {
+      "id": 221,
+      "label": "ينكدين",
+      "url": "https://www.linkedin.com/company/gloris"
+    },
+    {
+      "id": 222,
+      "label": "انستغرام",
+      "url": "https://www.instagram.com/gloris"
+    },
+    {
+      "id": 223,
+      "label": "فيسبوك",
+      "url": "https://www.facebook.com/gloris"
+    },
+    {
+      "id": 224,
+      "label": "يوتيوب",
+      "url": "https://www.youtube.com/@gloris"
+    }
+  ],
+  "productsCollectionPage": {
+    "id": 136,
+    "heading": "自動車補修・表面仕上げ製品",
+    "seoTitle": "自動車補修・表面仕上げ製品 | 研磨材・パテ・フィルム・PPF",
+    "seoDescription": "Gloris の自動車補修製品をご覧ください。研磨材、ボディパテ、コンパウンド、ウィンドウフィルム、ペイントプロテクションフィルムを取り揃え、販売店・板金塗装工場・ディテーリング事業を支援します。",
+    "intro": "自動車補修、下地処理、研磨、ウィンドウフィルム、塗装保護まで、Gloris の製品ラインを一覧できます。安定した品質、実践的な技術サポート、拡張しやすい供給体制を求める販売店・工場・アフターマーケット向けに構成しています。"
+  },
+  "helpCenterCollectionPage": {
+    "id": 137,
+    "heading": "ヘルプセンター",
+    "seoTitle": "自動車補修ヘルプセンター | FAQ・施工ガイド",
+    "seoDescription": "研磨材の選定、パテ研磨の適正タイミング、ポリッシング工程、ウィンドウフィルム性能、PPF メンテナンスなどの実務情報を、Gloris のサポート記事で確認できます。",
+    "intro": "製品比較、仕上がり不良のトラブルシュート、選定から施工までの効率化に活用できます。トピック別でも、製品別でもすぐに必要な情報へアクセスできます。"
+  },
+  "insightsCollectionPage": {
+    "id": 138,
+    "heading": "インサイト",
+    "seoTitle": "自動車補修インサイト | 技術解説・市場トレンド",
+    "seoDescription": "自動車補修技術、市場動向、施工プロセス最適化、ウィンドウフィルム、ペイントプロテクションに関する Gloris の最新記事を掲載しています。",
+    "intro": "施工工程の改善、材料選定、市場の方向性、表面ケアのトレンドなど、現場と事業判断に役立つ情報をまとめています。製品スペックだけでは得られない実践的な視点を提供します。"
+  },
+  "solutionsCollectionPage": null
+}

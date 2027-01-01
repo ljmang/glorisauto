@@ -1,0 +1,146 @@
+{
+  "id": 31,
+  "documentId": "nmn94k1ha2txu7zyk6fco4aq",
+  "title": "支持",
+  "slug": "support",
+  "createdAt": "2026-04-12T15:59:14.501Z",
+  "updatedAt": "2026-04-22T11:58:33.369Z",
+  "publishedAt": "2026-04-22T11:58:33.425Z",
+  "locale": "zh-cn",
+  "module": [
+    {
+      "id": 142,
+      "title": "Download",
+      "slug": "download",
+      "sort": 0,
+      "url": "/support/download",
+      "cover": {
+        "id": 27,
+        "documentId": "p1o2zrpj9e8yav8rqqt6mkly",
+        "name": "download.webp",
+        "alternativeText": null,
+        "caption": null,
+        "width": 400,
+        "height": 300,
+        "formats": {
+          "thumbnail": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/thumbnail_download_aa670faa5a.webp",
+            "mime": "image/webp",
+            "name": "thumbnail_download.webp",
+            "path": null,
+            "size": 0.59,
+            "width": 208,
+            "height": 156,
+            "sizeInBytes": 592
+          }
+        },
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 1.12,
+        "url": "https://assets.glorisauto.com/uploads/download_aa670faa5a.webp",
+        "previewUrl": null,
+        "createdAt": "2026-02-11T11:29:27.597Z",
+        "updatedAt": "2026-02-11T12:00:00.611Z",
+        "publishedAt": "2026-02-11T11:29:27.597Z",
+        "locale": null
+      }
+    },
+    {
+      "id": 143,
+      "title": "Help center",
+      "slug": "help-center",
+      "sort": 1,
+      "url": "/support/help",
+      "cover": {
+        "id": 25,
+        "documentId": "rboieao5ds1pcy6tr1cyq42b",
+        "name": "help_center.webp",
+        "alternativeText": null,
+        "caption": null,
+        "width": 400,
+        "height": 300,
+        "formats": {
+          "thumbnail": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/thumbnail_help_center_8096187e79.webp",
+            "mime": "image/webp",
+            "name": "thumbnail_help_center.webp",
+            "path": null,
+            "size": 2.83,
+            "width": 208,
+            "height": 156,
+            "sizeInBytes": 2834
+          }
+        },
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 6.77,
+        "url": "https://assets.glorisauto.com/uploads/help_center_8096187e79.webp",
+        "previewUrl": null,
+        "createdAt": "2026-02-11T11:29:27.096Z",
+        "updatedAt": "2026-02-11T11:59:37.166Z",
+        "publishedAt": "2026-02-11T11:29:27.096Z",
+        "locale": null
+      }
+    },
+    {
+      "id": 144,
+      "title": "Training",
+      "slug": "training",
+      "sort": 2,
+      "url": "/support/training",
+      "cover": {
+        "id": 26,
+        "documentId": "znl04lu6oq76mweg313tckcl",
+        "name": "training.webp",
+        "alternativeText": null,
+        "caption": null,
+        "width": 400,
+        "height": 300,
+        "formats": {
+          "thumbnail": {
+            "ext": ".webp",
+            "url": "https://assets.glorisauto.com/uploads/thumbnail_training_8fa636655e.webp",
+            "mime": "image/webp",
+            "name": "thumbnail_training.webp",
+            "path": null,
+            "size": 5.08,
+            "width": 208,
+            "height": 156,
+            "sizeInBytes": 5082
+          }
+        },
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 12.05,
+        "url": "https://assets.glorisauto.com/uploads/training_8fa636655e.webp",
+        "previewUrl": null,
+        "createdAt": "2026-02-11T11:29:27.112Z",
+        "updatedAt": "2026-02-11T11:59:49.632Z",
+        "publishedAt": "2026-02-11T11:29:27.113Z",
+        "locale": null
+      }
+    }
+  ],
+  "seo": {
+    "id": 3724,
+    "metaDescription": "提供产品资料下载、应用指南及实际案例，帮助全球B端客户选择合适的汽车表面处理产品并高效使用",
+    "metaRobots": null,
+    "canonicalURL": null,
+    "metaViewport": null,
+    "metaKeywords": "汽车表面处理产品，客户支持，客户服务",
+    "metaTitle": "客户支持与资料下载 | 汽车表面处理产品指南",
+    "ogTitle": "客户支持与资料下载 | 汽车表面处理产品指南",
+    "ogDescription": "提供产品资料下载、应用指南及实际案例，帮助全球B端客户选择合适的汽车表面处理产品并高效使用",
+    "twitterTitle": "客户支持与资料下载 | 汽车表面处理产品指南",
+    "twitterDescription": "提供产品资料下载、应用指南及实际案例，帮助全球B端客户选择合适的汽车表面处理产品并高效使用",
+    "twitterCard": "summary_large_image",
+    "hideFromSearch": false,
+    "focusKeyword": "汽车表面处理产品，客户支持，客户服务",
+    "schemaType": "collection-page",
+    "metaImage": null,
+    "ogImage": null,
+    "twitterImage": null
+  }
+}
