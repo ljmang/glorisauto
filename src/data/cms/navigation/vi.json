@@ -15,7 +15,7 @@
   "items": [
     {
       "order": 1,
-      "id": 513,
+      "id": 471,
       "label": "Sản phẩm",
       "linkType": "internal",
       "internalPath": "/products",
@@ -25,20 +25,231 @@
       "children": [
         {
           "order": 1,
-          "id": 1706,
-          "label": "Sơn bóng ô tô 2K khô siêu nhanh 1190",
+          "id": 1579,
+          "label": "Giấy nhám",
           "linkType": "internal",
-          "internalPath": "/products/clear-coat/son-bong-o-to-2k-kho-sieu-nhanh-1190",
+          "internalPath": "/products/sand-paper",
           "externalUrl": null,
           "openInNewTab": false,
           "visible": true,
-          "children": []
+          "children": [
+            {
+              "order": 1,
+              "id": 2365,
+              "label": "Đĩa nhám phim",
+              "linkType": "internal",
+              "internalPath": "/products/film-sanding-disc",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 2,
+              "id": 2366,
+              "label": "Nhám lưới",
+              "linkType": "internal",
+              "internalPath": "products/sanding-mesh/sanding-mesh-sheets/",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 3,
+              "id": 2367,
+              "label": "Mút nhám",
+              "linkType": "internal",
+              "internalPath": "/products/sanding-sponges",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 4,
+              "id": 2368,
+              "label": "Chà nhám mịn",
+              "linkType": "internal",
+              "internalPath": "/products/fine-sanding/fine-water-sand-sheets-a430",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 2,
+          "id": 1580,
+          "label": "Matit đồng sơn",
+          "linkType": "internal",
+          "internalPath": "/products/body-fillers",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 0,
+              "id": 2369,
+              "label": "Matit hợp kim 2K",
+              "linkType": "internal",
+              "internalPath": "/products/body-fillers/2k-putty-base",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 3,
+          "id": 1581,
+          "label": "Xi đánh bóng",
+          "linkType": "internal",
+          "internalPath": "/products/polishing-compound",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 0,
+              "id": 2370,
+              "label": "Xi phá xước 10A",
+              "linkType": "internal",
+              "internalPath": "/products/polishing-compound/rubbing-compound-10a",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 0,
+              "id": 2371,
+              "label": "Xi tạo bóng gương 10C",
+              "linkType": "internal",
+              "internalPath": "/products/polishing-compound/mirror-glaze-wax-10C",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 4,
+          "id": 1582,
+          "label": "Phim cách nhiệt ô tô",
+          "linkType": "internal",
+          "internalPath": "/products/automotive-window-film",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 1,
+              "id": 2372,
+              "label": "Phim gốm nano",
+              "linkType": "internal",
+              "internalPath": "/products/automotive-window-film/ceramic-automotive-window-film",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 2,
+              "id": 2373,
+              "label": "Phim lai kim loại & gốm",
+              "linkType": "internal",
+              "internalPath": "/products/automotive-window-film/hybrid-automotive-Window-film",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 3,
+              "id": 2374,
+              "label": "Phim kim loại phún xạ",
+              "linkType": "internal",
+              "internalPath": "/products/automotive-window-film/metallic-automotive-window-film",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 5,
+          "id": 1583,
+          "label": "Phim bảo vệ sơn (PPF)",
+          "linkType": "internal",
+          "internalPath": "/products/paint-protection-film",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 1,
+              "id": 2375,
+              "label": "Phim PPF TPU",
+              "linkType": "internal",
+              "internalPath": "/products/paint-protection-film/tpu-paint-protection-film",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 6,
+          "id": 1584,
+          "label": "Dầu bóng ô tô",
+          "linkType": "internal",
+          "internalPath": "/products/clear-coat/",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 0,
+              "id": 2376,
+              "label": "Dầu bóng 2K MS 1100 (Bộ 5L)",
+              "linkType": "internal",
+              "internalPath": "/products/clear-coat/2k-ms-clear-coat",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 0,
+              "id": 2377,
+              "label": "Dầu bóng 2K MS 1100 (Bộ 1L)",
+              "linkType": "internal",
+              "internalPath": "/products/clear-coat/2k-ms-clear-coat-1l",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 3,
+              "id": 2378,
+              "label": "Dung môi hiệu suất cao",
+              "linkType": "internal",
+              "internalPath": "/products/clear-coat/high-performance-thinner",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 4,
+              "id": 2379,
+              "label": "Dầu bóng 2K siêu nhanh khô 1190U",
+              "linkType": "internal",
+              "internalPath": "/products/clear-coat/ultra-fast-dry-2k-automotive-clear-coat-1190",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
         }
       ]
     },
     {
       "order": 2,
-      "id": 510,
+      "id": 470,
       "label": "Giải pháp",
       "linkType": "internal",
       "internalPath": "/solutions",
@@ -49,25 +260,229 @@
     },
     {
       "order": 3,
-      "id": 511,
+      "id": 472,
       "label": "Hỗ trợ",
       "linkType": "internal",
       "internalPath": "/support",
       "externalUrl": null,
       "openInNewTab": false,
       "visible": true,
-      "children": []
+      "children": [
+        {
+          "order": 1,
+          "id": 1585,
+          "label": "Tài liệu tải xuống",
+          "linkType": "internal",
+          "internalPath": "/support/download",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 0,
+              "id": 2380,
+              "label": "Tài liệu kỹ thuật",
+              "linkType": "internal",
+              "internalPath": "/support/download/technical-documents",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 0,
+              "id": 2381,
+              "label": "Catalogue sản phẩm",
+              "linkType": "internal",
+              "internalPath": "/support/download/brochures",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 2,
+          "id": 1586,
+          "label": "Trung tâm trợ giúp",
+          "linkType": "internal",
+          "internalPath": "/help",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 1,
+              "id": 2382,
+              "label": "Hướng dẫn chọn sản phẩm",
+              "linkType": "internal",
+              "internalPath": "/help/selection-guide",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 2,
+              "id": 2383,
+              "label": "Hướng dẫn thi công",
+              "linkType": "internal",
+              "internalPath": "/help/application-process",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 3,
+              "id": 2384,
+              "label": "Xử lý sự cố & bảo dưỡng",
+              "linkType": "internal",
+              "internalPath": "/help/troubleshooting-care",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 3,
+          "id": 1575,
+          "label": "Giải pháp",
+          "linkType": "internal",
+          "internalPath": "/solutions",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": []
+        },
+        {
+          "order": 4,
+          "id": 1576,
+          "label": "Dịch vụ khách hàng",
+          "linkType": "internal",
+          "internalPath": "/support/customer-service",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": []
+        }
+      ]
     },
     {
       "order": 4,
-      "id": 512,
+      "id": 473,
       "label": "Giới thiệu",
       "linkType": "internal",
       "internalPath": "/about",
       "externalUrl": null,
       "openInNewTab": false,
       "visible": true,
-      "children": []
+      "children": [
+        {
+          "order": 0,
+          "id": 1587,
+          "label": "Về Gloris",
+          "linkType": "internal",
+          "internalPath": "/about",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 0,
+              "id": 2385,
+              "label": "Câu chuyện thương hiệu",
+              "linkType": "internal",
+              "internalPath": "/about/insights/news/brand-story",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 0,
+              "id": 2386,
+              "label": "Nhà máy sản xuất",
+              "linkType": "internal",
+              "internalPath": "/about/insights/news/production-base",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 0,
+              "id": 2387,
+              "label": "Trở thành đại lý",
+              "linkType": "internal",
+              "internalPath": "/about/dealer",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 1,
+          "id": 1588,
+          "label": "Kiến thức & Tin tức",
+          "linkType": "internal",
+          "internalPath": "/about/insights",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": [
+            {
+              "order": 0,
+              "id": 2388,
+              "label": "Tin tức",
+              "linkType": "internal",
+              "internalPath": "/about/insights/news",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 0,
+              "id": 2389,
+              "label": "Ứng dụng thực tế",
+              "linkType": "internal",
+              "internalPath": "/about/insights/application-cases",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            },
+            {
+              "order": 0,
+              "id": 2390,
+              "label": "Xu hướng thị trường",
+              "linkType": "internal",
+              "internalPath": "/about/insights/market-trends",
+              "externalUrl": null,
+              "openInNewTab": false,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "order": 2,
+          "id": 1577,
+          "label": "Video",
+          "linkType": "internal",
+          "internalPath": "/about/videos",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": []
+        },
+        {
+          "order": 3,
+          "id": 1578,
+          "label": "Liên hệ",
+          "linkType": "internal",
+          "internalPath": "/support/customer-service",
+          "externalUrl": null,
+          "openInNewTab": false,
+          "visible": true,
+          "children": []
+        }
+      ]
     }
   ]
 }
