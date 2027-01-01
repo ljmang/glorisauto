@@ -309,8 +309,11 @@ const displayInsights =
 		? latestInsights
 		: sortInsightsByRank(manualInsights.filter(isNonNewsInsight)).slice(0, homeInsightsCount);
 const showInsights = Boolean(data.insightsTitle) && displayInsights.length > 0;
+const rawAboutLinkLabel = data.aboutGlorisLinkLabel?.trim() || "";
 const aboutGlorisLinkLabel =
-	data.aboutGlorisLinkLabel?.trim() || t(messages, "common.readMore");
+	rawAboutLinkLabel && !/^(read more|learn more|more|click here)$/i.test(rawAboutLinkLabel)
+		? rawAboutLinkLabel
+		: t(messages, "pageTitle.about");
 const aboutGlorisLinkHref = toHref(data.aboutGlorisLink?.trim() || "/about", locale);
 const glorisNewsLinkLabel = t(messages, "common.viewMore");
 const glorisNewsLinkHref = toHref("/about/insights/news", locale);

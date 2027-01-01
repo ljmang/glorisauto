@@ -40,7 +40,7 @@ const cleanPrimaryLabel = primaryLabel?.replace(/[\s→←]+$/u, '').trim();
       {cleanPrimaryLabel && primaryHref && (
         <a
           href={primaryHref}
-          class="group mt-8 inline-flex h-14 w-full max-w-[31rem] items-center justify-center gap-3 rounded-md bg-[#ff7000] px-6 text-xl font-semibold text-white transition-colors hover:bg-[#e86200] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#ff7000] focus-visible:ring-offset-2 focus-visible:ring-offset-[#e4e4e4] sm:text-2xl"
+          class="group mt-8 inline-flex h-14 w-full max-w-[31rem] items-center justify-center gap-3 rounded-md bg-orange-700 px-6 text-xl font-semibold text-white transition-colors hover:bg-orange-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-700 focus-visible:ring-offset-2 focus-visible:ring-offset-[#e4e4e4] sm:text-2xl"
         >
           <span>{cleanPrimaryLabel}</span>
           {isRtl ? (
