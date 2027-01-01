@@ -273,8 +273,42 @@ export async function fetchApi<T = unknown>(
     const pageSize = pagination?.pageSize ?? total;
     const page = Math.max(1, pagination?.page ?? 1);
     const start = (page - 1) * pageSize;
-    const sliced = pageSize > 0 ? rows.slice(start, start + pageSize) : rows;
+    let sliced = pageSize > 0 ? rows.slice(start, start + pageSize) : rows;
     const pageCount = pageSize > 0 ? Math.max(1, Math.ceil(total / pageSize)) : 1;
+
+    // Synthesize `localizations` on demand (e.g. for LanguageSwitcher) without duplicating JSON on disk
+    const needsLocalizations =
+      options.populate != null &&
+      typeof options.populate === 'object' &&
+      'localizations' in options.populate;
+
+    if (needsLocalizations && sliced.length > 0) {
+      const otherLocales = Object.keys(STRAPI_LOCALE_MAP).filter((l) => l !== cmsLocale);
+      const otherDataByLocale = await Promise.all(
+        otherLocales.map(async (loc) => ({
+          loc,
+          rows: await loadCollectionData(collection, loc),
+        }))
+      );
+
+      sliced = sliced.map((row) => {
+        const docId = row.documentId;
+        const slug = row.slug;
+        const locs: Record<string, unknown>[] = [];
+        for (const { loc, rows: targetRows } of otherDataByLocale) {
+          if (!Array.isArray(targetRows)) continue;
+          const match = (targetRows as Record<string, unknown>[]).find(
+            (candidate) =>
+              (docId != null && candidate.documentId === docId) ||
+              (slug != null && candidate.slug === slug)
+          );
+          if (match) {
+            locs.push({ ...match, locale: loc });
+          }
+        }
+        return { ...row, localizations: locs };
+      });
+    }
 
     return {
       data: sliced,
